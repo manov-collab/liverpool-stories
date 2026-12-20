@@ -4,6 +4,57 @@
  },
  "stories": [
   {
+   "id": "1000484125",
+   "type": "news",
+   "title": "'There were different factors': Andy Robertson opens up on leaving Liverpool last summer",
+   "link": "https://tribuna.com/en/news/2026-12-20-there-were-different-factors-andy-robertson-opens-up-on-leaving-liverpool-last-summer/",
+   "published": "2026-12-20T12:34:00Z",
+   "author": "Michael Ellis",
+   "via": "Liverpool Echo",
+   "image": "img/1000484125.webp",
+   "focus": "42% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Tottenham",
+    "Andrew Robertson",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The return",
+     "body": "Andy Robertson played his first Premier League game against Liverpool since leaving last summer. Anfield gave him an ovation when he was substituted in Tottenham's 2-1 defeat."
+    },
+    {
+     "kind": "quote",
+     "text": "The reason I left was because my contract was finished. I think some people maybe sometimes forget that.",
+     "by": "Andy Robertson"
+    },
+    {
+     "kind": "text",
+     "heading": "Reading between the lines",
+     "body": "Robertson says there were different factors behind the decision, and his words hint that Liverpool did not offer him an extension."
+    },
+    {
+     "kind": "stat",
+     "value": "2017",
+     "label": "the year he joined Liverpool",
+     "note": "In his first three months he was set on a January loan, he says, because he wanted to play football"
+    },
+    {
+     "kind": "quote",
+     "text": "I am a player who wants to play.",
+     "by": "Andy Robertson"
+    },
+    {
+     "kind": "text",
+     "heading": "Life at Spurs",
+     "body": "He is happy with his game time and the manager's belief in him, and says he enjoys being a big part of the project to get Tottenham back to where they think they belong."
+    }
+   ]
+  },
+  {
    "id": "ext-kodansha-manga",
    "type": "external",
    "title": "Five years of Liverpool and Kodansha: how manga found its way to Anfield",
