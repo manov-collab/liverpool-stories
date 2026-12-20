@@ -4,6 +4,68 @@
  },
  "stories": [
   {
+   "id": "ext-sportsru-3596129",
+   "type": "external",
+   "title": "Liverpool's 1980s-style away kit is one piece of a much bigger adidas retro push",
+   "link": "https://www.sports.ru/football/blogs/3596129.html",
+   "published": "2026-12-20T11:17:49Z",
+   "author": "Bogdan Baev",
+   "via": "Sports.ru, original in Russian",
+   "image": "",
+   "tags": [
+    "Kits",
+    "adidas",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The Liverpool kit",
+     "body": "This season's away shirt goes back to the mid-1980s: white with red and grey details and the historic bird. The fabric pattern takes its cue from old Anfield match tickets."
+    },
+    {
+     "kind": "text",
+     "heading": "First seen in Ibiza",
+     "body": "The shirt was first shown by Calvin Harris, a Liverpool fan, in the middle of a DJ set on the island."
+    },
+    {
+     "kind": "bars",
+     "title": "Teams with the adidas trefoil on a kit",
+     "items": [
+      {
+       "label": "2026/27, per Footy Headlines",
+       "value": 40
+      },
+      {
+       "label": "2025, including Liverpool",
+       "value": 9
+      },
+      {
+       "label": "August 2024, the relaunch",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "40,000",
+     "label": "Schalke retro shirts sold in two and a half hours",
+     "note": "A club record. More than 20,000 pre-orders followed"
+    },
+    {
+     "kind": "text",
+     "heading": "Beyond the stadium",
+     "body": "Football shirts are now bought as fashion. Vintage seller Classic Football Shirts grew revenue by 26% to £40.1m in its latest reported year."
+    },
+    {
+     "kind": "text",
+     "heading": "The doubt",
+     "body": "Footy Headlines counted only four collar designs across the retro away kits. If every club looks back every season, the appeal may wear thin."
+    }
+   ],
+   "sourcePublished": "2026-12-20T10:15:00Z"
+  },
+  {
    "id": "1000484035",
    "type": "news",
    "title": "'I’ve seen the replay straight away': Andoni Iraola delivers his verdict on Tottenham penalty controversy",
@@ -206,67 +268,6 @@
      "kind": "text",
      "heading": "Same line as his coach",
      "body": "Roberto De Zerbi made the same claim. Maddison says conceding is one thing to look at, but coming moments after the penalty shout, it really hurts."
-    }
-   ]
-  },
-  {
-   "id": "ext-sportsru-3596129",
-   "type": "external",
-   "title": "Liverpool's 1980s-style away kit is one piece of a much bigger adidas retro push",
-   "link": "https://www.sports.ru/football/blogs/3596129.html",
-   "published": "2026-12-20T10:15:00Z",
-   "author": "Bogdan Baev",
-   "via": "Sports.ru, original in Russian",
-   "image": "",
-   "tags": [
-    "Kits",
-    "adidas",
-    "Premier League"
-   ],
-   "slides": [
-    {
-     "kind": "text",
-     "heading": "The Liverpool kit",
-     "body": "This season's away shirt goes back to the mid-1980s: white with red and grey details and the historic bird. The fabric pattern takes its cue from old Anfield match tickets."
-    },
-    {
-     "kind": "text",
-     "heading": "First seen in Ibiza",
-     "body": "The shirt was first shown by Calvin Harris, a Liverpool fan, in the middle of a DJ set on the island."
-    },
-    {
-     "kind": "bars",
-     "title": "Teams with the adidas trefoil on a kit",
-     "items": [
-      {
-       "label": "2026/27, per Footy Headlines",
-       "value": 40
-      },
-      {
-       "label": "2025, including Liverpool",
-       "value": 9
-      },
-      {
-       "label": "August 2024, the relaunch",
-       "value": 5
-      }
-     ]
-    },
-    {
-     "kind": "stat",
-     "value": "40,000",
-     "label": "Schalke retro shirts sold in two and a half hours",
-     "note": "A club record. More than 20,000 pre-orders followed"
-    },
-    {
-     "kind": "text",
-     "heading": "Beyond the stadium",
-     "body": "Football shirts are now bought as fashion. Vintage seller Classic Football Shirts grew revenue by 26% to £40.1m in its latest reported year."
-    },
-    {
-     "kind": "text",
-     "heading": "The doubt",
-     "body": "Footy Headlines counted only four collar designs across the retro away kits. If every club looks back every season, the appeal may wear thin."
     }
    ]
   },
