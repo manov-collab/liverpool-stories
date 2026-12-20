@@ -375,6 +375,57 @@
      "note": "29 points"
     }
    ]
+  },
+  {
+   "id": "1000483820",
+   "type": "news",
+   "title": "'An unfair result': Roberto De Zerbi tears into referee for not awarding Tottenham penalty in Liverpool defeat",
+   "link": "https://tribuna.com/en/news/2026-12-20-an-unfair-result-roberto-de-zerbi-tears-into-referee-for-not-awarding-tottenham-penalty-i/",
+   "published": "2026-12-20T07:00:00Z",
+   "author": "Michael Ellis",
+   "via": "Sky Sports via BBC",
+   "image": "img/1000483820.webp",
+   "focus": "85% 40%",
+   "credit": "AFP",
+   "tags": [
+    "Tottenham",
+    "Roberto De Zerbi",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "An unfair result; we didn't deserve to lose.",
+     "by": "Roberto De Zerbi, Tottenham head coach, to Sky Sports"
+    },
+    {
+     "kind": "text",
+     "heading": "The incident",
+     "body": "Shortly before Cody Gakpo's decisive goal, Destiny Udogie fell in the Liverpool area after contact with Bradley Barcola. No penalty was given."
+    },
+    {
+     "kind": "quote",
+     "text": "When it is 1-1 and a clear penalty, I have to speak clearly.",
+     "by": "Roberto De Zerbi"
+    },
+    {
+     "kind": "text",
+     "heading": "Breaking his own rule",
+     "body": "De Zerbi says he has never spoken about referees this season. He watched the incident twice and calls it impossible not to see."
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "defeats in five days",
+     "note": "Hull first, then Liverpool. He says Spurs created many chances in both"
+    },
+    {
+     "kind": "text",
+     "heading": "What he takes from it",
+     "body": "Spurs need to improve in the last third of the pitch, he says, but the level of performance against a top team can give them confidence."
+    }
+   ]
   }
  ]
 }
