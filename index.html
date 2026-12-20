@@ -280,7 +280,7 @@ function renderHome() {
     const b = el('button', 'tile' + (seen.has(s.id) ? ' seen' : '')); b.type = 'button'; b.style.setProperty('--bg', backOf(s));
     const img = el('img'); img.alt = ''; img.referrerPolicy = 'no-referrer'; b.append(img); photo(img, b, s.image, s.focus);
     b.append(el('span', 'tag', s.added ? (s.tags[0] || 'Editors') : (s.tags || []).find(t => !GENERIC.has(t)) || 'Liverpool'));
-    const bottom = el('div'); bottom.append(el('h3', '', s.title), el('div', 'meta', [ago(s.published), (s.slides.length + 2) + ' slides', s.added ? 'added' : ''].filter(Boolean).join(' · ')));
+    const bottom = el('div'); bottom.append(el('h3', '', s.title), el('div', 'meta', [ago(s.published), slidesOf(s).length + ' slides', s.added ? 'added' : ''].filter(Boolean).join(' · ')));
     b.append(bottom);
     b.addEventListener('click', () => open('Latest', stories, idx));
     grid.append(b);
@@ -292,7 +292,8 @@ function renderHome() {
 /* ---------- player ---------- */
 const P = { topic: '', queue: [], si: 0, li: 0, t: 0, paused: false, raf: 0, last: 0 };
 const DUR = 6500;
-const slidesOf = s => [{ kind: 'cover' }, ...(s.slides || []), { kind: 'link' }];
+/* the closing slide appears only when there is a link, a named source or an author to show */
+const slidesOf = s => [{ kind: 'cover' }, ...(s.slides || []), ...(s.link || s.via || s.author ? [{ kind: 'link' }] : [])];
 function open(topic, queue, index) {
   P.topic = topic; P.queue = queue.slice(); P.si = index; P.li = 0;
   $('player').classList.add('on'); document.body.style.overflow = 'hidden';
@@ -321,7 +322,7 @@ function show() {
   if ($('bgimg').dataset.id !== s.id) { $('bgimg').dataset.id = s.id; photo($('bgimg'), bg, s.image, s.focus); }
   $('ghost').textContent = initials((s.tags || []).find(t => !GENERIC.has(t)) || 'LFC');
   $('pwho').textContent = P.topic === 'Latest' ? 'Liverpool · Latest' : 'Liverpool · ' + P.topic;
-  $('pwhen').textContent = [ago(s.published), s.added ? (s.source || 'added by editors') : (host(s.link) || 'tribuna.com')].filter(Boolean).join(' · ');
+  $('pwhen').textContent = [ago(s.published), s.type === 'external' ? (s.via || '') : 'tribuna.com'].filter(Boolean).join(' · ');
   const bars = $('bars'); bars.textContent = '';
   list.forEach((_, i) => { const d = el('div'), u = el('u'); u.style.width = i < P.li ? '100%' : '0'; d.append(u); bars.append(d); });
   P.t = 0; P.last = 0; P.hold = false;
@@ -415,7 +416,7 @@ function drawSlide(s, sl) {
     box.append(g); if (sl.note) box.append(el('div', 'hint', sl.note));
   } else if (sl.kind === 'link') {
     box.classList.add('mid');
-    box.append(el('div', 'kick', 'Full story'), el('h2', s.title.length > 70 ? 'long' : '', s.title));
+    box.append(el('div', 'kick', safeUrl(s.link) ? 'Full story' : 'Source'), el('h2', s.title.length > 70 ? 'long' : '', s.title));
     if (s.author || s.via) box.append(el('div', 'hint', [s.author && 'By ' + s.author, s.via && 'Source: ' + s.via].filter(Boolean).join(' · ')));
     const u = safeUrl(s.link);
     if (u) { const a = el('a', 'cta', 'Read on ' + (host(u) || 'the source')); a.href = u; a.target = '_blank'; a.rel = 'noopener'; box.append(a); }
