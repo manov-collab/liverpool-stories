@@ -4,6 +4,230 @@
  },
  "stories": [
   {
+   "id": "ext-boxing-day",
+   "type": "external",
+   "title": "Boxing Day: why English football plays on 26 December, and what waits for Liverpool this year",
+   "published": "2026-12-20T15:48:14Z",
+   "image": "img/boxing-crowd.webp",
+   "focus": "50% 60%",
+   "tags": [
+    "Boxing Day",
+    "History",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "This year",
+     "body": "26 December falls on a Saturday, so the Premier League plays seven matches that day and three more on Sunday. Liverpool go to Hull, with kick-off at 17:30 UK time."
+    },
+    {
+     "kind": "table",
+     "title": "Liverpool's festive run",
+     "rows": [
+      {
+       "n": "19 Dec",
+       "name": "Tottenham",
+       "club": "Anfield. Won 2–1",
+       "value": "H",
+       "hl": true
+      },
+      {
+       "n": "26 Dec",
+       "name": "Hull City",
+       "club": "Boxing Day",
+       "value": "A"
+      },
+      {
+       "n": "30 Dec",
+       "name": "Aston Villa",
+       "club": "",
+       "value": "A"
+      },
+      {
+       "n": "2 Jan",
+       "name": "Coventry City",
+       "club": "Anfield",
+       "value": "H",
+       "hl": true
+      }
+     ],
+     "note": "Four league rounds in 16 days, 40 matches across the division."
+    },
+    {
+     "kind": "bars",
+     "title": "Average days between kick-offs, 19 Dec to 3 Jan",
+     "items": [
+      {
+       "label": "Man City and Newcastle, the longest",
+       "value": 5.02
+      },
+      {
+       "label": "Liverpool",
+       "value": 4.63
+      },
+      {
+       "label": "League average",
+       "value": 4.5
+      },
+      {
+       "label": "Aston Villa, the shortest",
+       "value": 3.97
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Boxes, not boxing",
+     "body": "In Victorian England servants worked through Christmas Day and had 26 December off. They left with a box of money, clothes and food from their employers. Church alms boxes were opened for the poor the same day."
+    },
+    {
+     "kind": "stat",
+     "value": "1871",
+     "label": "26 December becomes an official holiday in Britain",
+     "note": "For factory workers on six-day weeks it was a rare winter day off. Clubs soon scheduled matches to fill the stands"
+    },
+    {
+     "kind": "photo",
+     "image": "img/boxing-snow.webp",
+     "heading": "The first one",
+     "body": "On 26 December 1860 Sheffield FC, the oldest club in the world, beat neighbours Hallam 2-0. That was 28 years before the Football League existed.",
+     "focus": "50% 50%"
+    },
+    {
+     "kind": "text",
+     "heading": "Christmas Day too",
+     "body": "After the League began in 1888, clubs often met twice in two days, home on the 25th and away on the 26th. Full Christmas Day rounds ended in 1950, and the last match on 25 December was played in 1965."
+    },
+    {
+     "kind": "text",
+     "heading": "Why so many derbies",
+     "body": "In the mid-20th century trains and long-distance buses barely ran on 26 December. The League paired neighbours so fans could walk to the ground, and the day became a family outing."
+    },
+    {
+     "kind": "stat",
+     "value": "66",
+     "label": "goals in ten top-flight matches on Boxing Day 1963",
+     "note": "That is 6.6 a game. No day in the English top division has matched it"
+    },
+    {
+     "kind": "table",
+     "title": "Boxing Day 1963, First Division",
+     "rows": [
+      {
+       "n": "",
+       "name": "Fulham v Ipswich",
+       "value": "10–1"
+      },
+      {
+       "n": "",
+       "name": "West Ham v Blackburn",
+       "value": "2–8"
+      },
+      {
+       "n": "",
+       "name": "Liverpool v Stoke",
+       "value": "6–1",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Burnley v Manchester United",
+       "value": "6–1"
+      },
+      {
+       "n": "",
+       "name": "West Brom v Tottenham",
+       "value": "4–4"
+      },
+      {
+       "n": "",
+       "name": "Blackpool v Chelsea",
+       "value": "1–5"
+      }
+     ],
+     "note": "Also: Forest 3–3 Sheffield United, Wolves 3–3 Aston Villa, Sheffield Wednesday 3–0 Bolton, Leicester 2–0 Everton."
+    },
+    {
+     "kind": "photo",
+     "image": "img/boxing-1992.webp",
+     "heading": "1992: Sheffield Wednesday 3–3 Manchester United",
+     "body": "The first Boxing Day of the Premier League era. United trailed 3-0 after 62 minutes, then Brian McClair scored twice and Eric Cantona levelled in the 84th.",
+     "focus": "47% 40%"
+    },
+    {
+     "kind": "photo",
+     "image": "img/boxing-2000.webp",
+     "heading": "2000: Arsenal 6–1 Leicester",
+     "body": "Thierry Henry scored his first Premier League hat-trick.",
+     "focus": "53% 40%"
+    },
+    {
+     "kind": "photo",
+     "image": "img/boxing-2007.webp",
+     "heading": "2007: Chelsea 4–4 Aston Villa",
+     "body": "Three red cards, two goals and an assist from Andriy Shevchenko, and a stoppage-time Gareth Barry penalty to level it.",
+     "focus": "68% 40%"
+    },
+    {
+     "kind": "photo",
+     "image": "img/boxing-2012.webp",
+     "heading": "2012: Manchester United 4–3 Newcastle",
+     "body": "Newcastle led three times and United came back each time. Javier Hernández won it in the 90th minute.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/boxing-2021.webp",
+     "heading": "2021: Manchester City 6–3 Leicester",
+     "body": "The highest-scoring Boxing Day match of the Premier League era. City led 4-0 after 25 minutes, and Leicester then scored three in ten.",
+     "fit": "contain"
+    },
+    {
+     "kind": "table",
+     "title": "Boxing Day records, Premier League era",
+     "rows": [
+      {
+       "n": "",
+       "name": "Manchester United",
+       "club": "Most matches played",
+       "value": 30
+      },
+      {
+       "n": "",
+       "name": "Manchester United",
+       "club": "Most wins",
+       "value": 23
+      },
+      {
+       "n": "",
+       "name": "Gareth Barry",
+       "club": "Most appearances",
+       "value": 18
+      },
+      {
+       "n": "",
+       "name": "Harry Kane",
+       "club": "Most goals",
+       "value": 10
+      }
+     ],
+     "note": "Kane scored in all seven of his Boxing Day matches. Robbie Fowler is next with nine goals."
+    },
+    {
+     "kind": "stat",
+     "value": "117",
+     "label": "injuries in league matches between 26 December and 7 January",
+     "note": "Over five seasons, 2021/22 to 2025/26, costing players 485 matches in total. Source: Premier Injuries"
+    },
+    {
+     "kind": "text",
+     "heading": "Last year's scare",
+     "body": "In 2025 the date fell on a Friday and the league scheduled a single match, Manchester United against Newcastle. Fans' groups accused it of trading a century-old tradition for television."
+    }
+   ]
+  },
+  {
    "id": "1000484243",
    "type": "news",
    "title": "Bayern Munich ready to secure Rio Ngumoha signing in January window, talks ongoing for agreement – reports",
