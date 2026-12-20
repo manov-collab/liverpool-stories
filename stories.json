@@ -4,6 +4,65 @@
  },
  "stories": [
   {
+   "id": "1000484138",
+   "type": "news",
+   "title": "'He's been carrying the team forward': Andy Robertson 'delighted' for Florian Wirtz",
+   "link": "https://tribuna.com/en/news/2026-12-20-hes-been-carrying-the-team-forward-andy-robertson-delighted-for-florian-wirtz/",
+   "published": "2026-12-20T12:46:00Z",
+   "author": "Michael Ellis",
+   "via": "Liverpool Echo",
+   "image": "img/1000484138.webp",
+   "focus": "37% 40%",
+   "credit": "PA",
+   "tags": [
+    "Florian Wirtz",
+    "Andrew Robertson",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "He has been the one carrying the team forward and trying to perform week in, week out.",
+     "by": "Andy Robertson on Florian Wirtz"
+    },
+    {
+     "kind": "bars",
+     "title": "Wirtz this season, in 24 matches",
+     "items": [
+      {
+       "label": "Assists",
+       "value": 7
+      },
+      {
+       "label": "Goals",
+       "value": 6
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The latest one",
+     "body": "The 23-year-old's newest assist came in Saturday's 2-1 win over Tottenham, the club Robertson now plays for."
+    },
+    {
+     "kind": "text",
+     "heading": "The criticism",
+     "body": "Robertson points out that Wirtz was criticised a lot last season and even at the start of this one, and that his first year was not what anyone had planned."
+    },
+    {
+     "kind": "quote",
+     "text": "Good players will always shine and rise above it, and Flo has definitely done that.",
+     "by": "Andy Robertson"
+    },
+    {
+     "kind": "text",
+     "heading": "The verdict",
+     "body": "Excellent over the last month in particular, at the level everyone wants him to be, and likely to get better still."
+    }
+   ]
+  },
+  {
    "id": "1000484125",
    "type": "news",
    "title": "'There were different factors': Andy Robertson opens up on leaving Liverpool last summer",
