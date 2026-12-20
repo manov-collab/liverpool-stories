@@ -4,6 +4,54 @@
  },
  "stories": [
   {
+   "id": "1000483997",
+   "type": "news",
+   "title": "'I could see it, clearly': James Maddison echoes Roberto De Zerbi penalty claim after Liverpool defeat",
+   "link": "https://tribuna.com/en/news/2026-12-20-i-could-see-it-clearly-james-maddison-echoes-roberto-de-zerbi-penalty-claim-after-liverpo/",
+   "published": "2026-12-20T10:35:00Z",
+   "author": "Michael Ellis",
+   "via": "Sky Sports",
+   "image": "img/1000483997.webp",
+   "focus": "13% 40%",
+   "credit": "Getty Images, Sky Sports. Collage: Tribuna.com",
+   "tags": [
+    "Tottenham",
+    "James Maddison",
+    "Roberto De Zerbi",
+    "Bradley Barcola",
+    "Destiny Udogie",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "I could see it, clearly.",
+     "by": "James Maddison to Sky Sports"
+    },
+    {
+     "kind": "text",
+     "heading": "The incident",
+     "body": "Destiny Udogie fell in the Liverpool box shortly before Cody Gakpo's winner. Maddison is adamant Bradley Barcola brought him down."
+    },
+    {
+     "kind": "quote",
+     "text": "When they're running at that speed it's just a clear foul. It's a penalty.",
+     "by": "James Maddison"
+    },
+    {
+     "kind": "text",
+     "heading": "What the referee told him",
+     "body": "Maddison asked Chris Kavanagh for his thinking afterwards. The referee said he didn't think it was a penalty, and VAR did not intervene."
+    },
+    {
+     "kind": "text",
+     "heading": "Same line as his coach",
+     "body": "Roberto De Zerbi made the same claim. Maddison says conceding is one thing to look at, but coming moments after the penalty shout, it really hurts."
+    }
+   ]
+  },
+  {
    "id": "1000483919",
    "type": "news",
    "title": "Florian Wirtz surpasses last season’s Premier League G/A involvement",
