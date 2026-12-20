@@ -4,6 +4,72 @@
  },
  "stories": [
   {
+   "id": "1000484162",
+   "type": "news",
+   "title": "Inter join Bayern Munich in race for Barcelona defender Ronald Araujo – report",
+   "link": "https://tribuna.com/en/news/2026-12-20-inter-join-bayern-munich-in-race-for-barcelona-defender-ronald-araujo-report/",
+   "published": "2026-12-20T13:05:00Z",
+   "author": "Nsidibe Akpan",
+   "via": "SPORT",
+   "image": "img/1000484162.webp",
+   "focus": "40% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Ronald Araújo",
+    "Transfers",
+    "Inter",
+    "Bayern",
+    "FC Barcelona",
+    "Premier League",
+    "La Liga",
+    "Serie A",
+    "Bundesliga"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The report",
+     "body": "Inter have joined the clubs monitoring Ronald Araujo ahead of next summer, according to SPORT, which cites several Italian outlets. Bayern Munich are tracking him too."
+    },
+    {
+     "kind": "text",
+     "heading": "Where he stands",
+     "body": "The Uruguay defender is on loan at Liverpool from Barcelona and has rediscovered his form. Liverpool are weighing up whether to make the move permanent."
+    },
+    {
+     "kind": "bars",
+     "title": "The price, in € millions",
+     "items": [
+      {
+       "label": "Liverpool's purchase option",
+       "value": 55
+      },
+      {
+       "label": "The fee Liverpool would prefer",
+       "value": 30
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Why Inter matter",
+     "body": "A rival bidder could make it harder for Liverpool to keep him, and harder still to negotiate the fee down."
+    },
+    {
+     "kind": "stat",
+     "value": "23",
+     "label": "appearances this season",
+     "note": "With two goals and one assist"
+    },
+    {
+     "kind": "stat",
+     "value": "2031",
+     "label": "when his Barcelona contract ends",
+     "note": "He is 27, and the length of that deal gives Barcelona a key say in what happens next"
+    }
+   ]
+  },
+  {
    "id": "1000484153",
    "type": "news",
    "title": "Liverpool U21 boss pleased with Giovanni Leoni progress as player plays first 90 mins since injury",
