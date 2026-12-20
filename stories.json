@@ -4,6 +4,48 @@
  },
  "stories": [
   {
+   "id": "1000484176",
+   "type": "news",
+   "title": "Bayern believe they can price Rio Ngumoha away from Liverpool in 2027 — reports",
+   "link": "https://tribuna.com/en/news/2026-12-20-bayern-believe-they-can-price-rio-ngumoha-away-from-liverpool-in-2027-reports/",
+   "published": "2026-12-20T13:23:00Z",
+   "author": "Michael Ellis",
+   "via": "talkSPORT",
+   "image": "img/1000484176.webp",
+   "focus": "54% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Transfers",
+    "Bayern",
+    "Premier League",
+    "Bundesliga"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The claim",
+     "body": "Bayern Munich believe they will be able to prise Rio Ngumoha away from Liverpool next year, according to talkSPORT."
+    },
+    {
+     "kind": "text",
+     "heading": "Why they think so",
+     "body": "Bayern are under the impression that the 18-year-old is open to the move, even though he is in contract talks with Liverpool."
+    },
+    {
+     "kind": "text",
+     "heading": "Who is talking to whom",
+     "body": "There has been no contact between the clubs since last summer, when Liverpool dismissed Bayern's approach out of hand. Bayern do stay in touch with the player's camp."
+    },
+    {
+     "kind": "stat",
+     "value": "18",
+     "label": "months left on his Liverpool contract, or just over",
+     "note": "Without a new deal, Liverpool might be forced to sell him in 2027"
+    }
+   ]
+  },
+  {
    "id": "1000484162",
    "type": "news",
    "title": "Inter join Bayern Munich in race for Barcelona defender Ronald Araujo – report",
