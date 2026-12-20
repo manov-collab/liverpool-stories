@@ -4,6 +4,53 @@
  },
  "stories": [
   {
+   "id": "1000484327",
+   "type": "news",
+   "title": "Jeremie Frimpong praises Cody Gakpo performance and Anfield atmosphere for Spurs win",
+   "link": "https://tribuna.com/en/news/2026-12-20-jeremie-frimpong-praises-cody-gakpo-performance-and-anfield-atmosphere-for-spurs-win/",
+   "published": "2026-12-20T16:07:00Z",
+   "author": "Uttiyo Sarkar",
+   "via": "Liverpool FC via X",
+   "image": "img/1000484327.webp",
+   "focus": "96% 35%",
+   "credit": "Getty Images, SportBible. Collage: Tribuna.com",
+   "tags": [
+    "Cody Gakpo",
+    "Jeremie Frimpong",
+    "Tottenham",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "The Cody I know, he's so clinical. What he did [against Spurs] is normal for him.",
+     "by": "Jeremie Frimpong to club media"
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "goals for Cody Gakpo in the 2-1 win over Tottenham",
+     "note": "His fellow Dutchman says he was not surprised"
+    },
+    {
+     "kind": "text",
+     "heading": "After the misses",
+     "body": "Frimpong brought up the previous game, when Gakpo missed his chances. It's football, he said, it happens."
+    },
+    {
+     "kind": "quote",
+     "text": "We dug deep. We didn't want to let them down.",
+     "by": "Jeremie Frimpong on the Anfield crowd"
+    },
+    {
+     "kind": "text",
+     "heading": "On the atmosphere",
+     "body": "He says he really felt it, and that everyone on the pitch felt the fans behind them. When the goal came, the players celebrated it with the supporters."
+    }
+   ]
+  },
+  {
    "id": "ext-boxing-day",
    "type": "external",
    "title": "Boxing Day: why English football plays on 26 December, and what waits for Liverpool this year",
