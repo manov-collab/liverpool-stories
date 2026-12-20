@@ -4,6 +4,88 @@
  },
  "stories": [
   {
+   "id": "349695",
+   "type": "blog",
+   "title": "Liverpool project iconic Japanese anime AKIRA onto Anfield wall ahead of 2-1 victory over Tottenham",
+   "link": "https://tribuna.com/en/blogs/liverpool-project-iconic-japanese-anime-akira-onto-anfield-w/",
+   "published": "2026-12-20T13:34:00Z",
+   "author": "Pavlo Pizhol",
+   "via": "The Crown and The Ball blog",
+   "image": "img/akira-kaneda.webp",
+   "focus": "55% 45%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Kodansha",
+    "Manga",
+    "Tottenham",
+    "Anfield",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "photo",
+     "image": "img/akira-awaken.webp",
+     "focus": "55% 50%",
+     "heading": "Before kick-off",
+     "body": "Scenes from the science-fiction classic were projected onto the corner of the Main Stand at Paisley Square, around the club crest and along the roof."
+    },
+    {
+     "kind": "photo",
+     "image": "img/akira-tetsuo.webp",
+     "focus": "55% 50%",
+     "heading": "Kaneda and Tetsuo",
+     "body": "AKIRA follows two teenage friends in Neo-Tokyo. Both of them appeared on the wall, with their names running along the roof."
+    },
+    {
+     "kind": "photo",
+     "image": "img/akira-film.webp",
+     "focus": "55% 50%",
+     "heading": "From 1982",
+     "body": "Katsuhiro Otomo's manga was first published by Kodansha in 1982. The animated film followed in 1988 and became hugely influential."
+    },
+    {
+     "kind": "photo",
+     "image": "img/akira-kodansha.webp",
+     "focus": "55% 50%",
+     "heading": "Why Anfield",
+     "body": "Kodansha is Liverpool's official publishing partner. Almost 40 years after the film, the club brought it to the stadium wall."
+    },
+    {
+     "kind": "stat",
+     "value": "2–1",
+     "label": "Liverpool v Tottenham, matchday 16",
+     "note": "The installation came on a winning afternoon, Liverpool's second victory in a row in all competitions"
+    },
+    {
+     "kind": "table",
+     "title": "How the goals came",
+     "rows": [
+      {
+       "n": "37'",
+       "name": "Cody Gakpo",
+       "club": "Individual effort into the bottom-right corner",
+       "value": "1–0",
+       "hl": true
+      },
+      {
+       "n": "55'",
+       "name": "James Maddison",
+       "club": "Tottenham equalise",
+       "value": "1–1"
+      },
+      {
+       "n": "83'",
+       "name": "Cody Gakpo",
+       "club": "Close-range header from Bradley Barcola's delivery",
+       "value": "2–1",
+       "hl": true
+      }
+     ],
+     "note": "Liverpool are third with 29 points."
+    }
+   ]
+  },
+  {
    "id": "1000484176",
    "type": "news",
    "title": "Bayern believe they can price Rio Ngumoha away from Liverpool in 2027 — reports",
