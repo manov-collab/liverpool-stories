@@ -4,6 +4,433 @@
  },
  "stories": [
   {
+   "id": "ext-isak-numbers",
+   "type": "external",
+   "title": "Five league games without a goal: what the numbers say about Alexander Isak",
+   "published": "2026-12-20T12:16:06Z",
+   "image": "img/isak-numbers.webp",
+   "focus": "50% 50%",
+   "credit": "Getty Images",
+   "tags": [
+    "Alexander Isak",
+    "Football stats",
+    "Andoni Iraola",
+    "Hugo Ekitike",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "0",
+     "label": "goals in his last five Premier League matches",
+     "note": "From 13 shots worth 2.77 expected goals. Data: FotMob"
+    },
+    {
+     "kind": "table",
+     "title": "The five blanks, by expected goals",
+     "rows": [
+      {
+       "n": "22.11",
+       "name": "Manchester United",
+       "club": "6 shots",
+       "value": "1.32",
+       "hl": true
+      },
+      {
+       "n": "29.11",
+       "name": "Everton",
+       "club": "3 shots",
+       "value": "0.68",
+       "hl": true
+      },
+      {
+       "n": "02.12",
+       "name": "Sunderland",
+       "club": "1 shot",
+       "value": "0.60",
+       "hl": true
+      },
+      {
+       "n": "05.12",
+       "name": "Chelsea",
+       "club": "1 shot",
+       "value": "0.03"
+      },
+      {
+       "n": "12.12",
+       "name": "Leeds",
+       "club": "2 shots",
+       "value": "0.15"
+      }
+     ],
+     "note": "First three matches: 2.60 xG. Last two: 0.18."
+    },
+    {
+     "kind": "text",
+     "heading": "Two different problems",
+     "body": "Against United, Everton and Sunderland the chances came and went. Against Chelsea and Leeds there were barely any chances to miss."
+    },
+    {
+     "kind": "line",
+     "title": "Touches per league match",
+     "highlight": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "points": [
+      {
+       "label": "NEW",
+       "value": 28
+      },
+      {
+       "label": "NFO",
+       "value": 14
+      },
+      {
+       "label": "IPS",
+       "value": 29
+      },
+      {
+       "label": "FUL",
+       "value": 15
+      },
+      {
+       "label": "BOU",
+       "value": 34
+      },
+      {
+       "label": "BRE",
+       "value": 16
+      },
+      {
+       "label": "BHA",
+       "value": 20
+      },
+      {
+       "label": "ARS",
+       "value": 25
+      },
+      {
+       "label": "CRY",
+       "value": 29
+      },
+      {
+       "label": "MUN",
+       "value": 39
+      },
+      {
+       "label": "EVE",
+       "value": 31
+      },
+      {
+       "label": "SUN",
+       "value": 11
+      },
+      {
+       "label": "CHE",
+       "value": 15
+      },
+      {
+       "label": "LEE",
+       "value": 19
+      }
+     ],
+     "note": "November highlighted. Figures cover the minutes he played. Data: FotMob"
+    },
+    {
+     "kind": "versus",
+     "title": "Three days apart",
+     "left": "v Everton",
+     "right": "v Sunderland",
+     "rows": [
+      {
+       "label": "Liverpool possession",
+       "l": "64%",
+       "r": "69%",
+       "win": "none"
+      },
+      {
+       "label": "Minutes",
+       "l": 90,
+       "r": 90,
+       "win": "none"
+      },
+      {
+       "label": "Touches",
+       "l": 31,
+       "r": 11
+      },
+      {
+       "label": "Accurate passes",
+       "l": 19,
+       "r": 3
+      },
+      {
+       "label": "Passes leading to a shot",
+       "l": 2,
+       "r": 0
+      }
+     ],
+     "note": "29 November and 2 December."
+    },
+    {
+     "kind": "stat",
+     "value": "44",
+     "label": "touches at Club Brugge, his most involved match",
+     "note": "With 25 accurate passes and three passes leading to a shot, in a Champions League game where Liverpool had 46% of the ball"
+    },
+    {
+     "kind": "grid",
+     "title": "On the ball, per 90 in the league",
+     "cols": [
+      {
+       "h": "Isak",
+       "s": "Newcastle 24/25"
+      },
+      {
+       "h": "Ekitike",
+       "s": "Liverpool 25/26"
+      },
+      {
+       "h": "Isak",
+       "s": "Liverpool 26/27"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Touches",
+       "v": [
+        "36.56",
+        "37.04",
+        "25.24"
+       ]
+      },
+      {
+       "label": "Accurate passes",
+       "v": [
+        "16.39",
+        "15.27",
+        "10.17"
+       ]
+      },
+      {
+       "label": "Successful dribbles",
+       "v": [
+        "1.37",
+        "1.89",
+        "0.85"
+       ]
+      },
+      {
+       "label": "Line-breaking passes",
+       "v": [
+        "–",
+        "2.34",
+        "2.56"
+       ]
+      }
+     ],
+     "note": "A dash means no comparable data. Data: StatMuse, FotMob"
+    },
+    {
+     "kind": "text",
+     "heading": "What Iraola has asked for",
+     "body": "Before the Merseyside derby the head coach explained that he wants Isak involved in building attacks. He has the technique to help move the ball and then finish from better positions."
+    },
+    {
+     "kind": "grid",
+     "title": "In front of goal, league only",
+     "cols": [
+      {
+       "h": "Isak",
+       "s": "Newcastle 24/25"
+      },
+      {
+       "h": "Ekitike",
+       "s": "Liverpool 25/26"
+      },
+      {
+       "h": "Isak",
+       "s": "Liverpool 26/27"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Touches in the box / 90",
+       "v": [
+        "6.92",
+        "6.76",
+        "5.82"
+       ]
+      },
+      {
+       "label": "Shots / 90",
+       "v": [
+        "3.23",
+        "3.23",
+        "2.95"
+       ]
+      },
+      {
+       "label": "xG / 90",
+       "v": [
+        "0.67",
+        "0.49",
+        "0.59"
+       ]
+      },
+      {
+       "label": "xG per shot",
+       "v": [
+        "0.208",
+        "0.152",
+        "0.201"
+       ]
+      },
+      {
+       "label": "Non-penalty goals / 90",
+       "v": [
+        "0.62",
+        "0.55",
+        "0.54"
+       ]
+      },
+      {
+       "label": "Non-penalty conversion",
+       "v": [
+        "20.0%",
+        "16.9%",
+        "18.4%"
+       ]
+      }
+     ],
+     "note": "The quality of his chances is close to his last Newcastle season. Data: StatMuse, FotMob"
+    },
+    {
+     "kind": "table",
+     "title": "Where his seven league goals came from",
+     "rows": [
+      {
+       "n": "",
+       "name": "Other open play",
+       "club": "26 shots, 5.07 xG",
+       "value": 6,
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Fast attacks",
+       "club": "8 shots, 1.39 xG",
+       "value": 1
+      },
+      {
+       "n": "",
+       "name": "After corners",
+       "club": "4 shots, 1.17 xG",
+       "value": 0
+      }
+     ],
+     "note": "He does not need space in behind to score. Data: FotMob"
+    },
+    {
+     "kind": "stat",
+     "value": "4",
+     "label": "league goals with his left foot",
+     "note": "Already his best total in a Premier League season"
+    },
+    {
+     "kind": "grid",
+     "title": "Is he tired? Running per 90",
+     "cols": [
+      {
+       "h": "First 9",
+       "s": "750 min"
+      },
+      {
+       "h": "MUN, EVE, SUN",
+       "s": "265 min"
+      },
+      {
+       "h": "CHE, LEE",
+       "s": "144 min"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Distance, km",
+       "v": [
+        "9.76",
+        "9.46",
+        "9.86"
+       ]
+      },
+      {
+       "label": "Sprints",
+       "v": [
+        "12.72",
+        "12.91",
+        "15.63"
+       ]
+      },
+      {
+       "label": "Sprint distance, m",
+       "v": [
+        "248",
+        "309",
+        "339"
+       ]
+      }
+     ],
+     "note": "He is sprinting more, not less. Data: FotMob"
+    },
+    {
+     "kind": "text",
+     "heading": "The workload",
+     "body": "Isak has started 14 of Liverpool's 15 league matches, on top of the Champions League, Sweden and a summer World Cup. Iraola then left him on the bench for all 90 minutes of the League Cup tie with Bournemouth, a deliberate rest."
+    },
+    {
+     "kind": "versus",
+     "title": "Off the ball, per 90",
+     "left": "Ekitike 25/26",
+     "right": "Isak 26/27",
+     "rows": [
+      {
+       "label": "Possession regains",
+       "l": "2.09",
+       "r": "1.48",
+       "win": "l"
+      },
+      {
+       "label": "Wins in final third",
+       "l": "0.70",
+       "r": "0.47",
+       "win": "l"
+      },
+      {
+       "label": "Distance, km",
+       "l": "11.31",
+       "r": "9.70",
+       "win": "l"
+      },
+      {
+       "label": "Sprints",
+       "l": "12.53",
+       "r": "13.12",
+       "win": "r"
+      }
+     ],
+     "note": "Data: FotMob"
+    },
+    {
+     "kind": "text",
+     "heading": "The open question",
+     "body": "Liverpool have seen the involved Isak of late November and the scorer of the autumn. They have not yet had both at once."
+    }
+   ]
+  },
+  {
    "id": "ext-adidas-retro-kits",
    "type": "external",
    "title": "Liverpool's 1980s-style away kit is one piece of a much bigger adidas retro push",

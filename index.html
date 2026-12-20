@@ -148,6 +148,25 @@ button{font:inherit;color:inherit;cursor:pointer}
 .rrow .who2 span{font-size:12px;color:rgba(255,255,255,.7)}
 .rrow .val{font-family:var(--display);font-weight:800;font-size:30px;font-variant-numeric:tabular-nums}
 .rrow.hl .val{color:var(--gold)}
+.gridt{display:grid;gap:0 8px;align-items:center}
+.gridt>div{padding:9px 0;border-top:1px solid rgba(255,255,255,.16)}
+.gridt .gh{border-top:0;display:flex;flex-direction:column;gap:1px;text-align:right;line-height:1.15;align-self:end}
+.gridt .gh b{font-family:var(--display);font-weight:700;font-size:17px;text-transform:uppercase}
+.gridt .gh span{font-size:10.5px;color:rgba(255,255,255,.7)}
+.gridt .gl{font-size:13.5px;font-weight:600;line-height:1.2}
+.gridt .gv{font-family:var(--display);font-weight:700;font-size:clamp(19px,6.2cqw,26px);text-align:right;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.72)}
+.gridt .last b,.gridt .gv.last{color:var(--gold)}
+.linec{width:100%;height:auto;overflow:visible}
+.linec .band{fill:rgba(208,20,44,.28)}
+.linec .axis{stroke:rgba(255,255,255,.25);stroke-width:1}
+.linec .seg{stroke:rgba(255,255,255,.6);stroke-width:2}
+.linec .seg.hi{stroke:var(--gold)}
+.linec .dot{fill:var(--chalk)}
+.linec .dot.hi{fill:var(--gold)}
+.linec text{font-family:var(--body);text-anchor:middle;fill:var(--chalk)}
+.linec .val{font-size:11px;font-weight:600}
+.linec .val.hi{fill:var(--gold)}
+.linec .lab{font-size:7.6px;fill:rgba(255,255,255,.7);letter-spacing:.02em}
 .vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px 12px;align-items:center}
 .vs .name{font-family:var(--display);font-weight:700;font-size:24px;line-height:1;text-transform:uppercase}
 .vs .name.r{text-align:right}
@@ -414,6 +433,34 @@ function drawSlide(s, sl) {
         box.append(holder, a, note);
       } else box.append(a);
     }
+  } else if (sl.kind === 'grid') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const n = sl.cols.length, g = el('div', 'gridt'); g.style.gridTemplateColumns = '1.25fr ' + 'minmax(0,1fr) '.repeat(n);
+    g.append(el('div', 'gh'));
+    sl.cols.forEach((c, i) => { const h = el('div', 'gh' + (i === n - 1 ? ' last' : '')); h.append(el('b', '', c.h)); if (c.s) h.append(el('span', '', c.s)); g.append(h); });
+    for (const r of sl.rows) {
+      g.append(el('div', 'gl', r.label));
+      r.v.forEach((v, i) => g.append(el('div', 'gv' + (i === n - 1 ? ' last' : ''), v)));
+    }
+    box.append(g); if (sl.note) box.append(el('div', 'hint', sl.note));
+  } else if (sl.kind === 'line') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const NS = 'http://www.w3.org/2000/svg', W = 340, H = 240, padX = 14, top = 30, bot = 200;
+    const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('class', 'linec'); svg.setAttribute('role', 'img');
+    const vals = sl.points.map(p => +p.value || 0), max = Math.max(...vals, 1), hi = new Set(sl.highlight || []);
+    const X = i => padX + i * (W - 2 * padX) / Math.max(1, vals.length - 1), Y = v => bot - (v / max) * (bot - top);
+    const mk = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+    if (hi.size) { const ids = [...hi].sort((a, b) => a - b); svg.append(mk('rect', { x: X(ids[0]) - 10, y: 6, width: X(ids[ids.length - 1]) - X(ids[0]) + 20, height: H - 8, rx: 6, class: 'band' })); }
+    svg.append(mk('line', { x1: padX, x2: W - padX, y1: bot, y2: bot, class: 'axis' }));
+    for (let i = 1; i < vals.length; i++) svg.append(mk('line', { x1: X(i - 1), y1: Y(vals[i - 1]), x2: X(i), y2: Y(vals[i]), class: 'seg' + (hi.has(i) && hi.has(i - 1) ? ' hi' : '') }));
+    sl.points.forEach((p, i) => {
+      svg.append(mk('circle', { cx: X(i), cy: Y(vals[i]), r: 3.4, class: 'dot' + (hi.has(i) ? ' hi' : '') }));
+      const v = mk('text', { x: X(i), y: Y(vals[i]) - 8, class: 'val' + (hi.has(i) ? ' hi' : '') }); v.textContent = p.value; svg.append(v);
+      const l = mk('text', { x: X(i), y: bot + 16, class: 'lab' }); l.textContent = p.label; svg.append(l);
+    });
+    box.append(svg); if (sl.note) box.append(el('div', 'hint', sl.note));
   } else if (sl.kind === 'table') {
     box.classList.add('mid');
     if (sl.title) box.append(el('div', 'kick', sl.title));
@@ -427,7 +474,7 @@ function drawSlide(s, sl) {
   } else if (sl.kind === 'versus') {
     box.classList.add('mid');
     if (sl.title) box.append(el('div', 'kick', sl.title));
-    const g = el('div', 'vs' + (sl.rows.length > 4 ? ' dense' : '')); g.append(el('div', 'name', sl.left), el('div', 'x', 'vs'), el('div', 'name r', sl.right));
+    const g = el('div', 'vs' + (sl.rows.length > 4 || sl.rows.some(r => String(r.l).length > 3 || String(r.r).length > 3) ? ' dense' : '')); g.append(el('div', 'name', sl.left), el('div', 'x', 'vs'), el('div', 'name r', sl.right));
     for (const r of sl.rows) {
       g.append(el('hr'));
       const lw = r.win ? r.win === 'l' : r.low ? r.l < r.r : r.l > r.r, rw = r.win ? r.win === 'r' : r.low ? r.r < r.l : r.r > r.l;
