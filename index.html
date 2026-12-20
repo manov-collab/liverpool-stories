@@ -359,7 +359,7 @@ function drawSlide(s, sl) {
   const box = $('slide'); box.textContent = ''; box.className = 'slide';
   const kicker = (s.tags || []).find(t => !GENERIC.has(t)) || 'Liverpool';
   if (sl.kind === 'cover') {
-    box.append(el('div', 'kick', kicker), el('h2', s.title.length > 70 ? 'long' : '', s.title), el('div', 'hint', 'Tap right to continue, left to go back. Hold to pause.'));
+    box.append(el('div', 'kick', kicker), el('h2', s.title.length > 70 ? 'long' : '', s.title), el('div', 'hint', 'Tap right to continue, left to go back. Hold to pause. Swipe down to close, sideways for the next story.'));
     if (s.credit && s.image) box.append(el('div', 'credit', 'Photo: ' + s.credit));
   } else if (sl.kind === 'photo') {
     if (sl.heading) box.append(el('div', 'kick', sl.heading));
