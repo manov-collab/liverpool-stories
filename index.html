@@ -163,6 +163,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .ghostbtn{align-self:flex-start;background:rgba(255,255,255,.12);border:0;border-radius:999px;padding:9px 16px;font-size:14px}
 .xpost{max-height:52cqh;overflow:auto;border-radius:12px}
 .xpost:empty{display:none}
+.xpost.frame{max-height:none;overflow:hidden;height:62cqh;background:#000}
+.xpost.frame iframe{width:100%;height:100%;border:0;display:block}
+.slide.showing p.big,.slide.showing .hint{display:none}
+.slide.showing .xpost{order:-1}
+.slide.showing .kick{order:-2}
+.stage.is-paused .slide.showing~.paused{display:none}
 .paused{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;font-size:13px;display:none}
 .stage.is-paused .paused{display:block}
 .side{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);font-size:22px;display:none}
@@ -365,23 +371,33 @@ function drawSlide(s, sl) {
     box.classList.add('mid');
     if (sl.heading) box.append(el('div', 'kick', sl.heading));
     if (sl.body) box.append(el('p', 'big', sl.body));
-    const eu = safeUrl(sl.url), tid = eu && (eu.match(/\/status\/(\d+)/) || [])[1];
+    const eu = safeUrl(sl.url);
+    const tid = eu && /^https:\/\/(twitter|x)\.com\//.test(eu) && (eu.match(/\/status\/(\d+)/) || [])[1];
+    const tg = eu && eu.match(/^https:\/\/t\.me\/+([A-Za-z0-9_]+)\/(\d+)/);
     if (eu) {
       setPausedSoon();
-      const holder = el('div', 'xpost');
-      if (tid) {
-        const show = el('button', 'cta', 'Show the post here'); show.type = 'button';
+      const holder = el('div', 'xpost'), who = tid ? 'X' : tg ? 'Telegram' : '';
+      if (who) {
+        const show = el('button', 'cta', sl.show || 'Show the post here'); show.type = 'button';
+        const shown = () => { show.remove(); box.classList.add('showing'); };
         show.addEventListener('click', () => {
-          setPaused(true); show.disabled = true; show.textContent = 'Loading the post';
+          setPaused(true);
+          if (tg) {
+            const f = document.createElement('iframe');
+            f.src = 'https://t.me/' + tg[1] + '/' + tg[2] + '?embed=1&dark=1'; f.title = 'Telegram post';
+            f.allow = 'autoplay; fullscreen'; f.setAttribute('allowfullscreen', ''); f.loading = 'eager';
+            holder.classList.add('frame'); holder.append(f); shown(); return;
+          }
+          show.disabled = true; show.textContent = 'Loading the post';
           loadX().then(tw => tw.widgets.createTweet(tid, holder, { theme: 'dark', dnt: true, align: 'center' }))
-            .then(node => { if (node) show.remove(); else show.textContent = 'The post did not load'; })
+            .then(node => { if (node) shown(); else show.textContent = 'The post did not load'; })
             .catch(() => { show.textContent = 'The post did not load'; });
         });
         box.append(show);
       }
-      const a = el('a', tid ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
+      const a = el('a', who ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
       box.append(a, holder);
-      if (tid) box.append(el('div', 'hint', 'Showing the post loads content from X, which may set its own cookies.'));
+      if (who) box.append(el('div', 'hint', 'Showing the post loads content from ' + who + ', which may set its own cookies.'));
     }
   } else if (sl.kind === 'table') {
     box.classList.add('mid');
