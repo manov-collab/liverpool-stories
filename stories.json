@@ -8,15 +8,18 @@
    "type": "external",
    "title": "Liverpool's 1980s-style away kit is one piece of a much bigger adidas retro push",
    "published": "2026-12-20T11:17:49Z",
-   "image": "",
+   "image": "img/kits-liverpool-promo.webp",
    "tags": [
     "Kits",
     "adidas",
-    "Premier League"
+    "Premier League",
+    "Bundesliga"
    ],
    "slides": [
     {
-     "kind": "text",
+     "kind": "photo",
+     "image": "img/kits-liverpool-match.webp",
+     "focus": "62% 30%",
      "heading": "The Liverpool kit",
      "body": "This season's away shirt goes back to the mid-1980s: white with red and grey details and the historic bird. The fabric pattern takes its cue from old Anfield match tickets."
     },
@@ -24,6 +27,32 @@
      "kind": "text",
      "heading": "First seen in Ibiza",
      "body": "The shirt was first shown by Calvin Harris, a Liverpool fan, in the middle of a DJ set on the island."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-legends.webp",
+     "focus": "45% 50%",
+     "heading": "Where it started",
+     "body": "In August 2024, for its 75th anniversary, adidas put the trefoil back on the third kits of five clubs and launched them with club legends."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-2024-real.webp",
+     "focus": "50% 35%",
+     "heading": "The 2024 originals",
+     "body": "That first set went beyond the logo. Real Madrid's third shirt was dark grey with a polo collar."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-2024-juve.webp",
+     "focus": "45% 30%",
+     "heading": "The 2024 originals",
+     "body": "Juventus got dark blue with gold details, and Bayern's shirt brought back a club crest from the 1970s."
+    },
+    {
+     "kind": "text",
+     "heading": "Then the national teams",
+     "body": "In March 2026 adidas showed away kits for 25 national teams. It put the trefoil on World Cup shirts for the first time in 36 years."
     },
     {
      "kind": "bars",
@@ -44,22 +73,107 @@
      ]
     },
     {
+     "kind": "photo",
+     "image": "img/kits-real.webp",
+     "focus": "50% 50%",
+     "heading": "Real Madrid",
+     "body": "An unusual dark green, with cream details and a geometric pattern built from the initials RMCF."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-arsenal.webp",
+     "focus": "50% 50%",
+     "heading": "Arsenal",
+     "body": "A rework of the early-1990s Bruised Banana shirt. The zigzags stay, but the base is navy instead of yellow."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-manutd.webp",
+     "focus": "40% 50%",
+     "heading": "Manchester United",
+     "body": "A blue away shirt that nods to the 1986–88 kit. Its wavy stripes are inspired by the River Irwell, which runs near Old Trafford."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-ajax.webp",
+     "focus": "53% 50%",
+     "heading": "Ajax",
+     "body": "Black with orange details and nine memorable moments from club history drawn into the fabric. It is the first Ajax match shirt to carry the trefoil."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-roma.webp",
+     "focus": "46% 50%",
+     "heading": "Roma",
+     "body": "A light shirt with a yellow and red band, the 1938 emblem, and the words Roma chiamò on the collar."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-juventus.webp",
+     "focus": "57% 50%",
+     "heading": "Juventus",
+     "body": "Pink, the colour the club wore in the late 19th century before the black and white stripes, with a faint zebra pattern."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-bayern.webp",
+     "focus": "50% 50%",
+     "heading": "Bayern Munich",
+     "body": "White with a polo collar, red and blue details and a historic crest, in the spirit of the 1990s and early 2000s."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-villa.webp",
+     "focus": "14% 50%",
+     "heading": "Aston Villa",
+     "body": "Black and gold, with a pattern of the gas lamps around Villa Park and a star for the 1982 European Cup."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-koln.webp",
+     "focus": "50% 50%",
+     "heading": "Köln",
+     "body": "A red shirt with thin white pinstripes, revived from the turn of the 1970s and 1980s."
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-schalke.webp",
+     "focus": "57% 50%",
+     "heading": "Schalke",
+     "body": "White with navy, a polo collar and a historic emblem. At €99.95 it cost ten euros more than last year's shirt, and fans still queued for hundreds of metres."
+    },
+    {
      "kind": "stat",
      "value": "40,000",
      "label": "Schalke retro shirts sold in two and a half hours",
-     "note": "A club record. More than 20,000 pre-orders followed"
+     "note": "A club record. In the whole of the previous season Schalke sold about 75,000 shirts"
+    },
+    {
+     "kind": "photo",
+     "image": "img/kits-eintracht.webp",
+     "focus": "51% 50%",
+     "heading": "Eintracht Frankfurt",
+     "body": "The away shirt with the historic eagle drew 12,000 orders on its first day, a club best, and passed 23,000 within two weeks."
+    },
+    {
+     "kind": "stat",
+     "value": "70,000",
+     "label": "Hamburg anniversary shirts sold or pre-ordered in six days",
+     "note": "Released in February 2026 to mark the club's 1,887 Bundesliga matches. Another club record"
     },
     {
      "kind": "text",
      "heading": "Beyond the stadium",
-     "body": "Football shirts are now bought as fashion. Vintage seller Classic Football Shirts grew revenue by 26% to £40.1m in its latest reported year."
+     "body": "Shirts are now bought as fashion. Depop searches for football shirts doubled from January 2026, GQ reported, and Classic Football Shirts grew revenue by 26% to £40.1m."
     },
     {
      "kind": "text",
      "heading": "The doubt",
-     "body": "Footy Headlines counted only four collar designs across the retro away kits. If every club looks back every season, the appeal may wear thin."
+     "body": "Footy Headlines counted only four collar designs across the retro away kits, and reports the trefoil will stay for 2027/28. If every club looks back every season, the appeal may wear thin."
     }
-   ]
+   ],
+   "focus": "100% 50%",
+   "credit": "adidas, clubs, Getty Images"
   },
   {
    "id": "1000484035",

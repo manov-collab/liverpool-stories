@@ -121,6 +121,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .kick{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--gold)}
 .slide h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,9.4cqw,46px);line-height:1;margin:0;text-transform:uppercase;text-wrap:balance}
 .slide p.big{font-size:clamp(20px,6cqw,27px);line-height:1.28;font-weight:500;margin:0}
+.slide p.big.cap{font-size:clamp(17px,5cqw,22px);line-height:1.3}
 .hint{font-size:13px;color:rgba(255,255,255,.7)}
 .credit{font-size:11px;color:rgba(255,255,255,.55)}
 .stat .num{font-family:var(--display);font-weight:800;font-size:clamp(120px,46cqw,220px);line-height:.82;color:var(--gold);font-variant-numeric:tabular-nums}
@@ -318,8 +319,12 @@ function show() {
   const s = P.queue[P.si]; if (!s) return close();
   const list = slidesOf(s), sl = list[P.li];
   seen.add(s.id); saveSeen();
-  const bg = $('bg'); bg.style.setProperty('--bg', backOf(s)); bg.classList.toggle('dim', sl.kind !== 'cover');
-  if ($('bgimg').dataset.id !== s.id) { $('bgimg').dataset.id = s.id; photo($('bgimg'), bg, s.image, s.focus); }
+  const bg = $('bg'); bg.style.setProperty('--bg', backOf(s));
+  /* a slide can bring its own photo; otherwise the story's cover photo sits dimmed behind the text */
+  const im = sl.image || s.image, fo = sl.image ? sl.focus : s.focus, key = s.id + '|' + im;
+  bg.classList.toggle('dim', sl.kind !== 'cover' && !sl.image);
+  if ($('bgimg').dataset.id !== key) { $('bgimg').dataset.id = key; photo($('bgimg'), bg, im, fo); }
+  const nx = list[P.li + 1]; if (nx && nx.image && imgUrl(nx.image)) { const pre = new Image(); pre.src = imgUrl(nx.image); }
   $('ghost').textContent = initials((s.tags || []).find(t => !GENERIC.has(t)) || 'LFC');
   $('pwho').textContent = P.topic === 'Latest' ? 'Liverpool · Latest' : 'Liverpool · ' + P.topic;
   $('pwhen').textContent = [ago(s.published), s.type === 'external' ? (s.via || '') : 'tribuna.com'].filter(Boolean).join(' · ');
@@ -348,6 +353,10 @@ function drawSlide(s, sl) {
   if (sl.kind === 'cover') {
     box.append(el('div', 'kick', kicker), el('h2', s.title.length > 70 ? 'long' : '', s.title), el('div', 'hint', 'Tap right to continue, left to go back. Hold to pause.'));
     if (s.credit && s.image) box.append(el('div', 'credit', 'Photo: ' + s.credit));
+  } else if (sl.kind === 'photo') {
+    if (sl.heading) box.append(el('div', 'kick', sl.heading));
+    if (sl.body) box.append(el('p', 'big cap', sl.body));
+    if (sl.credit) box.append(el('div', 'credit', 'Photo: ' + sl.credit));
   } else if (sl.kind === 'text') {
     box.classList.add('mid');
     if (sl.heading) box.append(el('div', 'kick', sl.heading));
