@@ -4,6 +4,146 @@
  },
  "stories": [
   {
+   "id": "ext-kodansha-manga",
+   "type": "external",
+   "title": "Five years of Liverpool and Kodansha: how manga found its way to Anfield",
+   "published": "2026-12-20T12:18:39Z",
+   "image": "img/manga-impossible.webp",
+   "focus": "26% 30%",
+   "credit": "Kodansha, Liverpool FC",
+   "tags": [
+    "Kodansha",
+    "Manga",
+    "Liverpool Women"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Who Kodansha are",
+     "body": "One of Japan's biggest publishers, founded in 1909. Its football manga include DAYS, Giant Killing and Blue Lock."
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-cup2015.webp",
+     "heading": "Football was already home ground",
+     "body": "In 2015 the Japan FA made Takeshi Tatsumi, the fictional coach from Giant Killing, the face of the Emperor's Cup posters and programme.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-japan-kit.webp",
+     "heading": "Summer 2022",
+     "body": "Readers of Giant Killing and Blue Lock saw Japan's World Cup kit on the page before adidas officially announced it.",
+     "fit": "contain"
+    },
+    {
+     "kind": "stat",
+     "value": "2021",
+     "label": "Liverpool become an official Kodansha partner",
+     "note": "That June the Creative Works programme began with the LFC Foundation, helping young people in the city into creative careers"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-inspired.webp",
+     "heading": "2022: the first manga",
+     "body": "Tsuyoshi Yasuda, the creator of DAYS, drew inspiRED. One boy in Japan dreams of becoming a manga artist, one in England of playing for Liverpool.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-minamino-book.webp",
+     "heading": "A book as well",
+     "body": "In that first season Kodansha also published a book by Takumi Minamino, who was still a Liverpool player at the time.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-tate-wall.webp",
+     "heading": "July 2023: Tate Liverpool",
+     "body": "Japanese artists showed work featuring the city, Jürgen Klopp and the club's players. In the same month the deal was extended early and widened to the women's team.",
+     "focus": "40% 50%"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-tate-room.webp",
+     "heading": "July 2023: Tate Liverpool",
+     "body": "One room of the exhibition was given over to Blue Lock.",
+     "focus": "30% 50%"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-programme-spurs.webp",
+     "heading": "2024: on the matchday programme",
+     "body": "Manga artwork covered the programme for the Tottenham match. Yasuda also drew a new mural for the Kodansha Corner at the stadium.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-boards.webp",
+     "heading": "2024: and around the pitch",
+     "body": "The manga branding appeared on the advertising boards along the touchline at Anfield.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-bluelock.webp",
+     "heading": "October 2024: Blue Lock",
+     "body": "The first five volumes got limited covers with the main characters in Liverpool shirts, timed for the second season of the anime. In November, Comic Con Liverpool showed the club's real players drawn in Blue Lock style.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-programme-ipswich.webp",
+     "heading": "January 2025: a shojo cover",
+     "body": "Ema Toyama, the artist of Vampire Dormitory, drew the programme cover for the Ipswich match in shojo style, the manga tradition aimed at girls and young women.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-women-drawing.webp",
+     "heading": "Liverpool Women write their own",
+     "body": "Players were asked which magic power they would want on the pitch. Fuka Nagano: turning team-mates into giants. Grace Fisk: reading the opponent's tactics in advance. Hannah Silcock: supernatural speed.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-women-art.webp",
+     "heading": "Drawn by two artists",
+     "body": "Ema Toyama and Chihiro Kanisawa turned those ideas into artwork.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-penalty-room.webp",
+     "heading": "July 2025: Shibuya, Tokyo",
+     "body": "At the exhibition Where Impossible Happens, visitors went down to a basement and took the deciding penalty of the 2005 Champions League final in Istanbul themselves.",
+     "fit": "contain"
+    },
+    {
+     "kind": "photo",
+     "image": "img/manga-tokyo-wall.webp",
+     "heading": "Eight metres tall",
+     "body": "The building's facade carried Yasuda's illustration of Liverpool's title celebrations. He also adapted the Istanbul story for the exhibition.",
+     "focus": "45% 55%"
+    },
+    {
+     "kind": "text",
+     "heading": "On the shirts",
+     "body": "For the 2025 Asia tour match against Yokohama F. Marinos, calligrapher Riu Akizuki designed the names and numbers in traditional shodo brushwork."
+    },
+    {
+     "kind": "text",
+     "heading": "2026",
+     "body": "A quieter year. Masa Ichikawa drew Hugo Ekitike for the Tottenham programme, and in November Kodansha ran an art workshop in Liverpool about yokai, the creatures of Japanese folklore."
+    },
+    {
+     "kind": "text",
+     "heading": "Why both sides do it",
+     "body": "Kodansha reaches European football fans. Liverpool become part of what young manga readers and anime viewers grow up with, and hope to meet them one day at Anfield."
+    }
+   ]
+  },
+  {
    "id": "ext-isak-numbers",
    "type": "external",
    "title": "Five league games without a goal: what the numbers say about Alexander Isak",

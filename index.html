@@ -122,6 +122,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .kick{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--gold)}
 .slide h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,9.4cqw,46px);line-height:1;margin:0;text-transform:uppercase;text-wrap:balance}
 .slide p.big{font-size:clamp(20px,6cqw,27px);line-height:1.28;font-weight:500;margin:0}
+.slide img.inl{width:100%;max-height:52cqh;object-fit:contain;border-radius:10px;background:rgba(0,0,0,.35)}
 .slide p.big.cap{font-size:clamp(17px,5cqw,22px);line-height:1.3}
 .hint{font-size:13px;color:rgba(255,255,255,.7)}
 .credit{font-size:11px;color:rgba(255,255,255,.55)}
@@ -348,8 +349,9 @@ function show() {
   seen.add(s.id); saveSeen();
   const bg = $('bg'); bg.style.setProperty('--bg', backOf(s));
   /* a slide can bring its own photo; otherwise the story's cover photo sits dimmed behind the text */
-  const im = sl.image || s.image, fo = sl.image ? sl.focus : s.focus, key = s.id + '|' + im;
-  bg.classList.toggle('dim', sl.kind !== 'cover' && !sl.image);
+  const own = sl.image && sl.fit !== 'contain';
+  const im = own ? sl.image : s.image, fo = own ? sl.focus : s.focus, key = s.id + '|' + im;
+  bg.classList.toggle('dim', sl.kind !== 'cover' && !own);
   if ($('bgimg').dataset.id !== key) { $('bgimg').dataset.id = key; photo($('bgimg'), bg, im, fo); }
   const nx = list[P.li + 1]; if (nx && nx.image && imgUrl(nx.image)) { const pre = new Image(); pre.src = imgUrl(nx.image); }
   $('ghost').textContent = initials((s.tags || []).find(t => !GENERIC.has(t)) || 'LFC');
@@ -384,6 +386,10 @@ function drawSlide(s, sl) {
     if (P.firstId === s.id) box.append(el('div', 'hint', 'Tap right to continue, left to go back. Hold to pause. Swipe down to close, sideways for the next story.'));
     if (s.credit && s.image) box.append(el('div', 'credit', 'Photo: ' + s.credit));
   } else if (sl.kind === 'photo') {
+    if (sl.fit === 'contain' && imgUrl(sl.image)) {
+      /* wide or text-heavy pictures are shown whole, above the caption, instead of being cropped to the screen */
+      box.classList.add('mid'); const pic = el('img', 'inl'); pic.alt = sl.alt || ''; pic.src = imgUrl(sl.image); box.append(pic);
+    }
     if (sl.heading) box.append(el('div', 'kick', sl.heading));
     if (sl.body) box.append(el('p', 'big cap', sl.body));
     if (sl.credit) box.append(el('div', 'credit', 'Photo: ' + sl.credit));
