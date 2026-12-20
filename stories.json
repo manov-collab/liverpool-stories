@@ -4,6 +4,53 @@
  },
  "stories": [
   {
+   "id": "1000484153",
+   "type": "news",
+   "title": "Liverpool U21 boss pleased with Giovanni Leoni progress as player plays first 90 mins since injury",
+   "link": "https://tribuna.com/en/news/2026-12-20-liverpool-u21-boss-pleased-with-giovanni-leoni-progress-as-player-plays-first-90-mins-sin/",
+   "published": "2026-12-20T12:55:00Z",
+   "author": "Michael Ellis",
+   "via": "This Is Anfield",
+   "image": "img/1000484153.webp",
+   "focus": "71% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Giovanni Leoni",
+    "Robert Page",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "90",
+     "label": "minutes for the U21s",
+     "note": "Giovanni Leoni's first full match since his injury"
+    },
+    {
+     "kind": "text",
+     "heading": "The background",
+     "body": "The 19-year-old centre-back played his first and so far only first-team game in September 2025."
+    },
+    {
+     "kind": "quote",
+     "text": "The more minutes you play in games, the stronger and fitter and more match-fit you become.",
+     "by": "Rob Page, Liverpool U21 head coach"
+    },
+    {
+     "kind": "text",
+     "heading": "Has he improved?",
+     "body": "Asked whether he has seen progress in recent weeks, Page said yes, 100 percent. Luke Chambers also played the full 90, and both did really well."
+    },
+    {
+     "kind": "stat",
+     "value": "3",
+     "label": "games for the U21s so far",
+     "note": "His workload has been built up gradually. First-team involvement is the next step, likely in the coming weeks"
+    }
+   ]
+  },
+  {
    "id": "1000484138",
    "type": "news",
    "title": "'He's been carrying the team forward': Andy Robertson 'delighted' for Florian Wirtz",
