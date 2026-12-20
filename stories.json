@@ -4,6 +4,48 @@
  },
  "stories": [
   {
+   "id": "1000484243",
+   "type": "news",
+   "title": "Bayern Munich ready to secure Rio Ngumoha signing in January window, talks ongoing for agreement – reports",
+   "link": "https://tribuna.com/en/news/2026-12-20-bayern-munich-ready-to-secure-rio-ngumoha-signing-in-january-window-talks-ongoing-for-agr/",
+   "published": "2026-12-20T14:35:00Z",
+   "author": "Uttiyo Sarkar",
+   "via": "Florian Plettenberg",
+   "image": "img/1000484243.webp",
+   "focus": "54% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Rio Ngumoha",
+    "Transfers",
+    "Bayern",
+    "Premier League",
+    "Bundesliga"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The claim",
+     "body": "Bayern Munich believe they could complete the signing of Rio Ngumoha as early as the January 2027 window, according to journalist Florian Plettenberg."
+    },
+    {
+     "kind": "text",
+     "heading": "Personal terms",
+     "body": "Ngumoha has reportedly reached a verbal agreement with Bayern already. Contract length, salary and bonuses are all said to be settled."
+    },
+    {
+     "kind": "text",
+     "heading": "Who is driving it",
+     "body": "Sporting director Max Eberl is working on the deal, and talks continue between the club and the winger's representatives. He remains Bayern's dream target."
+    },
+    {
+     "kind": "stat",
+     "value": "2028",
+     "label": "his Liverpool contract runs to the end of June",
+     "note": "If he does not extend soon, Bayern plan to approach Liverpool to finalise a January deal"
+    }
+   ]
+  },
+  {
    "id": "349695",
    "type": "blog",
    "title": "Liverpool project iconic Japanese anime AKIRA onto Anfield wall ahead of 2-1 victory over Tottenham",
