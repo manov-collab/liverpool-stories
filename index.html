@@ -114,7 +114,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .phead .who{flex:1;min-width:0;font-size:13px;line-height:1.2}
 .phead .who b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .phead .who span{color:rgba(255,255,255,.7)}
-.phead button{background:none;border:0;width:40px;height:40px;font-size:24px;line-height:1;border-radius:50%}
+.phead button{background:none;border:0;width:46px;height:46px;font-size:24px;line-height:1;border-radius:50%}
+#closeBtn{font-size:34px}
 .phead button:hover{background:rgba(255,255,255,.12)}
 .slide{position:absolute;inset:76px 22px 34px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;z-index:2}
 .slide.mid{justify-content:center}
@@ -298,12 +299,19 @@ const slidesOf = s => [{ kind: 'cover' }, ...(s.slides || []), ...(s.link || s.v
 function open(topic, queue, index) {
   P.topic = topic; P.queue = queue.slice(); P.si = index; P.li = 0;
   $('player').classList.add('on'); document.body.style.overflow = 'hidden';
+  /* an open story is its own history entry, so the phone's Back button closes the story, not the site */
+  if (!P.pushed) { try { history.pushState({ story: true }, ''); P.pushed = true; } catch {} }
   setPaused(false); show(); $('closeBtn').focus({ preventScroll: true });
 }
-function close() {
+function close(fromBack) {
+  if (!$('player').classList.contains('on')) return;
   cancelAnimationFrame(P.raf); $('player').classList.remove('on'); document.body.style.overflow = '';
+  $('bgimg').removeAttribute('src'); $('bgimg').dataset.id = ''; $('slide').textContent = '';
+  const pushed = P.pushed; P.pushed = false;
+  if (pushed && fromBack !== true) { try { history.back(); } catch {} }
   renderHome();
 }
+addEventListener('popstate', () => { if ($('player').classList.contains('on')) close(true); });
 let xLoad = null;
 function loadX() {
   return xLoad || (xLoad = new Promise((res, rej) => {
@@ -451,7 +459,7 @@ stage.addEventListener('pointerup', e => {
 });
 stage.addEventListener('pointercancel', () => { if (g) { clearTimeout(g.timer); if (g.held) setPaused(false); g = null; } });
 stage.addEventListener('contextmenu', e => e.preventDefault());
-$('closeBtn').addEventListener('click', close);
+$('closeBtn').addEventListener('click', () => close());
 $('pauseBtn').addEventListener('click', () => setPaused(!P.paused));
 $('prevStory').addEventListener('click', prevStory);
 $('nextStory').addEventListener('click', nextStory);
