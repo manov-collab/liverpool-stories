@@ -127,14 +127,25 @@
      "focus": "45% 55%"
     },
     {
-     "kind": "text",
+     "kind": "photo",
+     "fit": "contain",
+     "image": "img/manga-shirt.webp",
      "heading": "On the shirts",
      "body": "For the 2025 Asia tour match against Yokohama F. Marinos, calligrapher Riu Akizuki designed the names and numbers in traditional shodo brushwork."
     },
     {
-     "kind": "text",
+     "kind": "photo",
+     "fit": "contain",
+     "image": "img/manga-ekitike-programme.webp",
      "heading": "2026",
-     "body": "A quieter year. Masa Ichikawa drew Hugo Ekitike for the Tottenham programme, and in November Kodansha ran an art workshop in Liverpool about yokai, the creatures of Japanese folklore."
+     "body": "A quieter year. Masa Ichikawa drew Hugo Ekitike for the Tottenham programme in March, and in November Kodansha ran an art workshop in Liverpool about yokai, the creatures of Japanese folklore."
+    },
+    {
+     "kind": "photo",
+     "fit": "contain",
+     "image": "img/manga-seven-nil.webp",
+     "heading": "Big results, drawn",
+     "body": "Kodansha's artists also record landmark moments in manga form. One of them is the 7-0 win over Manchester United."
     },
     {
      "kind": "text",
