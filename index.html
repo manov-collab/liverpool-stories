@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liverpool Stories</title>
+<meta name="description" content="Liverpool news from Tribuna as tap-through stories.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120a0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: one dark matchday world. Home = topic rings + a wall of tall story tiles; player = 9:16 stage with progress bars. */
+:root{
+  --pitch:#120a0c;      /* page background, black biased to red */
+  --stand:#1f1215;      /* raised surfaces */
+  --line:#3a2227;       /* borders */
+  --kop:#d0142c;        /* Liverpool red, the accent */
+  --teal:#18b5a8;       /* secondary, the club's teal */
+  --gold:#f2dc6b;       /* highlights in numbers */
+  --chalk:#f6efe9;      /* main text */
+  --mist:#b9a8a6;       /* secondary text */
+  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--pitch);color:var(--chalk);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 56px;display:flex;flex-direction:column;gap:24px}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;gap:2px}
+.brand h1{font-family:var(--display);font-weight:800;font-size:44px;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.brand h1 span{color:var(--kop)}
+.brand p{margin:0;color:var(--mist);font-size:14px}
+.add{background:var(--kop);border:0;border-radius:999px;padding:10px 18px;font-weight:600}
+.add:hover{filter:brightness(1.12)}
+</style>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Liverpool <span>Stories</span></h1>
+      <p id="feedline">Prototype. Liverpool news as tap-through stories.</p>
+    </div>
+  </header>
+
+<style>
+.rings{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:thin}
+.ring{flex:0 0 auto;background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;width:78px}
+.ring i{font-style:normal;width:68px;height:68px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,var(--kop),var(--gold),var(--teal),var(--kop));display:block}
+.ring.seen i{background:var(--line)}
+.ring b{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;background:var(--stand);border:3px solid var(--pitch);font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.02em}
+.ring span{font-size:12px;color:var(--mist);text-align:center;line-height:1.2;max-width:78px;overflow-wrap:anywhere}
+.ring:hover span{color:var(--chalk)}
+</style>
+  <nav class="rings" id="rings" aria-label="Story topics"></nav>
+
+<style>
+.sechead{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.sechead h2{font-family:var(--display);font-weight:700;font-size:24px;text-transform:uppercase;margin:0;letter-spacing:.03em}
+.sechead small{color:var(--mist);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.tile{position:relative;aspect-ratio:3/4;border:0;border-radius:14px;overflow:hidden;padding:12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:8px;background:var(--stand)}
+.tile::before{content:"";position:absolute;inset:0;background:var(--bg);opacity:.95}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72))}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.tile.photo img{opacity:1}
+.tile img{z-index:0!important}
+.tile.photo::before{display:none}
+.tile.photo::after{z-index:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 15%,rgba(0,0,0,.9) 62%)}
+.tile>*{position:relative;z-index:1}
+.tile .tag{align-self:flex-start;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:999px}
+.tile h3{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.05;margin:0;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.tile .meta{font-size:12px;color:rgba(255,255,255,.78);margin-top:6px}
+.tile.seen{opacity:.55}
+.tile:hover{transform:translateY(-2px);transition:transform .15s}
+.note{color:var(--mist);font-size:13px;margin:0;max-width:65ch}
+</style>
+  <section>
+    <div class="sechead"><h2>Latest</h2><small id="count"></small></div>
+  </section>
+  <div class="grid" id="grid"></div>
+  <p class="note" id="status">Loading stories.</p>
+</div>
+
+<style>
+.player{position:fixed;inset:0;background:rgba(6,3,4,.94);display:none;align-items:center;justify-content:center;z-index:20}
+.player.on{display:flex}
+.stage{position:relative;height:100%;max-height:920px;aspect-ratio:9/16;max-width:100%;background:var(--stand);overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:none}
+@media (min-width:600px){.stage{height:calc(100% - 32px);border-radius:18px}}
+@media (max-aspect-ratio:9/16){.stage{width:100%;height:100%;aspect-ratio:auto;max-height:none}}
+.bg{position:absolute;inset:0;background:var(--bg)}
+.bg::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 26px),linear-gradient(180deg,rgba(0,0,0,.35),transparent 28%,transparent 55%,rgba(0,0,0,.6))}
+.bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.bg.photo img{opacity:1}
+.bg.photo:not(.dim)::after{background:linear-gradient(180deg,rgba(0,0,0,.45),transparent 22%,transparent 40%,rgba(0,0,0,.9) 70%)}
+.bg.photo.dim img{filter:brightness(.3) saturate(.8) blur(3px);transform:scale(1.04)}
+.bg.photo~.ghost{display:none}
+.slide h2.long{font-size:clamp(24px,7.4cqw,36px);line-height:1.04}
+.ghost{position:absolute;right:-12px;bottom:10%;font-family:var(--display);font-weight:800;font-size:260px;line-height:.8;color:rgba(255,255,255,.06);pointer-events:none;white-space:nowrap}
+.bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:3}
+.bars div{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden}
+.bars div u{display:block;height:100%;width:0;background:var(--chalk)}
+.phead{position:absolute;top:22px;left:12px;right:8px;display:flex;align-items:center;gap:10px;z-index:3}
+.phead .dot{width:34px;height:34px;border-radius:50%;background:var(--kop);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:15px;flex:0 0 auto}
+.phead .who{flex:1;min-width:0;font-size:13px;line-height:1.2}
+.phead .who b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phead .who span{color:rgba(255,255,255,.7)}
+.phead button{background:none;border:0;width:40px;height:40px;font-size:24px;line-height:1;border-radius:50%}
+.phead button:hover{background:rgba(255,255,255,.12)}
+.slide{position:absolute;inset:76px 22px 34px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;z-index:2}
+.slide.mid{justify-content:center}
+.kick{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--gold)}
+.slide h2{font-family:var(--display);font-weight:800;font-size:clamp(30px,9.4cqw,46px);line-height:1;margin:0;text-transform:uppercase;text-wrap:balance}
+.slide p.big{font-size:clamp(20px,6cqw,27px);line-height:1.28;font-weight:500;margin:0}
+.hint{font-size:13px;color:rgba(255,255,255,.7)}
+.credit{font-size:11px;color:rgba(255,255,255,.55)}
+.stat .num{font-family:var(--display);font-weight:800;font-size:clamp(120px,46cqw,220px);line-height:.82;color:var(--gold);font-variant-numeric:tabular-nums}
+.stat .num.long{font-size:clamp(70px,27cqw,128px);line-height:.9}
+.stat .lab{font-family:var(--display);font-weight:700;font-size:clamp(24px,7.4cqw,34px);line-height:1.05;text-transform:uppercase}
+.stat .sub{color:rgba(255,255,255,.8);font-size:16px}
+.quote .mark{font-family:var(--display);font-weight:800;font-size:120px;line-height:.5;color:var(--kop);height:50px}
+.quote blockquote{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(40px,12.5cqw,62px);line-height:1;text-transform:uppercase;text-wrap:balance}
+.quote blockquote.long{font-size:clamp(25px,7.8cqw,36px);line-height:1.12;text-transform:none}
+.quote cite{font-style:normal;color:rgba(255,255,255,.8);font-size:16px}
+.barrow{display:flex;flex-direction:column;gap:6px}
+.barrow .l{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:600;font-size:17px}
+.barrow .l b{font-family:var(--display);font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+.barrow .t{height:12px;border-radius:6px;background:rgba(255,255,255,.14);overflow:hidden}
+.barrow .t u{display:block;height:100%;border-radius:6px;background:var(--teal)}
+.barrow:first-of-type .t u{background:var(--gold)}
+.rank{display:flex;flex-direction:column;gap:6px}
+.rrow{display:grid;grid-template-columns:minmax(28px,auto) 1fr auto;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.08)}
+.rrow.hl{background:rgba(208,20,44,.55)}
+.rrow .pos{font-family:var(--display);font-weight:700;font-size:20px;color:rgba(255,255,255,.7);font-variant-numeric:tabular-nums}
+.rrow .who2{display:flex;flex-direction:column;min-width:0;line-height:1.15}
+.rrow .who2 b{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.rrow .who2 span{font-size:12px;color:rgba(255,255,255,.7)}
+.rrow .val{font-family:var(--display);font-weight:800;font-size:30px;font-variant-numeric:tabular-nums}
+.rrow.hl .val{color:var(--gold)}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px 12px;align-items:center}
+.vs .name{font-family:var(--display);font-weight:700;font-size:24px;line-height:1;text-transform:uppercase}
+.vs .name.r{text-align:right}
+.vs .x{font-size:12px;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.1em}
+.vs .v{font-family:var(--display);font-weight:800;font-size:clamp(46px,17cqw,76px);line-height:.9;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.55)}
+.vs .v.r{text-align:right}
+.vs .v.win{color:var(--gold)}
+.vs .rl{font-size:13px;text-transform:uppercase;letter-spacing:.08em;text-align:center;color:rgba(255,255,255,.8)}
+.vs.dense{gap:6px 10px}
+.vs.dense .v{font-size:clamp(30px,10.5cqw,44px)}
+.vs.dense .name{font-size:21px}
+.vs hr{grid-column:1/-1;width:100%;border:0;border-top:1px solid rgba(255,255,255,.18);margin:0}
+.cta{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:var(--chalk);color:#1a0d10;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px}
+.cta:hover{background:#fff}
+.ghostbtn{align-self:flex-start;background:rgba(255,255,255,.12);border:0;border-radius:999px;padding:9px 16px;font-size:14px}
+.xpost{max-height:52cqh;overflow:auto;border-radius:12px}
+.xpost:empty{display:none}
+.paused{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;font-size:13px;display:none}
+.stage.is-paused .paused{display:block}
+.side{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);font-size:22px;display:none}
+.side:hover{background:rgba(255,255,255,.22)}
+@media (min-width:760px){.side{display:block}.side.prev{left:calc(50% - 300px)}.side.next{right:calc(50% - 300px)}}
+.stage{container-type:size}
+</style>
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Story player">
+  <button class="side prev" id="prevStory" type="button" aria-label="Previous story">&#8249;</button>
+  <div class="stage" id="stage">
+    <div class="bg" id="bg"><img id="bgimg" alt="" referrerpolicy="no-referrer"></div>
+    <div class="ghost" id="ghost" aria-hidden="true"></div>
+    <div class="bars" id="bars"></div>
+    <div class="phead">
+      <div class="dot">LFC</div>
+      <div class="who"><b id="pwho"></b><span id="pwhen"></span></div>
+      <button type="button" id="pauseBtn" aria-label="Pause or play">&#10074;&#10074;</button>
+      <button type="button" id="closeBtn" aria-label="Close stories">&times;</button>
+    </div>
+    <div class="slide" id="slide" aria-live="polite"></div>
+    <div class="paused">Paused</div>
+  </div>
+  <button class="side next" id="nextStory" type="button" aria-label="Next story">&#8250;</button>
+</div>
+
+<script>
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = String(text); return n; };
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const GENERIC = new Set(['Football','Liverpool','Premier League','English football','German football','news','BlogPosting','Bundesliga']);
+const BACKS = [
+  'radial-gradient(120% 80% at 15% 0%,#e21a35 0%,#8e0b1e 45%,#2a0a10 100%)',
+  'radial-gradient(120% 80% at 85% 0%,#0f8f86 0%,#0b4a49 45%,#0e1a1c 100%)',
+  'radial-gradient(120% 80% at 20% 10%,#7a1326 0%,#3d0b17 50%,#160709 100%)',
+  'radial-gradient(120% 80% at 80% 5%,#b9891f 0%,#6a1420 48%,#1b090c 100%)',
+  'radial-gradient(120% 80% at 50% 0%,#3b3f4a 0%,#23171b 55%,#120a0c 100%)'
+];
+const hash = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+const backOf = s => BACKS[hash(s.id) % BACKS.length];
+const initials = t => String(t).split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+const safeUrl = u => typeof u === 'string' && /^https:\/\//.test(u) ? u : '';
+const imgUrl = u => typeof u === 'string' && (/^https:\/\//.test(u) || /^img\/[\w.-]+$/.test(u)) ? u : '';
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const ago = iso => {
+  const t = Date.parse(iso); if (!t) return '';
+  const m = Math.max(1, Math.round((Date.now() - t) / 60000));
+  if (m < 60) return m + ' min ago';
+  if (m < 60 * 24) return Math.round(m / 60) + ' h ago';
+  return new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+};
+
+/* ---------- data ---------- */
+let feedStories = [], addedStories = [], stories = [], loaded = false;
+let seen = new Set();
+try { seen = new Set(JSON.parse(localStorage.getItem('lfc-stories-seen') || '[]')); } catch {}
+const saveSeen = () => { try { localStorage.setItem('lfc-stories-seen', JSON.stringify([...seen])); } catch {} };
+
+/* Text → slides. The same rule a native app can run on the same JSON. */
+function sliceText(text) {
+  const parts = String(text).replace(/\s+/g, ' ').trim().match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) || [];
+  const out = []; let cur = '';
+  for (const p of parts.map(s => s.trim()).filter(Boolean)) {
+    if (cur && (cur + ' ' + p).length > 190) { out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p;
+  }
+  if (cur) out.push(cur);
+  return out.slice(0, 5).map(body => ({ kind: 'text', body }));
+}
+function normalizeAdded(d) {
+  if (!d || typeof d.title !== 'string' || typeof d.text !== 'string') return null;
+  const tag = typeof d.tag === 'string' && d.tag.trim() ? d.tag.trim().slice(0, 30) : 'Editors';
+  return {
+    id: String(d.id || ''), type: 'added', title: d.title.slice(0, 160), link: safeUrl(d.link),
+    published: typeof d.published === 'string' ? d.published : '', image: '',
+    source: typeof d.source === 'string' ? d.source.slice(0, 40) : '',
+    tags: [tag, 'Added by editors'], slides: sliceText(d.text.slice(0, 1200)), added: true
+  };
+}
+function merge() {
+  stories = [...addedStories, ...feedStories].sort((a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0));
+  renderHome();
+}
+
+/* ---------- home ---------- */
+function topics() {
+  const counts = new Map();
+  for (const s of stories) for (const t of s.tags || []) if (!GENERIC.has(t)) counts.set(t, (counts.get(t) || 0) + 1);
+  const top = [...counts].filter(([t, n]) => n >= 2 || t === 'Added by editors').sort((a, b) => b[1] - a[1]).slice(0, 7).map(([t]) => t);
+  return ['Latest', ...top];
+}
+const queueFor = topic => topic === 'Latest' ? stories : stories.filter(s => (s.tags || []).includes(topic));
+function photo(img, box, url, focus) {
+  const u = imgUrl(url); img.style.objectPosition = typeof focus === 'string' && /^[\d.]+% [\d.]+%$/.test(focus) ? focus : ''; if (!u) { box.classList.remove('photo'); img.removeAttribute('src'); return; }
+  img.onload = () => box.classList.add('photo');
+  img.onerror = () => box.classList.remove('photo');
+  box.classList.remove('photo'); img.src = u;
+}
+function renderHome() {
+  const rings = $('rings'); rings.textContent = '';
+  for (const t of topics()) {
+    const q = queueFor(t); if (!q.length) continue;
+    const b = el('button', 'ring' + (q.every(s => seen.has(s.id)) ? ' seen' : '')); b.type = 'button';
+    const i = el('i'); i.append(el('b', '', t === 'Latest' ? 'NEW' : initials(t))); b.append(i, el('span', '', t));
+    b.setAttribute('aria-label', t + ', ' + q.length + ' stories');
+    b.addEventListener('click', () => { const first = q.findIndex(s => !seen.has(s.id)); open(t, q, first < 0 ? 0 : first); });
+    rings.append(b);
+  }
+  const grid = $('grid'); grid.textContent = '';
+  stories.forEach((s, idx) => {
+    const b = el('button', 'tile' + (seen.has(s.id) ? ' seen' : '')); b.type = 'button'; b.style.setProperty('--bg', backOf(s));
+    const img = el('img'); img.alt = ''; img.referrerPolicy = 'no-referrer'; b.append(img); photo(img, b, s.image, s.focus);
+    b.append(el('span', 'tag', s.added ? (s.tags[0] || 'Editors') : (s.tags || []).find(t => !GENERIC.has(t)) || 'Liverpool'));
+    const bottom = el('div'); bottom.append(el('h3', '', s.title), el('div', 'meta', [ago(s.published), (s.slides.length + 2) + ' slides', s.added ? 'added' : ''].filter(Boolean).join(' · ')));
+    b.append(bottom);
+    b.addEventListener('click', () => open('Latest', stories, idx));
+    grid.append(b);
+  });
+  $('count').textContent = stories.length ? stories.length + (stories.length === 1 ? ' story' : ' stories') : '';
+  if (loaded) $('status').textContent = stories.length ? '' : 'No stories yet. New ones will appear here as they are added.';
+}
+
+/* ---------- player ---------- */
+const P = { topic: '', queue: [], si: 0, li: 0, t: 0, paused: false, raf: 0, last: 0 };
+const DUR = 6500;
+const slidesOf = s => [{ kind: 'cover' }, ...(s.slides || []), { kind: 'link' }];
+function open(topic, queue, index) {
+  P.topic = topic; P.queue = queue.slice(); P.si = index; P.li = 0;
+  $('player').classList.add('on'); document.body.style.overflow = 'hidden';
+  setPaused(false); show(); $('closeBtn').focus({ preventScroll: true });
+}
+function close() {
+  cancelAnimationFrame(P.raf); $('player').classList.remove('on'); document.body.style.overflow = '';
+  renderHome();
+}
+let xLoad = null;
+function loadX() {
+  return xLoad || (xLoad = new Promise((res, rej) => {
+    const sc = document.createElement('script'); sc.src = 'https://platform.twitter.com/widgets.js'; sc.async = true;
+    sc.onload = () => window.twttr && window.twttr.ready ? window.twttr.ready(res) : rej(new Error('no twttr'));
+    sc.onerror = () => { xLoad = null; rej(new Error('blocked')); };
+    document.head.append(sc);
+  }));
+}
+function setPausedSoon() { /* slides with an outside link get double time so the button can be tapped */ P.t = -DUR; }
+function setPaused(v) { P.paused = v; $('stage').classList.toggle('is-paused', v); $('pauseBtn').textContent = v ? '\u25B6' : '\u275A\u275A'; }
+function show() {
+  const s = P.queue[P.si]; if (!s) return close();
+  const list = slidesOf(s), sl = list[P.li];
+  seen.add(s.id); saveSeen();
+  const bg = $('bg'); bg.style.setProperty('--bg', backOf(s)); bg.classList.toggle('dim', sl.kind !== 'cover');
+  if ($('bgimg').dataset.id !== s.id) { $('bgimg').dataset.id = s.id; photo($('bgimg'), bg, s.image, s.focus); }
+  $('ghost').textContent = initials((s.tags || []).find(t => !GENERIC.has(t)) || 'LFC');
+  $('pwho').textContent = P.topic === 'Latest' ? 'Liverpool · Latest' : 'Liverpool · ' + P.topic;
+  $('pwhen').textContent = [ago(s.published), s.added ? (s.source || 'added by editors') : 'tribuna.com'].filter(Boolean).join(' · ');
+  const bars = $('bars'); bars.textContent = '';
+  list.forEach((_, i) => { const d = el('div'), u = el('u'); u.style.width = i < P.li ? '100%' : '0'; d.append(u); bars.append(d); });
+  P.t = 0; P.last = 0;
+  drawSlide(s, sl);
+  cancelAnimationFrame(P.raf); P.raf = requestAnimationFrame(tick);
+}
+function tick(now) {
+  if (!$('player').classList.contains('on')) return;
+  if (P.last && !P.paused && !reduced && !document.hidden) P.t += now - P.last;
+  P.last = now;
+  const u = $('bars').children[P.li]?.firstChild; if (u) u.style.width = (reduced ? 100 : Math.max(0, Math.min(100, P.t / DUR * 100))) + '%';
+  if (P.t >= DUR) return next();
+  P.raf = requestAnimationFrame(tick);
+}
+function next() { const n = slidesOf(P.queue[P.si]).length; if (P.li < n - 1) { P.li++; show(); } else nextStory(); }
+function prev() { if (P.li > 0) { P.li--; show(); } else if (P.si > 0) { P.si--; P.li = 0; show(); } else show(); }
+function nextStory() { if (P.si < P.queue.length - 1) { P.si++; P.li = 0; show(); } else close(); }
+function prevStory() { if (P.si > 0) { P.si--; P.li = 0; show(); } else { P.li = 0; show(); } }
+
+function drawSlide(s, sl) {
+  const box = $('slide'); box.textContent = ''; box.className = 'slide';
+  const kicker = (s.tags || []).find(t => !GENERIC.has(t)) || 'Liverpool';
+  if (sl.kind === 'cover') {
+    box.append(el('div', 'kick', kicker), el('h2', s.title.length > 70 ? 'long' : '', s.title), el('div', 'hint', 'Tap right to continue, left to go back. Hold to pause.'));
+    if (s.credit && s.image) box.append(el('div', 'credit', 'Photo: ' + s.credit));
+  } else if (sl.kind === 'text') {
+    box.classList.add('mid');
+    if (sl.heading) box.append(el('div', 'kick', sl.heading));
+    box.append(el('p', 'big', sl.body));
+  } else if (sl.kind === 'stat') {
+    box.classList.add('mid', 'stat');
+    box.append(el('div', 'num' + (String(sl.value).length > 3 ? ' long' : ''), sl.value), el('div', 'lab', sl.label)); if (sl.note) box.append(el('div', 'sub', sl.note));
+  } else if (sl.kind === 'quote') {
+    box.classList.add('mid', 'quote');
+    box.append(el('div', 'mark', '\u201C'), el('blockquote', String(sl.text).length > 40 ? 'long' : '', sl.text), el('cite', '', sl.by || ''));
+  } else if (sl.kind === 'bars') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const max = Math.max(...sl.items.map(i => +i.value || 0), 1);
+    for (const it of sl.items) {
+      const r = el('div', 'barrow'), l = el('div', 'l'); l.append(el('span', '', it.label), el('b', '', it.value));
+      const t = el('div', 't'), u = el('u'); u.style.width = Math.round((+it.value || 0) / max * 100) + '%'; t.append(u); r.append(l, t); box.append(r);
+    }
+  } else if (sl.kind === 'embed') {
+    box.classList.add('mid');
+    if (sl.heading) box.append(el('div', 'kick', sl.heading));
+    if (sl.body) box.append(el('p', 'big', sl.body));
+    const eu = safeUrl(sl.url), tid = eu && (eu.match(/\/status\/(\d+)/) || [])[1];
+    if (eu) {
+      setPausedSoon();
+      const holder = el('div', 'xpost');
+      if (tid) {
+        const show = el('button', 'cta', 'Show the post here'); show.type = 'button';
+        show.addEventListener('click', () => {
+          setPaused(true); show.disabled = true; show.textContent = 'Loading the post';
+          loadX().then(tw => tw.widgets.createTweet(tid, holder, { theme: 'dark', dnt: true, align: 'center' }))
+            .then(node => { if (node) show.remove(); else show.textContent = 'The post did not load'; })
+            .catch(() => { show.textContent = 'The post did not load'; });
+        });
+        box.append(show);
+      }
+      const a = el('a', tid ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
+      box.append(a, holder);
+      if (tid) box.append(el('div', 'hint', 'Showing the post loads content from X, which may set its own cookies.'));
+    }
+  } else if (sl.kind === 'table') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const tb = el('div', 'rank');
+    for (const r of sl.rows) {
+      const row = el('div', 'rrow' + (r.hl ? ' hl' : ''));
+      const who = el('div', 'who2'); who.append(el('b', '', r.name)); if (r.club) who.append(el('span', '', r.club));
+      row.append(el('div', 'pos', r.n), who, el('div', 'val', r.value)); tb.append(row);
+    }
+    box.append(tb); if (sl.note) box.append(el('div', 'hint', sl.note));
+  } else if (sl.kind === 'versus') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const g = el('div', 'vs' + (sl.rows.length > 4 ? ' dense' : '')); g.append(el('div', 'name', sl.left), el('div', 'x', 'vs'), el('div', 'name r', sl.right));
+    for (const r of sl.rows) {
+      g.append(el('hr'));
+      const lw = r.win ? r.win === 'l' : r.low ? r.l < r.r : r.l > r.r, rw = r.win ? r.win === 'r' : r.low ? r.r < r.l : r.r > r.l;
+      g.append(el('div', 'v' + (lw ? ' win' : ''), r.l), el('div', 'rl', r.label), el('div', 'v r' + (rw ? ' win' : ''), r.r));
+    }
+    box.append(g); if (sl.note) box.append(el('div', 'hint', sl.note));
+  } else if (sl.kind === 'link') {
+    box.classList.add('mid');
+    box.append(el('div', 'kick', 'Full story'), el('h2', s.title.length > 70 ? 'long' : '', s.title));
+    if (s.author || s.via) box.append(el('div', 'hint', [s.author && 'By ' + s.author, s.via && 'Source: ' + s.via].filter(Boolean).join(' · ')));
+    const u = safeUrl(s.link);
+    if (u) { const a = el('a', 'cta', 'Read on ' + (host(u) || 'the source')); a.href = u; a.target = '_blank'; a.rel = 'noopener'; box.append(a); }
+    box.append(el('div', 'hint', P.si < P.queue.length - 1 ? 'Next story follows.' : 'That was the last story in this topic.'));
+  }
+}
+
+/* gestures: tap sides, hold to pause, swipe sideways for stories, swipe down to close */
+const stage = $('stage'); let g = null;
+stage.addEventListener('pointerdown', e => {
+  if (e.target.closest('a,button')) return;
+  g = { x: e.clientX, y: e.clientY, held: false, timer: setTimeout(() => { if (g) { g.held = true; setPaused(true); } }, 220) };
+});
+stage.addEventListener('pointerup', e => {
+  if (!g) return; clearTimeout(g.timer);
+  const dx = e.clientX - g.x, dy = e.clientY - g.y, held = g.held; g = null;
+  if (held) return setPaused(false);
+  if (dy > 90 && Math.abs(dy) > Math.abs(dx)) return close();
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) return dx < 0 ? nextStory() : prevStory();
+  const r = stage.getBoundingClientRect();
+  if (P.paused) setPaused(false);
+  (e.clientX - r.left) < r.width * 0.3 ? prev() : next();
+});
+stage.addEventListener('pointercancel', () => { if (g) { clearTimeout(g.timer); if (g.held) setPaused(false); g = null; } });
+stage.addEventListener('contextmenu', e => e.preventDefault());
+$('closeBtn').addEventListener('click', close);
+$('pauseBtn').addEventListener('click', () => setPaused(!P.paused));
+$('prevStory').addEventListener('click', prevStory);
+$('nextStory').addEventListener('click', nextStory);
+$('player').addEventListener('click', e => { if (e.target === $('player')) close(); });
+addEventListener('keydown', e => {
+  if (!$('player').classList.contains('on')) return;
+  if (e.key === 'Escape') close();
+  else if (e.key === 'ArrowRight') next();
+  else if (e.key === 'ArrowLeft') prev();
+  else if (e.key === 'ArrowDown') nextStory();
+  else if (e.key === 'ArrowUp') prevStory();
+  else if (e.key === ' ' && !e.target.closest('button,a')) { e.preventDefault(); setPaused(!P.paused); }
+});
+
+/* ---------- load ---------- */
+fetch('stories.json').then(r => r.json()).then(d => {
+  feedStories = (d.stories || []).map(s => ({ ...s, image: imgUrl(s.image), link: safeUrl(s.link) }));
+  loaded = true;
+  merge();
+}).catch(() => { $('status').textContent = 'The feed file did not load. Reload the page to try again.'; });
+})();
+</script>
+</body>
+</html>

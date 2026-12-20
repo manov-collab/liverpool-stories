@@ -1,0 +1,504 @@
+{
+ "feed": {
+  "club": "Liverpool"
+ },
+ "stories": [
+  {
+   "id": "1000483919",
+   "type": "news",
+   "title": "Florian Wirtz surpasses last season’s Premier League G/A involvement",
+   "link": "https://tribuna.com/en/news/2026-12-20-florian-wirtz-surpasses-last-seasons-premier-league-ga-involvement/",
+   "published": "2026-12-20T09:08:00Z",
+   "author": "Nsidibe Akpan",
+   "image": "img/1000483919.webp",
+   "focus": "50% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Football stats",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "9",
+     "label": "Premier League goal contributions this season",
+     "note": "Three goals and six assists in 16 matches"
+    },
+    {
+     "kind": "versus",
+     "left": "This season",
+     "right": "Last season",
+     "rows": [
+      {
+       "label": "Matches",
+       "l": 16,
+       "r": 33,
+       "low": true
+      },
+      {
+       "label": "Goals",
+       "l": 3,
+       "r": 5
+      },
+      {
+       "label": "Assists",
+       "l": 6,
+       "r": 3
+      },
+      {
+       "label": "G/A",
+       "l": 9,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The one that did it",
+     "body": "An assist in the 2-1 win over Tottenham on matchday 16 took the 23-year-old past his total for the whole of 2025/26."
+    },
+    {
+     "kind": "stat",
+     "value": "€140m",
+     "label": "paid to Bayer Leverkusen in summer 2025",
+     "note": "All competitions this season: 23 games, six goals, six assists"
+    },
+    {
+     "kind": "stat",
+     "value": "3rd",
+     "label": "Liverpool in the Premier League table",
+     "note": "28 points"
+    }
+   ]
+  },
+  {
+   "id": "1000483909",
+   "type": "news",
+   "title": "'He was feeling poorly': Andoni Iraola thankful for Dominik Szoboszlai right-back shift vs Tottenham",
+   "link": "https://tribuna.com/en/news/2026-12-20-he-was-feeling-poorly-andoni-iraola-thankful-for-dominik-szoboszlai-rightback-shift-vs-to/",
+   "published": "2026-12-20T08:59:00Z",
+   "author": "Michael Ellis",
+   "via": "Liverpool FC",
+   "image": "img/1000483909.webp",
+   "focus": "42% 30%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Dominik Szoboszlai",
+    "Andoni Iraola",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "I have to thank Dom a lot because he was feeling poorly today.",
+     "by": "Andoni Iraola, Liverpool head coach"
+    },
+    {
+     "kind": "text",
+     "heading": "What was wrong",
+     "body": "Not a stomach problem, Iraola said. Szoboszlai couldn't eat properly and was probably a little weaker than normal."
+    },
+    {
+     "kind": "text",
+     "heading": "The job he did anyway",
+     "body": "He played at right-back rather than in midfield against Tottenham and put in a solid display in the 2-1 win."
+    },
+    {
+     "kind": "text",
+     "heading": "Why he came off",
+     "body": "The instruction was to give everything until he was empty. In the end Szoboszlai asked for the change himself."
+    },
+    {
+     "kind": "quote",
+     "text": "Today he gave everything in a position that is not his position and has helped us a lot.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Why it stood out",
+     "body": "Iraola says Szoboszlai normally finishes games very strong physically and never gets cramps."
+    }
+   ]
+  },
+  {
+   "id": "349549",
+   "type": "blog",
+   "title": "Florian Wirtz becomes first Premier League player to create 50+ chances this season - Bruno Fernandes and Pascal Gross close behind",
+   "link": "https://tribuna.com/en/blogs/florian-wirtz-becomes-first-premier-league-player-to-create/",
+   "published": "2026-12-20T08:38:00Z",
+   "author": "Pavlo Pizhol",
+   "via": "The xG Factor blog",
+   "image": "img/349549.webp",
+   "focus": "80% 30%",
+   "tags": [
+    "Florian Wirtz",
+    "Football stats",
+    "Bruno Fernandes",
+    "Pascal Groß",
+    "Premier League",
+    "Manchester United",
+    "Brighton & Hove Albion"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "52",
+     "label": "chances created in the Premier League this season",
+     "note": "Wirtz is the first player to pass 50"
+    },
+    {
+     "kind": "table",
+     "title": "Chances created, top six",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Florian Wirtz",
+       "club": "Liverpool",
+       "value": 52,
+       "hl": true
+      },
+      {
+       "n": 2,
+       "name": "Bruno Fernandes",
+       "club": "Manchester United",
+       "value": 46
+      },
+      {
+       "n": 3,
+       "name": "Pascal Groß",
+       "club": "Brighton",
+       "value": 42
+      },
+      {
+       "n": 4,
+       "name": "Morgan Gibbs-White",
+       "club": "Nottingham Forest",
+       "value": 39
+      },
+      {
+       "n": 5,
+       "name": "John McGinn",
+       "club": "Aston Villa",
+       "value": 38
+      },
+      {
+       "n": 6,
+       "name": "Dominik Szoboszlai",
+       "club": "Liverpool",
+       "value": 35,
+       "hl": true
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The gap",
+     "body": "Wirtz has created six more chances than Fernandes and 10 more than Gross. The Manchester United captain is the one closing in on 50."
+    },
+    {
+     "kind": "bars",
+     "title": "Assists this season",
+     "items": [
+      {
+       "label": "Florian Wirtz",
+       "value": 6
+      },
+      {
+       "label": "Declan Rice",
+       "value": 6
+      },
+      {
+       "label": "Bruno Fernandes",
+       "value": 4
+      },
+      {
+       "label": "Pascal Gross",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Where their clubs sit",
+     "rows": [
+      {
+       "n": "",
+       "name": "Liverpool",
+       "club": "Wirtz",
+       "value": "3rd",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Brighton",
+       "club": "Gross",
+       "value": "4th"
+      },
+      {
+       "n": "",
+       "name": "Manchester United",
+       "club": "Fernandes",
+       "value": "19th"
+      }
+     ],
+     "note": "United are in the relegation zone despite their captain's numbers."
+    }
+   ]
+  },
+  {
+   "id": "1000483859",
+   "type": "news",
+   "title": "10 duels won vs 4, 2 goals vs 0: Cody Gakpo outperforms Mathys Tel in all key stats",
+   "link": "https://tribuna.com/en/news/2026-12-20-10-duels-won-vs-4-2-goals-vs-0-cody-gakpo-outperforms-mathys-tel-in-all-key-stats/",
+   "published": "2026-12-20T08:15:00Z",
+   "author": "Pavlo Pizhol",
+   "image": "",
+   "tags": [
+    "Tottenham",
+    "Cody Gakpo",
+    "Mathys Tel",
+    "Ronald Araújo",
+    "Jérémy Jacquet",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Player battles",
+     "body": "A closer look at two head-to-heads from Liverpool's 2-1 win over Spurs, starting with Cody Gakpo against Mathys Tel."
+    },
+    {
+     "kind": "stat",
+     "value": "6–0",
+     "label": "categories won by Gakpo",
+     "note": "He came out on top in every attacking metric in the comparison"
+    },
+    {
+     "kind": "versus",
+     "title": "Attack",
+     "left": "Cody Gakpo",
+     "right": "Mathys Tel",
+     "rows": [
+      {
+       "label": "Goals + assists",
+       "l": 2,
+       "r": 0
+      },
+      {
+       "label": "Shots",
+       "l": 6,
+       "r": 2
+      },
+      {
+       "label": "Chances created",
+       "l": 1,
+       "r": 0
+      },
+      {
+       "label": "Dribbles",
+       "l": "4/5",
+       "r": "2/2",
+       "win": "l"
+      },
+      {
+       "label": "Touches in box",
+       "l": 7,
+       "r": 2
+      },
+      {
+       "label": "Duels won",
+       "l": "10/13",
+       "r": "4/6",
+       "win": "l"
+      }
+     ],
+     "note": "Both of Gakpo's goal contributions were goals. Two shots on target each. Minutes played: Gakpo 88, Tel 71."
+    },
+    {
+     "kind": "text",
+     "heading": "Same team, closer contest",
+     "body": "Ronald Araujo and Jeremy Jacquet both played the full 90 minutes in Liverpool's defence, and they split the categories three each."
+    },
+    {
+     "kind": "versus",
+     "title": "Defence",
+     "left": "Ronald Araújo",
+     "right": "Jérémy Jacquet",
+     "rows": [
+      {
+       "label": "Duels won",
+       "l": "2/6",
+       "r": "3/8",
+       "win": "r"
+      },
+      {
+       "label": "Tackles won",
+       "l": "0/0",
+       "r": "2/3",
+       "win": "r"
+      },
+      {
+       "label": "Interceptions",
+       "l": 1,
+       "r": 0
+      },
+      {
+       "label": "Clearances",
+       "l": 3,
+       "r": 10
+      },
+      {
+       "label": "Ball recoveries",
+       "l": 5,
+       "r": 4
+      },
+      {
+       "label": "Dribbled past",
+       "l": 0,
+       "r": 1,
+       "low": true
+      }
+     ],
+     "note": "For dribbled past, fewer is better."
+    },
+    {
+     "kind": "text",
+     "heading": "Your call",
+     "body": "Who should be compared next? Spotted an interesting player battle? Share it with the community on Tribuna Threads."
+    }
+   ]
+  },
+  {
+   "id": "1000483853",
+   "type": "news",
+   "title": "Rio Ngumoha prioritises Liverpool contract talks over Bayern Munich interest — Romano",
+   "link": "https://tribuna.com/en/news/2026-12-20-rio-ngumoha-prioritises-liverpool-contract-talks-over-bayern-munich-interest-romano/",
+   "published": "2026-12-20T08:01:00Z",
+   "author": "Michael Ellis",
+   "via": "Fabrizio Romano on YouTube",
+   "image": "img/1000483853.webp",
+   "focus": "57% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Transfers",
+    "Bayern",
+    "Fabrizio Romano",
+    "Premier League",
+    "Bundesliga"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The priority",
+     "body": "Talks with Liverpool over a new deal remain Rio Ngumoha's priority despite Bayern Munich's interest, according to Fabrizio Romano."
+    },
+    {
+     "kind": "stat",
+     "value": "18",
+     "label": "years old",
+     "note": "Bayern have admired him for a long time"
+    },
+    {
+     "kind": "text",
+     "heading": "On the table",
+     "body": "Ngumoha's camp is talking to Liverpool about a new agreement. The player's pathway and the financial side are both part of it."
+    },
+    {
+     "kind": "stat",
+     "value": "2028",
+     "label": "when his current deal expires",
+     "note": "With no agreement in sight, Liverpool might be forced to sell him next summer"
+    },
+    {
+     "kind": "text",
+     "heading": "Where Bayern stand",
+     "body": "The Bundesliga club have positioned themselves to pounce if Liverpool and the player fail to reach an agreement."
+    }
+   ]
+  },
+  {
+   "id": "349537",
+   "type": "blog",
+   "title": "Florian Wirtz spots young fan's banner at Anfield and makes her Christmas wish come true after win over Tottenham",
+   "link": "https://tribuna.com/en/blogs/florian-wirtz-spots-young-fans-banner-at-anfield-and-makes-h/",
+   "published": "2026-12-20T07:27:00Z",
+   "author": "Pavlo Pizhol",
+   "via": "The Crown and The Ball blog",
+   "image": "img/349537.webp",
+   "focus": "13% 50%",
+   "credit": "Liverpool FC. Collage: Tribuna.com",
+   "tags": [
+    "Florian Wirtz",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "Wirtz, please can I have your shirt?",
+     "by": "A young fan's banner at Anfield"
+    },
+    {
+     "kind": "text",
+     "heading": "After the final whistle",
+     "body": "Wirtz was heading for the dressing room when he spotted the girl near the entrance to the stands."
+    },
+    {
+     "kind": "text",
+     "heading": "The gift",
+     "body": "He stopped, signed a shirt and handed it to her. She celebrated the surprise alongside her mother. An early Christmas present."
+    },
+    {
+     "kind": "embed",
+     "heading": "See it for yourself",
+     "body": "The moment was posted on X. Open the post to see it.",
+     "url": "https://twitter.com/user/status/2134378237891407885",
+     "label": "Open the post on X"
+    },
+    {
+     "kind": "stat",
+     "value": "2–1",
+     "label": "Liverpool v Tottenham, matchday 16",
+     "note": "Two wins in a row in all competitions"
+    },
+    {
+     "kind": "table",
+     "title": "How the goals came",
+     "rows": [
+      {
+       "n": "37'",
+       "name": "Cody Gakpo",
+       "club": "Individual effort into the bottom-right corner",
+       "value": "1–0",
+       "hl": true
+      },
+      {
+       "n": "55'",
+       "name": "James Maddison",
+       "club": "Tottenham equalise",
+       "value": "1–1"
+      },
+      {
+       "n": "83'",
+       "name": "Cody Gakpo",
+       "club": "Close-range header from Bradley Barcola's delivery",
+       "value": "2–1",
+       "hl": true
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "3rd",
+     "label": "Liverpool in the Premier League table",
+     "note": "29 points"
+    }
+   ]
+  }
+ ]
+}
