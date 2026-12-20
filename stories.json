@@ -4,6 +4,57 @@
  },
  "stories": [
   {
+   "id": "1000484005",
+   "type": "news",
+   "title": "'We gave the crowd good energy': Milos Kerkez reacts to Tottenham win",
+   "link": "https://tribuna.com/en/news/2026-12-20-we-gave-the-crowd-good-energy-milos-kerkez-reacts-to-tottenham-win/",
+   "published": "2026-12-20T10:40:00Z",
+   "author": "Michael Ellis",
+   "via": "Liverpool FC",
+   "image": "img/1000484005.webp",
+   "focus": "40% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Milos Kerkez",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "We gave the crowd a good, positive energy on the pitch. They gave us good energy back.",
+     "by": "Milos Kerkez to the club's official website"
+    },
+    {
+     "kind": "stat",
+     "value": "2–1",
+     "label": "Liverpool v Tottenham",
+     "note": "Cody Gakpo scored twice, either side of James Maddison's goal"
+    },
+    {
+     "kind": "text",
+     "heading": "After the equaliser",
+     "body": "Kerkez says Liverpool simply kept going after conceding, and that the team knew it could win the game."
+    },
+    {
+     "kind": "text",
+     "heading": "On Spurs",
+     "body": "A tough team, really good in possession, he says. Liverpool had to be careful with their press, and a couple of times the whole side had to run back and organise quickly."
+    },
+    {
+     "kind": "quote",
+     "text": "I'm really proud of everyone.",
+     "by": "Milos Kerkez"
+    },
+    {
+     "kind": "stat",
+     "value": "3rd",
+     "label": "Liverpool in the Premier League table",
+     "note": "Brighton can go above them by beating Ipswich on Sunday"
+    }
+   ]
+  },
+  {
    "id": "1000483997",
    "type": "news",
    "title": "'I could see it, clearly': James Maddison echoes Roberto De Zerbi penalty claim after Liverpool defeat",
