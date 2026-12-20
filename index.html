@@ -321,7 +321,7 @@ function show() {
   if ($('bgimg').dataset.id !== s.id) { $('bgimg').dataset.id = s.id; photo($('bgimg'), bg, s.image, s.focus); }
   $('ghost').textContent = initials((s.tags || []).find(t => !GENERIC.has(t)) || 'LFC');
   $('pwho').textContent = P.topic === 'Latest' ? 'Liverpool · Latest' : 'Liverpool · ' + P.topic;
-  $('pwhen').textContent = [ago(s.published), s.added ? (s.source || 'added by editors') : 'tribuna.com'].filter(Boolean).join(' · ');
+  $('pwhen').textContent = [ago(s.published), s.added ? (s.source || 'added by editors') : (host(s.link) || 'tribuna.com')].filter(Boolean).join(' · ');
   const bars = $('bars'); bars.textContent = '';
   list.forEach((_, i) => { const d = el('div'), u = el('u'); u.style.width = i < P.li ? '100%' : '0'; d.append(u); bars.append(d); });
   P.t = 0; P.last = 0; P.hold = false;
