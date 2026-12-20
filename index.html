@@ -162,12 +162,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cta:hover{background:#fff}
 .ghostbtn{align-self:flex-start;background:rgba(255,255,255,.12);border:0;border-radius:999px;padding:9px 16px;font-size:14px}
 .xpost{max-height:52cqh;overflow:auto;border-radius:12px}
-.xpost:empty{display:none}
-.xpost.frame{max-height:none;overflow:hidden;height:62cqh;background:#000}
+.xpost{min-height:120px}
+.xpost.frame{max-height:none;overflow:hidden;height:60cqh;background:#000}
 .xpost.frame iframe{width:100%;height:100%;border:0;display:block}
-.slide.showing p.big,.slide.showing .hint{display:none}
-.slide.showing .xpost{order:-1}
-.slide.showing .kick{order:-2}
+.slide.showing p.big{display:none}
 .stage.is-paused .slide.showing~.paused{display:none}
 .paused{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;font-size:13px;display:none}
 .stage.is-paused .paused{display:block}
@@ -326,13 +324,13 @@ function show() {
   $('pwhen').textContent = [ago(s.published), s.added ? (s.source || 'added by editors') : 'tribuna.com'].filter(Boolean).join(' · ');
   const bars = $('bars'); bars.textContent = '';
   list.forEach((_, i) => { const d = el('div'), u = el('u'); u.style.width = i < P.li ? '100%' : '0'; d.append(u); bars.append(d); });
-  P.t = 0; P.last = 0;
+  P.t = 0; P.last = 0; P.hold = false;
   drawSlide(s, sl);
   cancelAnimationFrame(P.raf); P.raf = requestAnimationFrame(tick);
 }
 function tick(now) {
   if (!$('player').classList.contains('on')) return;
-  if (P.last && !P.paused && !reduced && !document.hidden) P.t += now - P.last;
+  if (P.last && !P.paused && !P.hold && !reduced && !document.hidden) P.t += now - P.last;
   P.last = now;
   const u = $('bars').children[P.li]?.firstChild; if (u) u.style.width = (reduced ? 100 : Math.max(0, Math.min(100, P.t / DUR * 100))) + '%';
   if (P.t >= DUR) return next();
@@ -375,29 +373,25 @@ function drawSlide(s, sl) {
     const tid = eu && /^https:\/\/(twitter|x)\.com\//.test(eu) && (eu.match(/\/status\/(\d+)/) || [])[1];
     const tg = eu && eu.match(/^https:\/\/t\.me\/+([A-Za-z0-9_]+)\/(\d+)/);
     if (eu) {
-      setPausedSoon();
       const holder = el('div', 'xpost'), who = tid ? 'X' : tg ? 'Telegram' : '';
-      if (who) {
-        const show = el('button', 'cta', sl.show || 'Show the post here'); show.type = 'button';
-        const shown = () => { show.remove(); box.classList.add('showing'); };
-        show.addEventListener('click', () => {
-          setPaused(true);
-          if (tg) {
-            const f = document.createElement('iframe');
-            f.src = 'https://t.me/' + tg[1] + '/' + tg[2] + '?embed=1&dark=1'; f.title = 'Telegram post';
-            f.allow = 'autoplay; fullscreen'; f.setAttribute('allowfullscreen', ''); f.loading = 'eager';
-            holder.classList.add('frame'); holder.append(f); shown(); return;
-          }
-          show.disabled = true; show.textContent = 'Loading the post';
-          loadX().then(tw => tw.widgets.createTweet(tid, holder, { theme: 'dark', dnt: true, align: 'center' }))
-            .then(node => { if (node) shown(); else show.textContent = 'The post did not load'; })
-            .catch(() => { show.textContent = 'The post did not load'; });
-        });
-        box.append(show);
-      }
       const a = el('a', who ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
-      box.append(a, holder);
-      if (who) box.append(el('div', 'hint', 'Showing the post loads content from ' + who + ', which may set its own cookies.'));
+      if (who) {
+        /* embeds load as soon as the slide opens; the story waits here until the viewer taps on */
+        P.hold = true; box.classList.add('showing');
+        const note = el('div', 'hint', 'Loading from ' + who + '.');
+        if (tg) {
+          const f = document.createElement('iframe');
+          f.src = 'https://t.me/' + tg[1] + '/' + tg[2] + '?embed=1&dark=1'; f.title = 'Telegram post';
+          f.allow = 'autoplay; fullscreen'; f.setAttribute('allowfullscreen', '');
+          f.addEventListener('load', () => { note.textContent = 'Tap outside the video to continue.'; });
+          holder.classList.add('frame'); holder.append(f);
+        } else {
+          loadX().then(tw => tw.widgets.createTweet(tid, holder, { theme: 'dark', dnt: true, align: 'center' }))
+            .then(node => { note.textContent = node ? 'Tap outside the post to continue.' : 'The post did not load here. Use the button to open it.'; })
+            .catch(() => { note.textContent = 'The post did not load here. Use the button to open it.'; });
+        }
+        box.append(holder, a, note);
+      } else box.append(a);
     }
   } else if (sl.kind === 'table') {
     box.classList.add('mid');
