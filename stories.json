@@ -4,6 +4,63 @@
  },
  "stories": [
   {
+   "id": "1000484035",
+   "type": "news",
+   "title": "'I’ve seen the replay straight away': Andoni Iraola delivers his verdict on Tottenham penalty controversy",
+   "link": "https://tribuna.com/en/news/2026-12-20-ive-seen-the-replay-straight-away-andoni-iraola-delivers-his-verdict-on-tottenham-penalty/",
+   "published": "2026-12-20T11:03:00Z",
+   "author": "Michael Ellis",
+   "via": "This Is Anfield",
+   "image": "img/1000484035.webp",
+   "focus": "35% 25%",
+   "credit": "AFP",
+   "tags": [
+    "Andoni Iraola",
+    "Tottenham",
+    "Roberto De Zerbi",
+    "James Maddison",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The complaint",
+     "body": "After the 2-1 defeat, Roberto De Zerbi and James Maddison said Spurs were denied a clear penalty for Bradley Barcola's challenge on Destiny Udogie, shortly before Cody Gakpo's winner."
+    },
+    {
+     "kind": "quote",
+     "text": "I've seen the replay straight away and I am not sure if there is any contact in that play.",
+     "by": "Andoni Iraola, Liverpool head coach"
+    },
+    {
+     "kind": "table",
+     "title": "One incident, three readings",
+     "rows": [
+      {
+       "n": "",
+       "name": "Roberto De Zerbi",
+       "club": "Tottenham head coach: a clear penalty",
+       "value": ""
+      },
+      {
+       "n": "",
+       "name": "James Maddison",
+       "club": "Tottenham midfielder: a clear foul",
+       "value": ""
+      },
+      {
+       "n": "",
+       "name": "Andoni Iraola",
+       "club": "Liverpool head coach: not sure there was contact",
+       "value": "",
+       "hl": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "1000484005",
    "type": "news",
    "title": "'We gave the crowd good energy': Milos Kerkez reacts to Tottenham win",
