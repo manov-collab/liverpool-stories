@@ -503,6 +503,46 @@
      "body": "Liverpool are negotiating a new deal with Ngumoha and remain his priority. Bayern Munich are reportedly interested in a move in 2027 if no renewal is agreed."
     }
    ]
+  },
+  {
+   "id": "1000483808",
+   "type": "news",
+   "title": "Ronald Araujo to miss Boxing Day clash with Hull after yellow card vs Tottenham",
+   "link": "https://tribuna.com/en/news/2026-12-20-ronald-araujo-to-miss-boxing-day-clash-with-hull-after-yellow-card-vs-tottenham/",
+   "published": "2026-12-20T06:35:00Z",
+   "author": "Michael Ellis",
+   "image": "img/1000483808.webp",
+   "focus": "46% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Ronald Araújo",
+    "Premier League",
+    "English football"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "5",
+     "label": "yellow cards this season",
+     "note": "The fifth one, against Tottenham, brings a suspension"
+    },
+    {
+     "kind": "text",
+     "heading": "How he got it",
+     "body": "The Uruguayan was booked for his strong reaction to a foul awarded against Alexis Mac Allister."
+    },
+    {
+     "kind": "stat",
+     "value": "26 Dec",
+     "label": "the match he misses",
+     "note": "Hull City on Boxing Day, a Saturday"
+    },
+    {
+     "kind": "text",
+     "heading": "Who steps in",
+     "body": "Liverpool will hope Virgil van Dijk can take Araujo's centre-back place. Dominik Szoboszlai looks set to stay at right-back after his solid display against Spurs."
+    }
+   ]
   }
  ]
 }
