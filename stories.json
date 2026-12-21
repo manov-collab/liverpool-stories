@@ -4,6 +4,45 @@
  },
  "stories": [
   {
+   "id": "t-ngumoha-bayern-push",
+   "type": "news",
+   "title": "Bayern not giving up on Liverpool wonderkid Rio Ngumoha, holding phone calls and meetings with his representatives - Sky",
+   "link": "https://tribuna.com/en/news/2026-12-21-bayern-not-giving-up-on-liverpool-wonderkid-rio-ngumoha-holding-phone-calls-and-meetings/",
+   "published": "2026-12-21T19:53:31Z",
+   "via": "Sky Sport Germany",
+   "image": "img/t-ngumoha-bayern-push.webp",
+   "focus": "49% 35%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Bayern keep pushing",
+     "body": "Bayern Munich have not dropped their pursuit of Rio Ngumoha. Sky Sport Germany reporters Florian Plettenberg and Luca Sixtus say the club hope the winger will commit to them soon."
+    },
+    {
+     "kind": "text",
+     "heading": "Talking to his camp",
+     "body": "Bayern are holding phone calls and face-to-face meetings with his representatives. Max Eberl and Vincent Kompany both want him in Munich, but there have been no talks with Liverpool yet."
+    },
+    {
+     "kind": "stat",
+     "value": "2028",
+     "label": "the summer his current contract ends",
+     "note": "Liverpool have already sent him a written offer to extend"
+    },
+    {
+     "kind": "text",
+     "heading": "A race against the clock",
+     "body": "Bayern know a new Liverpool contract would end their chances, so they want to win the 18-year-old over before he signs. They first tried to sign him last summer."
+    }
+   ]
+  },
+  {
    "id": "t-four-issues-spurs",
    "type": "blog",
    "title": "Isak's wastefulness, transition woes and more: 4 key issues Liverpool must fix after narrow Spurs victory",
