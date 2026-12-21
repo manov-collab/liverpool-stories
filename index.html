@@ -64,6 +64,20 @@ button{font:inherit;color:inherit;cursor:pointer}
   <nav class="rings" id="rings" aria-label="Story topics"></nav>
 
 <style>
+.statsbar{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.statsbar[hidden]{display:none}
+.scard{border:1px solid var(--line);background:var(--stand);border-radius:12px;padding:10px 12px;text-align:left;display:flex;flex-direction:column;gap:2px;min-width:0}
+.scard b{font-family:var(--display);font-weight:700;font-size:19px;text-transform:uppercase;letter-spacing:.02em}
+.scard span{font-size:13px;color:var(--mist);line-height:1.25;overflow-wrap:anywhere}
+.scard:hover{border-color:var(--kop)}
+.statsnote{color:var(--mist);font-size:12px;margin:6px 0 0}
+</style>
+  <section id="statswrap" hidden>
+    <div class="sechead"><h2>Stats</h2><small id="statsupd"></small></div>
+    <div class="statsbar" id="statsbar"></div>
+  </section>
+
+<style>
 .sechead{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .sechead h2{font-family:var(--display);font-weight:700;font-size:24px;text-transform:uppercase;margin:0;letter-spacing:.03em}
 .sechead small{color:var(--mist);font-size:13px}
@@ -149,6 +163,28 @@ button{font:inherit;color:inherit;cursor:pointer}
 .rrow .who2 span{font-size:12px;color:rgba(255,255,255,.7)}
 .rrow .val{font-family:var(--display);font-weight:800;font-size:30px;font-variant-numeric:tabular-nums}
 .rrow.hl .val{color:var(--gold)}
+.mlist{display:flex;flex-direction:column;gap:6px}
+.mrow{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.08)}
+.mrow .md{display:flex;flex-direction:column;line-height:1.1;font-size:12px;color:rgba(255,255,255,.7)}
+.mrow .md b{font-family:var(--display);font-weight:700;font-size:18px;color:var(--chalk)}
+.mrow .mo{display:flex;flex-direction:column;min-width:0;line-height:1.15}
+.mrow .mo b{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.mrow .mo span{font-size:12px;color:rgba(255,255,255,.7)}
+.mrow .ms{display:flex;flex-direction:column;align-items:flex-end;line-height:1}
+.mrow .ms b{font-family:var(--display);font-weight:800;font-size:26px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mrow .ms span{font-size:11px;color:rgba(255,255,255,.7);margin-top:2px}
+.mrow .res{font-style:normal;display:inline-block;font-family:var(--display);font-weight:800;font-size:15px;width:22px;height:22px;line-height:22px;text-align:center;border-radius:5px;margin-right:6px;vertical-align:4px;background:rgba(255,255,255,.25)}
+.mrow .res.W{background:var(--teal);color:#06231f}
+.mrow .res.L{background:var(--kop)}
+.stand{display:grid;grid-template-columns:26px 1fr repeat(3,auto);gap:0 12px;align-items:center;font-variant-numeric:tabular-nums}
+.stand>div{padding:6px 0;border-top:1px solid rgba(255,255,255,.14)}
+.stand .sh{border-top:0;font-size:12px;color:rgba(255,255,255,.7);text-align:right}
+.stand .sp{font-family:var(--display);font-weight:700;font-size:18px;color:rgba(255,255,255,.75);padding-left:6px;border-left:3px solid transparent}
+.stand .sp.z1{border-left-color:var(--teal)}.stand .sp.z2{border-left-color:var(--gold)}.stand .sp.z3{border-left-color:var(--kop)}
+.stand .st{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stand .sv{font-family:var(--display);font-weight:700;font-size:19px;text-align:right}
+.stand .sv.pts{color:var(--chalk);font-size:21px}
+.stand .hl{background:rgba(208,20,44,.55);color:var(--gold)}
 .gridt{display:grid;gap:0 8px;align-items:center}
 .gridt>div{padding:9px 0;border-top:1px solid rgba(255,255,255,.16)}
 .gridt .gh{border-top:0;display:flex;flex-direction:column;gap:1px;text-align:right;line-height:1.15;align-self:end}
@@ -244,7 +280,7 @@ const ago = iso => {
 };
 
 /* ---------- data ---------- */
-let feedStories = [], addedStories = [], stories = [], loaded = false;
+let feedStories = [], addedStories = [], stories = [], loaded = false, statsStories = [], statsUpdated = '';
 let seen = new Set();
 try { seen = new Set(JSON.parse(localStorage.getItem('lfc-stories-seen') || '[]')); } catch {}
 const saveSeen = () => { try { localStorage.setItem('lfc-stories-seen', JSON.stringify([...seen])); } catch {} };
@@ -279,9 +315,9 @@ function topics() {
   const counts = new Map();
   for (const s of stories) for (const t of s.tags || []) if (!GENERIC.has(t)) counts.set(t, (counts.get(t) || 0) + 1);
   const top = [...counts].filter(([t, n]) => n >= 2 || t === 'Added by editors').sort((a, b) => b[1] - a[1]).slice(0, 7).map(([t]) => t);
-  return ['Latest', ...top];
+  return ['Latest', ...(statsStories.length ? ['Stats'] : []), ...top];
 }
-const queueFor = topic => topic === 'Latest' ? stories : stories.filter(s => (s.tags || []).includes(topic));
+const queueFor = topic => topic === 'Latest' ? stories : topic === 'Stats' ? statsStories : stories.filter(s => (s.tags || []).includes(topic));
 function photo(img, box, url, focus) {
   const u = imgUrl(url); img.style.objectPosition = typeof focus === 'string' && /^[\d.]+% [\d.]+%$/.test(focus) ? focus : ''; if (!u) { box.classList.remove('photo'); img.removeAttribute('src'); return; }
   img.onload = () => box.classList.add('photo');
@@ -292,12 +328,20 @@ function renderHome() {
   const rings = $('rings'); rings.textContent = '';
   for (const t of topics()) {
     const q = queueFor(t); if (!q.length) continue;
-    const b = el('button', 'ring' + (q.every(s => seen.has(s.id)) ? ' seen' : '')); b.type = 'button';
+    /* stats change every few hours, so their ring never greys out */
+    const b = el('button', 'ring' + (t !== 'Stats' && q.every(s => seen.has(s.id)) ? ' seen' : '')); b.type = 'button';
     const i = el('i'); i.append(el('b', '', t === 'Latest' ? 'NEW' : initials(t))); b.append(i, el('span', '', t));
     b.setAttribute('aria-label', t + ', ' + q.length + ' stories');
     b.addEventListener('click', () => { const first = q.findIndex(s => !seen.has(s.id)); open(t, q, first < 0 ? 0 : first); });
     rings.append(b);
   }
+  $('statswrap').hidden = !statsStories.length;
+  const sb = $('statsbar'); sb.textContent = '';
+  statsStories.forEach((s, idx) => {
+    const b = el('button', 'scard'); b.type = 'button'; b.append(el('b', '', s.title), el('span', '', s.summary || ''));
+    b.addEventListener('click', () => open('Stats', statsStories, idx)); sb.append(b);
+  });
+  $('statsupd').textContent = statsUpdated ? 'ESPN data, updated ' + ago(statsUpdated) : '';
   const grid = $('grid'); grid.textContent = '';
   stories.forEach((s, idx) => {
     const b = el('button', 'tile' + (seen.has(s.id) ? ' seen' : '')); b.type = 'button'; b.style.setProperty('--bg', backOf(s));
@@ -357,7 +401,8 @@ function show() {
   const nx = list[P.li + 1]; if (nx && nx.image && imgUrl(nx.image)) { const pre = new Image(); pre.src = imgUrl(nx.image); }
   $('ghost').textContent = initials((s.tags || []).find(t => !GENERIC.has(t)) || 'LFC');
   $('pwho').textContent = P.topic === 'Latest' ? 'Liverpool · Latest' : 'Liverpool · ' + P.topic;
-  $('pwhen').textContent = [ago(s.published), s.type === 'external' ? (s.via || '') : 'tribuna.com'].filter(Boolean).join(' · ');
+  $('pwhen').textContent = s.type === 'stats' ? 'Updated ' + ago(s.published) + ' · ESPN data'
+    : [ago(s.published), s.type === 'external' ? (s.via || '') : 'tribuna.com'].filter(Boolean).join(' · ');
   const bars = $('bars'); bars.textContent = '';
   list.forEach((_, i) => { const d = el('div'), u = el('u'); u.style.width = i < P.li ? '100%' : '0'; d.append(u); bars.append(d); });
   P.t = 0; P.last = 0; P.hold = false;
@@ -422,7 +467,7 @@ function drawSlide(s, sl) {
     const yt = eu && (eu.match(/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/) || [])[1];
     if (eu) {
       const holder = el('div', 'xpost'), who = tid ? 'X' : tg ? 'Telegram' : yt ? 'YouTube' : '';
-      const a = el('a', who ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
+      const a = el('a', who ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; if (who) a.style.color = 'inherit';
       if (who) {
         /* embeds load as soon as the slide opens; the story waits here until the viewer taps on */
         P.hold = true; box.classList.add('showing');
@@ -478,6 +523,35 @@ function drawSlide(s, sl) {
       const l = mk('text', { x: X(i), y: bot + 16, class: 'lab' }); l.textContent = p.label; svg.append(l);
     });
     box.append(svg); if (sl.note) box.append(el('div', 'hint', sl.note));
+  } else if (sl.kind === 'matches') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const ml = el('div', 'mlist');
+    for (const r of sl.rows || []) {
+      const row = el('div', 'mrow'), [dw, ...dr] = String(r.date || '').split(' ');
+      const d = el('div', 'md'); d.append(el('span', '', dw), el('b', '', dr.join(' ')));
+      const o = el('div', 'mo'); o.append(el('b', '', r.opp + (r.ha ? ' (' + r.ha + ')' : '')), el('span', '', r.comp || ''));
+      const sc = el('div', 'ms'), big = el('b');
+      if (r.score) { big.append(el('i', 'res ' + (r.res || ''), r.res || '')); big.append(String(r.score)); } else big.textContent = r.time || '';
+      sc.append(big); if (r.note) sc.append(el('span', '', r.note));
+      row.append(d, o, sc); ml.append(row);
+    }
+    box.append(ml); if (sl.note) box.append(el('div', 'hint', sl.note));
+  } else if (sl.kind === 'standings') {
+    box.classList.add('mid');
+    if (sl.title) box.append(el('div', 'kick', sl.title));
+    const cols = sl.cols || [], g = el('div', 'stand'), zones = new Set();
+    g.append(el('div', 'sh'), el('div', 'sh'));
+    cols.forEach(c => g.append(el('div', 'sh', c)));
+    const zoneOf = z => /champions/i.test(z) ? 1 : /europa|conference/i.test(z) ? 2 : /relegat/i.test(z) ? 3 : 0;
+    for (const r of sl.rows || []) {
+      const z = zoneOf(r.zone || ''), h = r.hl ? ' hl' : ''; if (z) zones.add(z);
+      g.append(el('div', 'sp' + (z ? ' z' + z : '') + h, r.n), el('div', 'st' + h, r.team));
+      (r.v || []).forEach((v, i) => g.append(el('div', 'sv' + (i === r.v.length - 1 ? ' pts' : '') + h, v)));
+    }
+    box.append(g);
+    const leg = [[1, 'teal: Champions League'], [2, 'gold: Europa / Conference League'], [3, 'red: relegation']].filter(([z]) => zones.has(z)).map(([, t]) => t);
+    if (leg.length || sl.note) box.append(el('div', 'hint', [sl.note, leg.length ? 'Left edge ' + leg.join(', ') + '.' : ''].filter(Boolean).join(' ')));
   } else if (sl.kind === 'table') {
     box.classList.add('mid');
     if (sl.title) box.append(el('div', 'kick', sl.title));
@@ -547,6 +621,13 @@ fetch('stories.json').then(r => r.json()).then(d => {
   loaded = true;
   merge();
 }).catch(() => { $('status').textContent = 'The feed file did not load. Reload the page to try again.'; });
+/* stats are optional: if stats.json is missing the home page simply has no Stats block */
+fetch('stats.json').then(r => r.ok ? r.json() : null).then(d => {
+  if (!d || !Array.isArray(d.stories)) return;
+  statsUpdated = typeof d.updated === 'string' ? d.updated : '';
+  statsStories = d.stories.filter(s => s && s.id && Array.isArray(s.slides)).map(s => ({ ...s, type: 'stats', image: '', link: '', tags: ['Stats'] }));
+  renderHome();
+}).catch(() => {});
 })();
 </script>
 </body>

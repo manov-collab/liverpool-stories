@@ -1,0 +1,800 @@
+{
+ "updated": "2026-12-21T21:17:20Z",
+ "source": "ESPN",
+ "stories": [
+  {
+   "id": "stats-fixtures",
+   "title": "Fixtures",
+   "slides": [
+    {
+     "kind": "matches",
+     "title": "Next matches",
+     "rows": [
+      {
+       "date": "Sat 26 Dec",
+       "opp": "Hull",
+       "ha": "A",
+       "comp": "Premier League",
+       "time": "17:30"
+      },
+      {
+       "date": "Wed 30 Dec",
+       "opp": "Aston Villa",
+       "ha": "A",
+       "comp": "Premier League",
+       "time": "20:15"
+      },
+      {
+       "date": "Sat 2 Jan",
+       "opp": "Coventry",
+       "ha": "H",
+       "comp": "Premier League",
+       "time": "15:00"
+      },
+      {
+       "date": "Tue 5 Jan",
+       "opp": "Sunderland",
+       "ha": "A",
+       "comp": "Premier League",
+       "time": "20:15"
+      },
+      {
+       "date": "Sat 9 Jan",
+       "opp": "Nottm Forest",
+       "ha": "A",
+       "comp": "FA Cup",
+       "time": "17:15"
+      }
+     ],
+     "note": "Kick-off times are UK time."
+    },
+    {
+     "kind": "matches",
+     "title": "After that",
+     "rows": [
+      {
+       "date": "Tue 12 Jan",
+       "opp": "C Palace",
+       "ha": "H",
+       "comp": "League Cup",
+       "time": "20:00"
+      },
+      {
+       "date": "Sat 16 Jan",
+       "opp": "C Palace",
+       "ha": "H",
+       "comp": "Premier League",
+       "time": "15:00"
+      },
+      {
+       "date": "Tue 19 Jan",
+       "opp": "Inter Milan",
+       "ha": "A",
+       "comp": "Champions League",
+       "time": "20:00"
+      },
+      {
+       "date": "Sun 24 Jan",
+       "opp": "Man Utd",
+       "ha": "A",
+       "comp": "Premier League",
+       "time": "16:30"
+      },
+      {
+       "date": "Wed 27 Jan",
+       "opp": "Lens",
+       "ha": "H",
+       "comp": "Champions League",
+       "time": "20:00"
+      }
+     ],
+     "note": "Kick-off times are UK time."
+    }
+   ],
+   "summary": "Next: Hull (A), Sat 26 Dec",
+   "type": "stats",
+   "tags": [
+    "Stats"
+   ],
+   "published": "2026-12-21T21:17:20Z"
+  },
+  {
+   "id": "stats-results",
+   "title": "Results",
+   "slides": [
+    {
+     "kind": "matches",
+     "title": "Latest results",
+     "rows": [
+      {
+       "date": "Sat 19 Dec",
+       "opp": "Spurs",
+       "ha": "H",
+       "comp": "Premier League",
+       "score": "2–1",
+       "res": "W"
+      },
+      {
+       "date": "Wed 16 Dec",
+       "opp": "Bournemouth",
+       "ha": "H",
+       "comp": "League Cup",
+       "score": "4–2",
+       "res": "W"
+      },
+      {
+       "date": "Sat 12 Dec",
+       "opp": "Leeds",
+       "ha": "H",
+       "comp": "Premier League",
+       "score": "0–0",
+       "res": "D"
+      },
+      {
+       "date": "Wed 9 Dec",
+       "opp": "FC Porto",
+       "ha": "H",
+       "comp": "Champions League",
+       "score": "1–2",
+       "res": "L"
+      },
+      {
+       "date": "Sat 5 Dec",
+       "opp": "Chelsea",
+       "ha": "A",
+       "comp": "Premier League",
+       "score": "0–3",
+       "res": "L"
+      }
+     ]
+    },
+    {
+     "kind": "matches",
+     "title": "Before that",
+     "rows": [
+      {
+       "date": "Wed 2 Dec",
+       "opp": "Sunderland",
+       "ha": "H",
+       "comp": "Premier League",
+       "score": "2–1",
+       "res": "W"
+      },
+      {
+       "date": "Sun 29 Nov",
+       "opp": "Everton",
+       "ha": "A",
+       "comp": "Premier League",
+       "score": "1–1",
+       "res": "D"
+      },
+      {
+       "date": "Wed 25 Nov",
+       "opp": "Club Brugge",
+       "ha": "A",
+       "comp": "Champions League",
+       "score": "3–0",
+       "res": "W"
+      },
+      {
+       "date": "Sun 22 Nov",
+       "opp": "Man Utd",
+       "ha": "H",
+       "comp": "Premier League",
+       "score": "4–0",
+       "res": "W"
+      },
+      {
+       "date": "Sun 8 Nov",
+       "opp": "C Palace",
+       "ha": "A",
+       "comp": "Premier League",
+       "score": "3–1",
+       "res": "W"
+      }
+     ]
+    },
+    {
+     "kind": "bars",
+     "title": "Season so far: 25 games, all competitions",
+     "items": [
+      {
+       "label": "Won",
+       "value": 15
+      },
+      {
+       "label": "Drawn",
+       "value": 5
+      },
+      {
+       "label": "Lost",
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "summary": "Last: W 2–1 vs Spurs",
+   "type": "stats",
+   "tags": [
+    "Stats"
+   ],
+   "published": "2026-12-21T21:17:20Z"
+  },
+  {
+   "id": "stats-table",
+   "title": "Table",
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "4",
+     "label": "Liverpool in the Premier League table",
+     "note": "29 points from 16 games, 8 behind Arsenal"
+    },
+    {
+     "kind": "standings",
+     "title": "Premier League table",
+     "cols": [
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      {
+       "n": 1,
+       "team": "Arsenal",
+       "v": [
+        "16",
+        "+14",
+        "37"
+       ],
+       "hl": false,
+       "zone": "Champions League"
+      },
+      {
+       "n": 2,
+       "team": "Man City",
+       "v": [
+        "16",
+        "+11",
+        "31"
+       ],
+       "hl": false,
+       "zone": "Champions League"
+      },
+      {
+       "n": 3,
+       "team": "Brighton",
+       "v": [
+        "16",
+        "+21",
+        "30"
+       ],
+       "hl": false,
+       "zone": "Champions League"
+      },
+      {
+       "n": 4,
+       "team": "Liverpool",
+       "v": [
+        "16",
+        "+7",
+        "29"
+       ],
+       "hl": true,
+       "zone": "Champions League"
+      },
+      {
+       "n": 5,
+       "team": "Leeds",
+       "v": [
+        "16",
+        "+10",
+        "27"
+       ],
+       "hl": false,
+       "zone": "Europa League"
+      },
+      {
+       "n": 6,
+       "team": "Brentford",
+       "v": [
+        "16",
+        "+12",
+        "25"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 7,
+       "team": "Newcastle",
+       "v": [
+        "16",
+        "+4",
+        "25"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 8,
+       "team": "Hull",
+       "v": [
+        "16",
+        "+6",
+        "24"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 9,
+       "team": "Chelsea",
+       "v": [
+        "15",
+        "+3",
+        "23"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 10,
+       "team": "Bournemouth",
+       "v": [
+        "16",
+        "0",
+        "23"
+       ],
+       "hl": false,
+       "zone": ""
+      }
+     ]
+    },
+    {
+     "kind": "standings",
+     "title": "Premier League table, continued",
+     "cols": [
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      {
+       "n": 11,
+       "team": "Aston Villa",
+       "v": [
+        "15",
+        "+4",
+        "22"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 12,
+       "team": "Spurs",
+       "v": [
+        "16",
+        "0",
+        "20"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 13,
+       "team": "Nottm Forest",
+       "v": [
+        "16",
+        "-4",
+        "18"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 14,
+       "team": "Everton",
+       "v": [
+        "16",
+        "-5",
+        "18"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 15,
+       "team": "Coventry",
+       "v": [
+        "16",
+        "-17",
+        "16"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 16,
+       "team": "Sunderland",
+       "v": [
+        "16",
+        "-11",
+        "14"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 17,
+       "team": "Fulham",
+       "v": [
+        "16",
+        "-8",
+        "13"
+       ],
+       "hl": false,
+       "zone": ""
+      },
+      {
+       "n": 18,
+       "team": "C Palace",
+       "v": [
+        "16",
+        "-16",
+        "12"
+       ],
+       "hl": false,
+       "zone": "Relegation"
+      },
+      {
+       "n": 19,
+       "team": "Ipswich",
+       "v": [
+        "16",
+        "-17",
+        "12"
+       ],
+       "hl": false,
+       "zone": "Relegation"
+      },
+      {
+       "n": 20,
+       "team": "Man Utd",
+       "v": [
+        "16",
+        "-14",
+        "11"
+       ],
+       "hl": false,
+       "zone": "Relegation"
+      }
+     ]
+    }
+   ],
+   "summary": "4th, 29 pts",
+   "type": "stats",
+   "tags": [
+    "Stats"
+   ],
+   "published": "2026-12-21T21:17:20Z"
+  },
+  {
+   "id": "stats-squad",
+   "title": "Squad",
+   "slides": [
+    {
+     "kind": "bars",
+     "title": "Premier League goals",
+     "items": [
+      {
+       "label": "Alexander Isak",
+       "value": 7
+      },
+      {
+       "label": "Florian Wirtz",
+       "value": 3
+      },
+      {
+       "label": "Cody Gakpo",
+       "value": 3
+      },
+      {
+       "label": "Dominik Szoboszlai",
+       "value": 3
+      },
+      {
+       "label": "Víctor Muñoz",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "bars",
+     "title": "Premier League assists",
+     "items": [
+      {
+       "label": "Florian Wirtz",
+       "value": 6
+      },
+      {
+       "label": "Bradley Barcola",
+       "value": 5
+      },
+      {
+       "label": "Cody Gakpo",
+       "value": 3
+      },
+      {
+       "label": "Dominik Szoboszlai",
+       "value": 1
+      },
+      {
+       "label": "Víctor Muñoz",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Goalkeepers · PL apps",
+     "rows": [
+      {
+       "n": "1",
+       "name": "Alisson Becker",
+       "club": "Brazil, 34",
+       "value": 16
+      },
+      {
+       "n": "25",
+       "name": "Giorgi Mamardashvili",
+       "club": "Georgia, 26",
+       "value": 0
+      },
+      {
+       "n": "28",
+       "name": "Freddie Woodman",
+       "club": "England, 29",
+       "value": "–"
+      },
+      {
+       "n": "56",
+       "name": "Vitezslav Jaros",
+       "club": "Czechia, 25",
+       "value": "–"
+      },
+      {
+       "n": "95",
+       "name": "Harvey Davies",
+       "club": "England, 23",
+       "value": "–"
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Defenders · PL apps",
+     "rows": [
+      {
+       "n": "2",
+       "name": "Joe Gomez",
+       "club": "England, 29",
+       "value": 7
+      },
+      {
+       "n": "4",
+       "name": "Virgil van Dijk",
+       "club": "Netherlands, 35",
+       "value": 14
+      },
+      {
+       "n": "5",
+       "name": "Jérémy Jacquet",
+       "club": "France, 21",
+       "value": 16
+      },
+      {
+       "n": "6",
+       "name": "Milos Kerkez",
+       "club": "Hungary, 23",
+       "value": 16
+      },
+      {
+       "n": "12",
+       "name": "Conor Bradley",
+       "club": "Northern Ireland, 23",
+       "value": "–"
+      },
+      {
+       "n": "15",
+       "name": "Giovanni Leoni",
+       "club": "Italy, 20",
+       "value": "–"
+      },
+      {
+       "n": "21",
+       "name": "Kostas Tsimikas",
+       "club": "Greece, 30",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Defenders (cont.) · PL apps",
+     "rows": [
+      {
+       "n": "30",
+       "name": "Jeremie Frimpong",
+       "club": "Netherlands, 26",
+       "value": 10
+      },
+      {
+       "n": "33",
+       "name": "Ronald Araujo",
+       "club": "Uruguay, 27",
+       "value": 16
+      },
+      {
+       "n": "44",
+       "name": "Luke Chambers",
+       "club": "England, 22",
+       "value": 0
+      },
+      {
+       "n": "75",
+       "name": "Talla Ndiaye",
+       "club": "Senegal, 18",
+       "value": 0
+      },
+      {
+       "n": "92",
+       "name": "Wellity Lucky",
+       "club": "Spain, 20",
+       "value": "–"
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Midfielders · PL apps",
+     "rows": [
+      {
+       "n": "3",
+       "name": "Wataru Endo",
+       "club": "Japan, 33",
+       "value": 0
+      },
+      {
+       "n": "7",
+       "name": "Florian Wirtz",
+       "club": "Germany, 23",
+       "value": 16
+      },
+      {
+       "n": "8",
+       "name": "Dominik Szoboszlai",
+       "club": "Hungary, 26",
+       "value": 14
+      },
+      {
+       "n": "10",
+       "name": "Alexis Mac Allister",
+       "club": "Argentina, 27",
+       "value": 15
+      },
+      {
+       "n": "38",
+       "name": "Ryan Gravenberch",
+       "club": "Netherlands, 24",
+       "value": 7
+      },
+      {
+       "n": "42",
+       "name": "Trey Nyoni",
+       "club": "England, 19",
+       "value": 14
+      },
+      {
+       "n": "53",
+       "name": "James McConnell",
+       "club": "England, 22",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Midfielders (cont.) · PL apps",
+     "rows": [
+      {
+       "n": "94",
+       "name": "Michael Laffey",
+       "club": "England, 21",
+       "value": "–"
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Forwards · PL apps",
+     "rows": [
+      {
+       "n": "9",
+       "name": "Alexander Isak",
+       "club": "Sweden, 27",
+       "value": 15
+      },
+      {
+       "n": "14",
+       "name": "Federico Chiesa",
+       "club": "Italy, 29",
+       "value": 1
+      },
+      {
+       "n": "18",
+       "name": "Cody Gakpo",
+       "club": "Netherlands, 27",
+       "value": 10
+      },
+      {
+       "n": "22",
+       "name": "Hugo Ekitike",
+       "club": "France, 24",
+       "value": "–"
+      },
+      {
+       "n": "23",
+       "name": "Víctor Muñoz",
+       "club": "Spain, 23",
+       "value": 15
+      },
+      {
+       "n": "29",
+       "name": "Bradley Barcola",
+       "club": "France, 24",
+       "value": 13
+      },
+      {
+       "n": "67",
+       "name": "Lewis Koumas",
+       "club": "Wales, 21",
+       "value": 13
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Forwards (cont.) · PL apps",
+     "rows": [
+      {
+       "n": "73",
+       "name": "Rio Ngumoha",
+       "club": "England, 18",
+       "value": 14
+      },
+      {
+       "n": "76",
+       "name": "Jayden Danns",
+       "club": "England, 20",
+       "value": "–"
+      },
+      {
+       "n": "82",
+       "name": "Joshua Lambie",
+       "club": "England, 19",
+       "value": "–"
+      }
+     ]
+    }
+   ],
+   "summary": "35 players, top scorer Isak (7)",
+   "type": "stats",
+   "tags": [
+    "Stats"
+   ],
+   "published": "2026-12-21T21:17:20Z"
+  }
+ ]
+}
