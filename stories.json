@@ -4,6 +4,80 @@
  },
  "stories": [
   {
+   "id": "ext-spurs-midfield",
+   "type": "external",
+   "title": "How the midfield battle decided Liverpool v Tottenham",
+   "published": "2026-12-21T16:58:00Z",
+   "image": "img/ext-spurs-midfield.webp",
+   "focus": "50% 10%",
+   "tags": [
+    "Trey Nyoni",
+    "Tottenham",
+    "Tactics",
+    "Roberto De Zerbi"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "De Zerbi's choice",
+     "body": "Roberto De Zerbi changes his holding pair every match. Next to Sandro Tonali he picks either Rodrigo Bentancur, for solidity and athleticism, or Mateus Fernandes, for composure under pressure. The two have not started together."
+    },
+    {
+     "kind": "text",
+     "heading": "Why Fernandes",
+     "body": "For Anfield he went with the Portuguese, betting that resisting Andoni Iraola's press would decide the game."
+    },
+    {
+     "kind": "stat",
+     "value": "89%",
+     "label": "Tottenham passing accuracy under pressure",
+     "note": "The best by any Liverpool opponent this season"
+    },
+    {
+     "kind": "text",
+     "heading": "And still it went wrong",
+     "body": "Fernandes was a big part of that number, but he also lost the ball before Liverpool's first goal. De Zerbi did not blame him, though he admitted his midfielder sat too deep and did not step up."
+    },
+    {
+     "kind": "stat",
+     "value": "9",
+     "label": "through balls by Liverpool in the 2-1 win",
+     "note": "More than any other Premier League team in the round. Spurs held a high line but gave time on the ball"
+    },
+    {
+     "kind": "table",
+     "title": "Meanwhile, Trey Nyoni",
+     "rows": [
+      {
+       "n": "",
+       "name": "Passing accuracy",
+       "club": "First misplaced pass after 35 minutes",
+       "value": "94%",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Line-breaking passes",
+       "club": "Most in the team",
+       "value": "19"
+      },
+      {
+       "n": "",
+       "name": "Defensive actions",
+       "club": "Most in the team, mostly in the counter-press",
+       "value": "15"
+      }
+     ],
+     "note": "His fourth start in a row."
+    },
+    {
+     "kind": "text",
+     "heading": "The difference",
+     "body": "Tottenham kept the ball well and lost the one that mattered. Liverpool's 19-year-old led his side for touches, progressive passing and ball-winning in the same game."
+    }
+   ]
+  },
+  {
    "id": "t-endrick-talks",
    "type": "news",
    "title": "Fabrizio Romano reveals Liverpool’s separate talks over Endrick transfer",
