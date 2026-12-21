@@ -4,6 +4,151 @@
  },
  "stories": [
   {
+   "id": "ext-elliott-sell",
+   "type": "external",
+   "title": "Stuck at Valencia: why Liverpool may finally cash in on Harvey Elliott",
+   "published": "2026-12-21T20:40:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-elliott-sell.webp",
+   "focus": "57% 15%",
+   "credit": "Naomi Baker / Getty Images",
+   "tags": [
+    "Harvey Elliott",
+    "Transfers",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A career on pause",
+     "body": "Harvey Elliott had the world at his feet in Jurgen Klopp's final season, 2023-24. Since then very little has gone his way, and he turns 24 in April."
+    },
+    {
+     "kind": "text",
+     "heading": "Two loans, no breakthrough",
+     "body": "His loan to Aston Villa came with an obligation to buy, but the condition that would have triggered the purchase was never met. Now he is on loan at Valencia and barely plays there either."
+    },
+    {
+     "kind": "stat",
+     "value": "412",
+     "label": "minutes for Valencia this season",
+     "note": "Figures from Transfermarkt"
+    },
+    {
+     "kind": "quote",
+     "text": "I think they're going to have to sell him.",
+     "by": "Keith Wyness, former Everton chief executive, on Football Insider's Inside Track podcast"
+    },
+    {
+     "kind": "stat",
+     "value": "£25m",
+     "label": "the top of the fee range Wyness expects",
+     "note": "He puts it at £20m to £25m and also blames some poor decisions on Liverpool's side"
+    },
+    {
+     "kind": "text",
+     "heading": "Not in Iraola's plans",
+     "body": "Andoni Iraola left him out of the 20-man squad for the season opener against Newcastle by choice. Like Federico Chiesa and Wataru Endo, he looks surplus, and a sale in 2027 would be no surprise if the right offer comes."
+    }
+   ]
+  },
+  {
+   "id": "ext-penalty-ref-watch",
+   "type": "external",
+   "title": "Penalty or not? Sky pundits split over Barcola's challenge on Udogie",
+   "published": "2026-12-21T20:40:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/1000483820.webp",
+   "focus": "68% 30%",
+   "credit": "AFP",
+   "tags": [
+    "Bradley Barcola",
+    "Tottenham",
+    "Destiny Udogie",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The moment",
+     "body": "With the score 1-1 around the 80th minute, Destiny Udogie went down in the box after contact with Bradley Barcola. Chris Kavanagh waved play on, VAR stayed out, and Cody Gakpo later scored the winner."
+    },
+    {
+     "kind": "text",
+     "heading": "Ref Watch",
+     "body": "On Monday morning the incident was debated on Sky Sports News. Former referee Dermot Gallagher and ex-players Jay Bothroyd and Tim Sherwood could not agree."
+    },
+    {
+     "kind": "quote",
+     "text": "I don't think it's a penalty.",
+     "by": "Dermot Gallagher, former Premier League referee"
+    },
+    {
+     "kind": "text",
+     "heading": "Gallagher's case",
+     "body": "He called the contact minimal and said he had seen similar challenges all season go unpunished. A few years ago, he added, everyone complained such penalties were too soft, and referees listened."
+    },
+    {
+     "kind": "quote",
+     "text": "A penalty all day long.",
+     "by": "Jay Bothroyd, former striker"
+    },
+    {
+     "kind": "text",
+     "heading": "The other view",
+     "body": "Bothroyd said the smallest clip at full speed can bring a player down. Sherwood agreed that Barcola made enough contact. Empire of the Kop side with the referee and note that Alexis Mac Allister seemed to be held in the box earlier."
+    }
+   ]
+  },
+  {
+   "id": "ext-aldridge-nyoni",
+   "type": "external",
+   "title": "Aldridge: Nyoni is ahead of schedule, and Munoz deserves a run up front",
+   "published": "2026-12-21T20:40:00Z",
+   "author": "John Aldridge",
+   "via": "Liverpool Echo",
+   "image": "img/ext-aldridge-nyoni.webp",
+   "focus": "36% 15%",
+   "tags": [
+    "Trey Nyoni",
+    "Andoni Iraola",
+    "Cody Gakpo",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The calmest head",
+     "body": "As team-mates felt the pressure late in the 2-1 win over Tottenham, Trey Nyoni stayed composed. John Aldridge says he is already beyond where he expected him to be at this stage."
+    },
+    {
+     "kind": "text",
+     "heading": "Talk of the ex-players",
+     "body": "Aldridge met several former Liverpool players at the weekend, and Nyoni was the main topic. He notes how the teenager is not shy to talk to team-mates and keeps his feet on the ground."
+    },
+    {
+     "kind": "quote",
+     "text": "Nyoni is still only a boy - so just wait to see how he develops when he becomes a man.",
+     "by": "John Aldridge"
+    },
+    {
+     "kind": "text",
+     "heading": "Where were the leaders?",
+     "body": "A teenager should not be the one setting the example, especially with Virgil van Dijk out. Liverpool twice failed to manage the game: early in the second half at 1-0 and again late on at 2-1."
+    },
+    {
+     "kind": "text",
+     "heading": "Play to Gakpo",
+     "body": "Cody Gakpo is tall, physical and good in the air. Aldridge suggests diagonal switches to him against smaller full-backs, with Alexander Isak running onto the knockdowns."
+    },
+    {
+     "kind": "text",
+     "heading": "The Munoz question",
+     "body": "Victor Munoz, Rio Ngumoha and Bradley Barcola impressed with their pace in the League Cup win over Bournemouth. Aldridge wonders why Munoz is not used more often through the middle instead of Lewis Koumas, who is not a natural centre-forward."
+    }
+   ]
+  },
+  {
    "id": "t-ngumoha-bayern-push",
    "type": "news",
    "title": "Bayern not giving up on Liverpool wonderkid Rio Ngumoha, holding phone calls and meetings with his representatives - Sky",
