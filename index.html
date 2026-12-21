@@ -540,17 +540,16 @@ function drawSlide(s, sl) {
   } else if (sl.kind === 'standings') {
     box.classList.add('mid');
     if (sl.title) box.append(el('div', 'kick', sl.title));
-    const cols = sl.cols || [], g = el('div', 'stand'), zones = new Set();
+    const cols = sl.cols || [], g = el('div', 'stand');
     g.append(el('div', 'sh'), el('div', 'sh'));
     cols.forEach(c => g.append(el('div', 'sh', c)));
-    const zoneOf = z => /champions/i.test(z) ? 1 : /europa|conference/i.test(z) ? 2 : /relegat/i.test(z) ? 3 : 0;
     for (const r of sl.rows || []) {
-      const z = zoneOf(r.zone || ''), h = r.hl ? ' hl' : ''; if (z) zones.add(z);
+      const z = [1, 2, 3].includes(r.z) ? r.z : 0, h = r.hl ? ' hl' : '';
       g.append(el('div', 'sp' + (z ? ' z' + z : '') + h, r.n), el('div', 'st' + h, r.team));
       (r.v || []).forEach((v, i) => g.append(el('div', 'sv' + (i === r.v.length - 1 ? ' pts' : '') + h, v)));
     }
     box.append(g);
-    const leg = [[1, 'teal: Champions League'], [2, 'gold: Europa / Conference League'], [3, 'red: relegation']].filter(([z]) => zones.has(z)).map(([, t]) => t);
+    const leg = Array.isArray(sl.legend) ? sl.legend.map(String) : [];
     if (leg.length || sl.note) box.append(el('div', 'hint', [sl.note, leg.length ? 'Left edge ' + leg.join(', ') + '.' : ''].filter(Boolean).join(' ')));
   } else if (sl.kind === 'table') {
     box.classList.add('mid');

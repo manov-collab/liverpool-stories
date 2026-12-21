@@ -1,4 +1,4 @@
-"""Build stats.json (fixtures, results, Premier League table, squad) from ESPN's public JSON.
+"""Build stats.json (fixtures, results, Premier League and Champions League tables, squad) from ESPN's public JSON.
 
 Usage: python -I tools/stats.py            (run from the repo root)
 The file is rewritten only when the data changed, so an hourly run does not make empty commits.
@@ -97,6 +97,29 @@ def ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
+# zone code (left edge colour in the player): 1 teal, 2 gold, 3 red; checked in this order
+PL_ZONES = [(1, 'champions league', 'Champions League'), (2, 'europa', 'Europa / Conference League'),
+            (2, 'conference', 'Europa / Conference League'), (3, 'relegat', 'relegation')]
+UCL_ZONES = [(1, 'round of 16', 'round of 16'), (2, 'playoff', 'knockout play-offs'), (3, 'eliminated', 'out')]
+
+
+def standings(league, zones):
+    d = get(f'{BASE}/v2/sports/soccer/{league}/standings')
+    rows, used = [], {}
+    for e in d['children'][0]['standings']['entries']:
+        st = {x['name']: x.get('displayValue') for x in e['stats']}
+        desc = ((e.get('note') or {}).get('description') or '').lower()
+        z = next(((c, label) for c, key, label in zones if key in desc), (0, ''))
+        if z[0]:
+            used[z[0]] = z[1]
+        rows.append({'n': int(st.get('rank') or 0), 'team': e['team'].get('shortDisplayName') or e['team']['displayName'],
+                     'v': [st.get('gamesPlayed'), st.get('pointDifferential'), st.get('points')],
+                     'hl': e['team']['id'] == TEAM, 'z': z[0]})
+    rows.sort(key=lambda r: r['n'])
+    colour = {1: 'teal', 2: 'gold', 3: 'red'}
+    return rows, [f'{colour[c]}: {used[c]}' for c in sorted(used)]
+
+
 def chunks(xs, n):
     return [xs[i:i + n] for i in range(0, len(xs), n)]
 
@@ -130,19 +153,10 @@ def build():
         l0 = last[0]
         stories.append({'id': 'stats-results', 'title': 'Results', 'slides': s,
                         'summary': f"Last: {l0['res']} {l0['score']} vs {l0['opp']}"})
-    # table
-    d = get(f'{BASE}/v2/sports/soccer/eng.1/standings')
-    entries = d['children'][0]['standings']['entries']
-    rows = []
-    for e in entries:
-        st = {x['name']: x.get('displayValue') for x in e['stats']}
-        rows.append({'n': int(st.get('rank') or 0), 'team': e['team'].get('shortDisplayName') or e['team']['displayName'],
-                     'v': [st.get('gamesPlayed'), st.get('pointDifferential'), st.get('points')],
-                     'hl': e['team']['id'] == TEAM,
-                     'zone': ((e.get('note') or {}).get('description') or '')})
-    rows.sort(key=lambda r: r['n'])
+    # Premier League table
+    rows, legend = standings('eng.1', PL_ZONES)
     me = next((r for r in rows if r['hl']), None)
-    s = [{'kind': 'standings', 'title': 'Premier League ' + ('table' if i == 0 else 'table, continued'), 'cols': ['P', 'GD', 'Pts'], 'rows': part}
+    s = [{'kind': 'standings', 'title': 'Premier League ' + ('table' if i == 0 else 'table, continued'), 'cols': ['P', 'GD', 'Pts'], 'rows': part, 'legend': legend}
          for i, part in enumerate(chunks(rows, 10))]
     if me:
         top = rows[0]
@@ -150,6 +164,20 @@ def build():
                      'note': f"{me['v'][2]} points from {me['v'][0]} games, {int(top['v'][2]) - int(me['v'][2])} behind {top['team']}" if me is not top else f"{me['v'][2]} points from {me['v'][0]} games, top of the table"})
     stories.append({'id': 'stats-table', 'title': 'Table', 'slides': s,
                     'summary': f"{ordinal(me['n'])}, {me['v'][2]} pts" if me else ''})
+    # Champions League league phase
+    try:
+        rows, legend = standings('uefa.champions', UCL_ZONES)
+    except Exception as e:  # out of the competition or no league phase this season
+        print(f'warn: uefa.champions standings: {e}', file=sys.stderr)
+        rows = []
+    me = next((r for r in rows if r['hl']), None)
+    if me:
+        s = [{'kind': 'stat', 'value': f"{me['n']}", 'label': 'Liverpool in the Champions League league phase',
+              'note': f"{me['v'][2]} points from {me['v'][0]} games. The top eight go straight to the round of 16, 9th to 24th play off."}]
+        s += [{'kind': 'standings', 'title': 'Champions League ' + ('table' if i == 0 else 'table, continued'), 'cols': ['P', 'GD', 'Pts'], 'rows': part, 'legend': legend}
+              for i, part in enumerate(chunks(rows, 12))]
+        stories.append({'id': 'stats-ucl', 'title': 'Champions League', 'slides': s,
+                        'summary': f"{ordinal(me['n'])} in the league phase, {me['v'][2]} pts"})
     # squad
     d = get(f'{BASE}/site/v2/sports/soccer/eng.1/teams/{TEAM}/roster')
     players = []

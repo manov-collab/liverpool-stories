@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:17:20Z",
+ "updated": "2026-12-21T21:21:20Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:17:20Z"
+   "published": "2026-12-21T21:21:20Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:17:20Z"
+   "published": "2026-12-21T21:21:20Z"
   },
   {
    "id": "stats-table",
@@ -248,7 +248,7 @@
         "37"
        ],
        "hl": false,
-       "zone": "Champions League"
+       "z": 1
       },
       {
        "n": 2,
@@ -259,7 +259,7 @@
         "31"
        ],
        "hl": false,
-       "zone": "Champions League"
+       "z": 1
       },
       {
        "n": 3,
@@ -270,7 +270,7 @@
         "30"
        ],
        "hl": false,
-       "zone": "Champions League"
+       "z": 1
       },
       {
        "n": 4,
@@ -281,7 +281,7 @@
         "29"
        ],
        "hl": true,
-       "zone": "Champions League"
+       "z": 1
       },
       {
        "n": 5,
@@ -292,7 +292,7 @@
         "27"
        ],
        "hl": false,
-       "zone": "Europa League"
+       "z": 2
       },
       {
        "n": 6,
@@ -303,7 +303,7 @@
         "25"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 7,
@@ -314,7 +314,7 @@
         "25"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 8,
@@ -325,7 +325,7 @@
         "24"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 9,
@@ -336,7 +336,7 @@
         "23"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 10,
@@ -347,8 +347,13 @@
         "23"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       }
+     ],
+     "legend": [
+      "teal: Champions League",
+      "gold: Europa / Conference League",
+      "red: relegation"
      ]
     },
     {
@@ -369,7 +374,7 @@
         "22"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 12,
@@ -380,7 +385,7 @@
         "20"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 13,
@@ -391,7 +396,7 @@
         "18"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 14,
@@ -402,7 +407,7 @@
         "18"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 15,
@@ -413,7 +418,7 @@
         "16"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 16,
@@ -424,7 +429,7 @@
         "14"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 17,
@@ -435,7 +440,7 @@
         "13"
        ],
        "hl": false,
-       "zone": ""
+       "z": 0
       },
       {
        "n": 18,
@@ -446,7 +451,7 @@
         "12"
        ],
        "hl": false,
-       "zone": "Relegation"
+       "z": 3
       },
       {
        "n": 19,
@@ -457,7 +462,7 @@
         "12"
        ],
        "hl": false,
-       "zone": "Relegation"
+       "z": 3
       },
       {
        "n": 20,
@@ -468,8 +473,13 @@
         "11"
        ],
        "hl": false,
-       "zone": "Relegation"
+       "z": 3
       }
+     ],
+     "legend": [
+      "teal: Champions League",
+      "gold: Europa / Conference League",
+      "red: relegation"
      ]
     }
    ],
@@ -478,7 +488,469 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:17:20Z"
+   "published": "2026-12-21T21:21:20Z"
+  },
+  {
+   "id": "stats-ucl",
+   "title": "Champions League",
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "7",
+     "label": "Liverpool in the Champions League league phase",
+     "note": "12 points from 6 games. The top eight go straight to the round of 16, 9th to 24th play off."
+    },
+    {
+     "kind": "standings",
+     "title": "Champions League table",
+     "cols": [
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      {
+       "n": 1,
+       "team": "Real Madrid",
+       "v": [
+        "6",
+        "+12",
+        "18"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 2,
+       "team": "Barcelona",
+       "v": [
+        "6",
+        "+12",
+        "15"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 3,
+       "team": "PSG",
+       "v": [
+        "6",
+        "+15",
+        "14"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 4,
+       "team": "Como",
+       "v": [
+        "6",
+        "+14",
+        "13"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 5,
+       "team": "Betis",
+       "v": [
+        "6",
+        "+4",
+        "13"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 6,
+       "team": "Dortmund",
+       "v": [
+        "6",
+        "+3",
+        "13"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 7,
+       "team": "Liverpool",
+       "v": [
+        "6",
+        "+6",
+        "12"
+       ],
+       "hl": true,
+       "z": 1
+      },
+      {
+       "n": 8,
+       "team": "Sporting",
+       "v": [
+        "6",
+        "+4",
+        "11"
+       ],
+       "hl": false,
+       "z": 1
+      },
+      {
+       "n": 9,
+       "team": "Arsenal",
+       "v": [
+        "6",
+        "+3",
+        "11"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 10,
+       "team": "Aston Villa",
+       "v": [
+        "6",
+        "+5",
+        "10"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 11,
+       "team": "Man City",
+       "v": [
+        "6",
+        "+4",
+        "10"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 12,
+       "team": "Galatasaray",
+       "v": [
+        "6",
+        "0",
+        "10"
+       ],
+       "hl": false,
+       "z": 2
+      }
+     ],
+     "legend": [
+      "teal: round of 16",
+      "gold: knockout play-offs",
+      "red: out"
+     ]
+    },
+    {
+     "kind": "standings",
+     "title": "Champions League table, continued",
+     "cols": [
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      {
+       "n": 13,
+       "team": "Inter Milan",
+       "v": [
+        "6",
+        "+3",
+        "9"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 14,
+       "team": "FC Porto",
+       "v": [
+        "6",
+        "+1",
+        "9"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 15,
+       "team": "Club Brugge",
+       "v": [
+        "6",
+        "0",
+        "9"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 16,
+       "team": "Villarreal",
+       "v": [
+        "6",
+        "-3",
+        "9"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 17,
+       "team": "Fenerbahce",
+       "v": [
+        "6",
+        "-4",
+        "9"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 18,
+       "team": "Bayern",
+       "v": [
+        "6",
+        "+4",
+        "8"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 19,
+       "team": "Atlético",
+       "v": [
+        "6",
+        "+1",
+        "8"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 20,
+       "team": "Man Utd",
+       "v": [
+        "6",
+        "0",
+        "8"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 21,
+       "team": "Shakhtar",
+       "v": [
+        "6",
+        "+2",
+        "7"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 22,
+       "team": "LASK Linz",
+       "v": [
+        "6",
+        "0",
+        "7"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 23,
+       "team": "Stuttgart",
+       "v": [
+        "6",
+        "0",
+        "7"
+       ],
+       "hl": false,
+       "z": 2
+      },
+      {
+       "n": 24,
+       "team": "Viking FK",
+       "v": [
+        "6",
+        "-2",
+        "7"
+       ],
+       "hl": false,
+       "z": 2
+      }
+     ],
+     "legend": [
+      "teal: round of 16",
+      "gold: knockout play-offs",
+      "red: out"
+     ]
+    },
+    {
+     "kind": "standings",
+     "title": "Champions League table, continued",
+     "cols": [
+      "P",
+      "GD",
+      "Pts"
+     ],
+     "rows": [
+      {
+       "n": 25,
+       "team": "Napoli",
+       "v": [
+        "6",
+        "-4",
+        "7"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 26,
+       "team": "RB Leipzig",
+       "v": [
+        "6",
+        "-4",
+        "7"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 27,
+       "team": "Lille",
+       "v": [
+        "6",
+        "-4",
+        "7"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 28,
+       "team": "Bodo/Glimt",
+       "v": [
+        "6",
+        "-8",
+        "7"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 29,
+       "team": "AS Roma",
+       "v": [
+        "6",
+        "+2",
+        "6"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 30,
+       "team": "Lens",
+       "v": [
+        "6",
+        "-10",
+        "6"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 31,
+       "team": "PSV",
+       "v": [
+        "6",
+        "-5",
+        "5"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 32,
+       "team": "Slavia Prague",
+       "v": [
+        "6",
+        "-3",
+        "4"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 33,
+       "team": "AEK Athens",
+       "v": [
+        "6",
+        "-7",
+        "4"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 34,
+       "team": "Feyenoord",
+       "v": [
+        "6",
+        "-9",
+        "3"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 35,
+       "team": "Sabah",
+       "v": [
+        "6",
+        "-11",
+        "3"
+       ],
+       "hl": false,
+       "z": 3
+      },
+      {
+       "n": 36,
+       "team": "S Bratislava",
+       "v": [
+        "6",
+        "-21",
+        "0"
+       ],
+       "hl": false,
+       "z": 3
+      }
+     ],
+     "legend": [
+      "teal: round of 16",
+      "gold: knockout play-offs",
+      "red: out"
+     ]
+    }
+   ],
+   "summary": "7th in the league phase, 12 pts",
+   "type": "stats",
+   "tags": [
+    "Stats"
+   ],
+   "published": "2026-12-21T21:21:20Z"
   },
   {
    "id": "stats-squad",
@@ -794,7 +1266,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:17:20Z"
+   "published": "2026-12-21T21:21:20Z"
   }
  ]
 }
