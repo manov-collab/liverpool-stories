@@ -4,6 +4,152 @@
  },
  "stories": [
   {
+   "id": "ext-vvd-milan",
+   "type": "external",
+   "title": "AC Milan dream of signing Virgil van Dijk on a free",
+   "published": "2026-12-21T20:48:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-vvd-milan.webp",
+   "focus": "53% 25%",
+   "tags": [
+    "Virgil van Dijk",
+    "Transfers",
+    "AC Milan"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Final months",
+     "body": "Virgil van Dijk's contract ends this summer, and as things stand he becomes a free agent on 1 July. It is a familiar picture: in 2025 he signed his current deal in April, weeks before the old one ran out."
+    },
+    {
+     "kind": "stat",
+     "value": "35",
+     "label": "his age now; he will be 36 by next season",
+     "note": "He has kept a high level, alongside Jeremy Jacquet at the back"
+    },
+    {
+     "kind": "text",
+     "heading": "Milan's dream",
+     "body": "According to Tuttosport, AC Milan have other names on their list but dream of signing him for free. Ruben Amorim asked for another defender in August, and the club have been doing their homework since."
+    },
+    {
+     "kind": "text",
+     "heading": "What January changes",
+     "body": "From January he can negotiate with clubs abroad, and Milan are expected to get in touch. Anfield Watch doubt he will decide before sitting down with Liverpool again, but the interest could complicate those talks."
+    }
+   ]
+  },
+  {
+   "id": "ext-ngumoha-ambition",
+   "type": "external",
+   "title": "Big ambition, ticking clock: where Rio Ngumoha stands at Liverpool",
+   "published": "2026-12-21T20:48:00Z",
+   "author": "Ian Doyle",
+   "via": "Liverpool Echo",
+   "image": "img/ext-ngumoha-ambition.webp",
+   "focus": "50% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Trey Nyoni",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Step brothers",
+     "body": "Virgil van Dijk recently shared a photo of a mug with the faces of Rio Ngumoha and Trey Nyoni on the poster of the comedy Step Brothers. The two teenagers are close, but Nyoni's breakthrough this season is the clearer one."
+    },
+    {
+     "kind": "bars",
+     "title": "Ngumoha's starts this season",
+     "items": [
+      {
+       "label": "Champions League",
+       "value": 6
+      },
+      {
+       "label": "Premier League",
+       "value": 4
+      },
+      {
+       "label": "League Cup",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "1997",
+     "label": "the last time a Liverpool player this young scored and assisted in one league game",
+     "note": "Michael Owen then; Ngumoha did it in the 4-0 win over Manchester United"
+    },
+    {
+     "kind": "text",
+     "heading": "Managed, not ignored",
+     "body": "Andoni Iraola rotates his wingers and the club are careful with his workload. Still, no player who was 17 at the start of the season has more Premier League minutes, and only three 18-year-olds do."
+    },
+    {
+     "kind": "text",
+     "heading": "Thinking big",
+     "body": "Ngumoha has said again that he wants to win the Ballon d'Or. That worries some fans: the award rarely goes to Premier League players, the same logic that took Trent Alexander-Arnold away from Anfield."
+    },
+    {
+     "kind": "text",
+     "heading": "The clock",
+     "body": "His deal has around 18 months left, and Bayern are reportedly preparing another attempt. Liverpool believe staying is best for him. The longer it drags on, the more fans will fear Anfield is only a stepping stone."
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-lynch",
+   "type": "external",
+   "title": "Lynch on Lamine Camara: Liverpool like him, but nothing is decided",
+   "published": "2026-12-21T20:48:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-camara-lynch.webp",
+   "focus": "57% 10%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The target",
+     "body": "Monaco midfielder Lamine Camara came up on Anfield Index's Media Matters podcast, where journalist David Lynch spoke to Dave Davis. Fabrizio Romano, Alex Crook and Ben Jacobs have all reported contact already."
+    },
+    {
+     "kind": "quote",
+     "text": "They really like the player, have done for a long time.",
+     "by": "David Lynch"
+    },
+    {
+     "kind": "text",
+     "heading": "No need to rush",
+     "body": "Liverpool are in touch with his representatives. Monaco are not desperate to sell and Chelsea have not come back for him, so the club are not being forced into a quick decision."
+    },
+    {
+     "kind": "quote",
+     "text": "The manager I think is clearly pushing behind the scenes to make signings.",
+     "by": "David Lynch"
+    },
+    {
+     "kind": "text",
+     "heading": "Where would he fit?",
+     "body": "Lynch sees Trey Nyoni and Alexis Mac Allister as the best pairing, but Nyoni cannot play every game. A January signing would also shape summer plans and how many midfielders the squad can carry."
+    },
+    {
+     "kind": "text",
+     "heading": "Still open",
+     "body": "Asked whether Liverpool will commit to a deal, Lynch said it has not been decided. For now, Camara is a name to follow through January."
+    }
+   ]
+  },
+  {
    "id": "ext-elliott-sell",
    "type": "external",
    "title": "Stuck at Valencia: why Liverpool may finally cash in on Harvey Elliott",
