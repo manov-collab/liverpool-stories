@@ -114,7 +114,7 @@ def standings(league, zones):
             used[z[0]] = z[1]
         rows.append({'n': int(st.get('rank') or 0), 'team': e['team'].get('shortDisplayName') or e['team']['displayName'],
                      'v': [st.get('gamesPlayed'), st.get('pointDifferential'), st.get('points')],
-                     'hl': e['team']['id'] == TEAM, 'z': z[0]})
+                     'hl': e['team']['id'] == TEAM, 'z': z[0], 'gf': st.get('pointsFor')})
     rows.sort(key=lambda r: r['n'])
     colour = {1: 'teal', 2: 'gold', 3: 'red'}
     return rows, [f'{colour[c]}: {used[c]}' for c in sorted(used)]
@@ -135,11 +135,11 @@ def roster_stats(league):
     return players
 
 
-def ucl_scorers():
+def scorers(league, name, total=None):
     """Slides: the competition's top scorers, then Liverpool's own scorers in it. Empty list if ESPN fails."""
     s = []
     try:
-        d = get(f'{BASE}/site/v2/sports/soccer/uefa.champions/statistics')
+        d = get(f'{BASE}/site/v2/sports/soccer/{league}/statistics')
         cat = next(c for c in d.get('stats', []) if c.get('name') == 'goalsLeaders')
         rows, prev, rank = [], None, 0
         for i, l in enumerate(cat.get('leaders', [])):
@@ -153,11 +153,11 @@ def ucl_scorers():
             rows.append({'n': rank, 'name': a.get('displayName', ''), 'club': team.get('shortDisplayName') or team.get('displayName') or '',
                          'value': g, 'hl': team.get('id') == TEAM})
         if rows:
-            s.append({'kind': 'table', 'title': 'Champions League top scorers', 'rows': rows})
+            s.append({'kind': 'table', 'title': f'{name} top scorers', 'rows': rows})
     except Exception as e:
-        print(f'warn: uefa.champions leaders: {e}', file=sys.stderr)
+        print(f'warn: {league} leaders: {e}', file=sys.stderr)
     try:
-        ps = sorted([p for p in roster_stats('uefa.champions') if p['goals']], key=lambda p: (-p['goals'], -p['ast']))
+        ps = sorted([p for p in roster_stats(league) if p['goals']], key=lambda p: (-p['goals'], -p['ast']))
         if ps:
             rows, prev, rank = [], None, 0
             for i, p in enumerate(ps[:10]):
@@ -166,9 +166,15 @@ def ucl_scorers():
                 apps = int(p['apps'] or 0)
                 rows.append({'n': rank, 'name': p['name'], 'club': f"{apps} app{'s' if apps != 1 else ''}, {int(p['ast'])} assist{'s' if p['ast'] != 1 else ''}",
                              'value': int(p['goals'])})
-            s.append({'kind': 'table', 'title': f"Liverpool's Champions League goals: {int(sum(p['goals'] for p in ps))}", 'rows': rows})
+            credited = int(sum(p['goals'] for p in ps))
+            total = int(total) if str(total or '').isdigit() else credited
+            sl = {'kind': 'table', 'title': f"Liverpool's {name} goals: {total}", 'rows': rows}
+            if total > credited:
+                k = total - credited
+                sl['note'] = f"{k} goal{'s' if k > 1 else ''} not credited to a current squad player: an own goal or a player who has left."
+            s.append(sl)
     except Exception as e:
-        print(f'warn: uefa.champions roster: {e}', file=sys.stderr)
+        print(f'warn: {league} roster: {e}', file=sys.stderr)
     return s
 
 
@@ -214,6 +220,7 @@ def build():
         top = rows[0]
         s.insert(0, {'kind': 'stat', 'value': f"{me['n']}", 'label': 'Liverpool in the Premier League table',
                      'note': f"{me['v'][2]} points from {me['v'][0]} games, {int(top['v'][2]) - int(me['v'][2])} behind {top['team']}" if me is not top else f"{me['v'][2]} points from {me['v'][0]} games, top of the table"})
+    s += scorers('eng.1', 'Premier League', me['gf'] if me else None)
     stories.append({'id': 'stats-table', 'title': 'Premier League', 'slides': s,
                     'summary': f"{ordinal(me['n'])}, {me['v'][2]} pts" if me else ''})
     # Champions League league phase
@@ -228,7 +235,7 @@ def build():
               'note': f"{me['v'][2]} points from {me['v'][0]} games. The top eight go straight to the round of 16, 9th to 24th play off."}]
         s += [{'kind': 'standings', 'title': 'Champions League ' + ('table' if i == 0 else 'table, continued'), 'cols': ['P', 'GD', 'Pts'], 'rows': part, 'legend': legend}
               for i, part in enumerate(chunks(rows, 12))]
-        s += ucl_scorers()
+        s += scorers('uefa.champions', 'Champions League', me['gf'])
         stories.append({'id': 'stats-ucl', 'title': 'Champions League', 'slides': s,
                         'summary': f"{ordinal(me['n'])} in the league phase, {me['v'][2]} pts"})
     # squad
@@ -243,9 +250,7 @@ def build():
                         'age': a.get('age'), 'nat': a.get('citizenship') or '', 'apps': st.get('appearances'),
                         'goals': st.get('totalGoals') or 0, 'ast': st.get('goalAssists') or 0})
     s = []
-    scorers = sorted([p for p in players if p['goals']], key=lambda p: (-p['goals'], -p['ast']))[:5]
-    if scorers:
-        s.append({'kind': 'bars', 'title': 'Premier League goals', 'items': [{'label': p['name'], 'value': int(p['goals'])} for p in scorers]})
+    top = sorted([p for p in players if p['goals']], key=lambda p: (-p['goals'], -p['ast']))[:1]
     makers = sorted([p for p in players if p['ast']], key=lambda p: (-p['ast'], -p['goals']))[:5]
     if makers:
         s.append({'kind': 'bars', 'title': 'Premier League assists', 'items': [{'label': p['name'], 'value': int(p['ast'])} for p in makers]})
@@ -257,7 +262,7 @@ def build():
                       'rows': [{'n': p['no'], 'name': p['name'], 'club': ', '.join(x for x in [p['nat'], f"{p['age']}" if p['age'] else ''] if x),
                                 'value': int(p['apps']) if p['apps'] is not None else '\u2013'} for p in part]})
     stories.append({'id': 'stats-squad', 'title': 'Squad', 'slides': s,
-                    'summary': f"{len(players)} players" + (f", top scorer {scorers[0]['name'].split()[-1]} ({int(scorers[0]['goals'])})" if scorers else '')})
+                    'summary': f"{len(players)} players" + (f", top scorer {top[0]['name'].split()[-1]} ({int(top[0]['goals'])})" if top else '')})
     for st in stories:
         st.update(type='stats', tags=['Stats'])
     return stories

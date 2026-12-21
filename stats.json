@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:01:57Z",
+ "updated": "2026-12-21T22:10:54Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:01:57Z"
+   "published": "2026-12-21T22:10:54Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:01:57Z"
+   "published": "2026-12-21T22:10:54Z"
   },
   {
    "id": "stats-table",
@@ -248,7 +248,8 @@
         "37"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "28"
       },
       {
        "n": 2,
@@ -259,7 +260,8 @@
         "31"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "32"
       },
       {
        "n": 3,
@@ -270,7 +272,8 @@
         "30"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "32"
       },
       {
        "n": 4,
@@ -281,7 +284,8 @@
         "29"
        ],
        "hl": true,
-       "z": 1
+       "z": 1,
+       "gf": "23"
       },
       {
        "n": 5,
@@ -292,7 +296,8 @@
         "27"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "22"
       },
       {
        "n": 6,
@@ -303,7 +308,8 @@
         "25"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "29"
       },
       {
        "n": 7,
@@ -314,7 +320,8 @@
         "25"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "29"
       },
       {
        "n": 8,
@@ -325,7 +332,8 @@
         "25"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "25"
       },
       {
        "n": 9,
@@ -336,7 +344,8 @@
         "24"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "22"
       },
       {
        "n": 10,
@@ -347,7 +356,8 @@
         "23"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "30"
       }
      ],
      "legend": [
@@ -374,7 +384,8 @@
         "23"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "22"
       },
       {
        "n": 12,
@@ -385,7 +396,8 @@
         "20"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "17"
       },
       {
        "n": 13,
@@ -396,7 +408,8 @@
         "18"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "17"
       },
       {
        "n": 14,
@@ -407,7 +420,8 @@
         "18"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "18"
       },
       {
        "n": 15,
@@ -418,7 +432,8 @@
         "16"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "17"
       },
       {
        "n": 16,
@@ -429,7 +444,8 @@
         "14"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "14"
       },
       {
        "n": 17,
@@ -440,7 +456,8 @@
         "13"
        ],
        "hl": false,
-       "z": 0
+       "z": 0,
+       "gf": "15"
       },
       {
        "n": 18,
@@ -451,7 +468,8 @@
         "12"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "22"
       },
       {
        "n": 19,
@@ -462,7 +480,8 @@
         "12"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "18"
       },
       {
        "n": 20,
@@ -473,7 +492,8 @@
         "11"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "21"
       }
      ],
      "legend": [
@@ -481,6 +501,137 @@
       "gold: Europa / Conference League",
       "red: relegation"
      ]
+    },
+    {
+     "kind": "table",
+     "title": "Premier League top scorers",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Erling Haaland",
+       "club": "Manchester City",
+       "value": 15,
+       "hl": false
+      },
+      {
+       "n": 2,
+       "name": "Dominic Calvert-Lewin",
+       "club": "Leeds United",
+       "value": 9,
+       "hl": false
+      },
+      {
+       "n": 2,
+       "name": "Nicolas Jackson",
+       "club": "Aston Villa",
+       "value": 9,
+       "hl": false
+      },
+      {
+       "n": 4,
+       "name": "Harvey Barnes",
+       "club": "Newcastle United",
+       "value": 8,
+       "hl": false
+      },
+      {
+       "n": 5,
+       "name": "Thierno Barry",
+       "club": "Everton",
+       "value": 7,
+       "hl": false
+      },
+      {
+       "n": 5,
+       "name": "Bruno Fernandes",
+       "club": "Manchester United",
+       "value": 7,
+       "hl": false
+      },
+      {
+       "n": 5,
+       "name": "Alexander Isak",
+       "club": "Liverpool",
+       "value": 7,
+       "hl": true
+      },
+      {
+       "n": 5,
+       "name": "Oliver McBurnie",
+       "club": "Hull City",
+       "value": 7,
+       "hl": false
+      },
+      {
+       "n": 9,
+       "name": "Pascal Gross",
+       "club": "Brighton & Hove Albion",
+       "value": 6,
+       "hl": false
+      },
+      {
+       "n": 9,
+       "name": "Evanilson",
+       "club": "AFC Bournemouth",
+       "value": 6,
+       "hl": false
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Liverpool's Premier League goals: 23",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Alexander Isak",
+       "club": "15 apps, 0 assists",
+       "value": 7
+      },
+      {
+       "n": 2,
+       "name": "Florian Wirtz",
+       "club": "16 apps, 6 assists",
+       "value": 3
+      },
+      {
+       "n": 2,
+       "name": "Cody Gakpo",
+       "club": "10 apps, 3 assists",
+       "value": 3
+      },
+      {
+       "n": 2,
+       "name": "Dominik Szoboszlai",
+       "club": "14 apps, 1 assist",
+       "value": 3
+      },
+      {
+       "n": 2,
+       "name": "Víctor Muñoz",
+       "club": "15 apps, 1 assist",
+       "value": 3
+      },
+      {
+       "n": 6,
+       "name": "Bradley Barcola",
+       "club": "13 apps, 5 assists",
+       "value": 1
+      },
+      {
+       "n": 6,
+       "name": "Rio Ngumoha",
+       "club": "14 apps, 1 assist",
+       "value": 1
+      },
+      {
+       "n": 6,
+       "name": "Alexis Mac Allister",
+       "club": "15 apps, 0 assists",
+       "value": 1
+      }
+     ],
+     "note": "1 goal not credited to a current squad player: an own goal or a player who has left."
     }
    ],
    "summary": "4th, 29 pts",
@@ -488,7 +639,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:01:57Z"
+   "published": "2026-12-21T22:10:54Z"
   },
   {
    "id": "stats-ucl",
@@ -518,7 +669,8 @@
         "18"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "22"
       },
       {
        "n": 2,
@@ -529,7 +681,8 @@
         "15"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "20"
       },
       {
        "n": 3,
@@ -540,7 +693,8 @@
         "14"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "23"
       },
       {
        "n": 4,
@@ -551,7 +705,8 @@
         "13"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "20"
       },
       {
        "n": 5,
@@ -562,7 +717,8 @@
         "13"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "10"
       },
       {
        "n": 6,
@@ -573,7 +729,8 @@
         "13"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "10"
       },
       {
        "n": 7,
@@ -584,7 +741,8 @@
         "12"
        ],
        "hl": true,
-       "z": 1
+       "z": 1,
+       "gf": "18"
       },
       {
        "n": 8,
@@ -595,7 +753,8 @@
         "11"
        ],
        "hl": false,
-       "z": 1
+       "z": 1,
+       "gf": "10"
       },
       {
        "n": 9,
@@ -606,7 +765,8 @@
         "11"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "11"
       },
       {
        "n": 10,
@@ -617,7 +777,8 @@
         "10"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "13"
       },
       {
        "n": 11,
@@ -628,7 +789,8 @@
         "10"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "15"
       },
       {
        "n": 12,
@@ -639,7 +801,8 @@
         "10"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "12"
       }
      ],
      "legend": [
@@ -666,7 +829,8 @@
         "9"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "11"
       },
       {
        "n": 14,
@@ -677,7 +841,8 @@
         "9"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "9"
       },
       {
        "n": 15,
@@ -688,7 +853,8 @@
         "9"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "12"
       },
       {
        "n": 16,
@@ -699,7 +865,8 @@
         "9"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "13"
       },
       {
        "n": 17,
@@ -710,7 +877,8 @@
         "9"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "9"
       },
       {
        "n": 18,
@@ -721,7 +889,8 @@
         "8"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "16"
       },
       {
        "n": 19,
@@ -732,7 +901,8 @@
         "8"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "7"
       },
       {
        "n": 20,
@@ -743,7 +913,8 @@
         "8"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "11"
       },
       {
        "n": 21,
@@ -754,7 +925,8 @@
         "7"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "7"
       },
       {
        "n": 22,
@@ -765,7 +937,8 @@
         "7"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "12"
       },
       {
        "n": 23,
@@ -776,7 +949,8 @@
         "7"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "7"
       },
       {
        "n": 24,
@@ -787,7 +961,8 @@
         "7"
        ],
        "hl": false,
-       "z": 2
+       "z": 2,
+       "gf": "12"
       }
      ],
      "legend": [
@@ -814,7 +989,8 @@
         "7"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "10"
       },
       {
        "n": 26,
@@ -825,7 +1001,8 @@
         "7"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "9"
       },
       {
        "n": 27,
@@ -836,7 +1013,8 @@
         "7"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "7"
       },
       {
        "n": 28,
@@ -847,7 +1025,8 @@
         "7"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "5"
       },
       {
        "n": 29,
@@ -858,7 +1037,8 @@
         "6"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "12"
       },
       {
        "n": 30,
@@ -869,7 +1049,8 @@
         "6"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "9"
       },
       {
        "n": 31,
@@ -880,7 +1061,8 @@
         "5"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "5"
       },
       {
        "n": 32,
@@ -891,7 +1073,8 @@
         "4"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "10"
       },
       {
        "n": 33,
@@ -902,7 +1085,8 @@
         "4"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "8"
       },
       {
        "n": 34,
@@ -913,7 +1097,8 @@
         "3"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "6"
       },
       {
        "n": 35,
@@ -924,7 +1109,8 @@
         "3"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "7"
       },
       {
        "n": 36,
@@ -935,7 +1121,8 @@
         "0"
        ],
        "hl": false,
-       "z": 3
+       "z": 3,
+       "gf": "1"
       }
      ],
      "legend": [
@@ -1086,38 +1273,12 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:01:57Z"
+   "published": "2026-12-21T22:10:54Z"
   },
   {
    "id": "stats-squad",
    "title": "Squad",
    "slides": [
-    {
-     "kind": "bars",
-     "title": "Premier League goals",
-     "items": [
-      {
-       "label": "Alexander Isak",
-       "value": 7
-      },
-      {
-       "label": "Florian Wirtz",
-       "value": 3
-      },
-      {
-       "label": "Cody Gakpo",
-       "value": 3
-      },
-      {
-       "label": "Dominik Szoboszlai",
-       "value": 3
-      },
-      {
-       "label": "Víctor Muñoz",
-       "value": 3
-      }
-     ]
-    },
     {
      "kind": "bars",
      "title": "Premier League assists",
@@ -1402,7 +1563,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:01:57Z"
+   "published": "2026-12-21T22:10:54Z"
   }
  ]
 }
