@@ -187,6 +187,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .xpost{min-height:120px}
 .xpost.frame{max-height:none;overflow:hidden;height:60cqh;background:#000}
 .xpost.frame iframe{width:100%;height:100%;border:0;display:block}
+.xpost.frame.yt{height:auto;aspect-ratio:16/9}
 .slide.showing p.big{display:none}
 .stage.is-paused .slide.showing~.paused{display:none}
 .paused{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;background:rgba(0,0,0,.6);padding:6px 14px;border-radius:999px;font-size:13px;display:none}
@@ -418,8 +419,9 @@ function drawSlide(s, sl) {
     const eu = safeUrl(sl.url);
     const tid = eu && /^https:\/\/(twitter|x)\.com\//.test(eu) && (eu.match(/\/status\/(\d+)/) || [])[1];
     const tg = eu && eu.match(/^https:\/\/t\.me\/+([A-Za-z0-9_]+)\/(\d+)/);
+    const yt = eu && (eu.match(/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/) || [])[1];
     if (eu) {
-      const holder = el('div', 'xpost'), who = tid ? 'X' : tg ? 'Telegram' : '';
+      const holder = el('div', 'xpost'), who = tid ? 'X' : tg ? 'Telegram' : yt ? 'YouTube' : '';
       const a = el('a', who ? 'ghostbtn' : 'cta', sl.label || 'Open the post'); a.href = eu; a.target = '_blank'; a.rel = 'noopener'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
       if (who) {
         /* embeds load as soon as the slide opens; the story waits here until the viewer taps on */
@@ -431,6 +433,15 @@ function drawSlide(s, sl) {
           f.allow = 'autoplay; fullscreen'; f.setAttribute('allowfullscreen', '');
           f.addEventListener('load', () => { note.textContent = 'Tap outside the video to continue.'; });
           holder.classList.add('frame'); holder.append(f);
+        } else if (yt) {
+          /* youtube-nocookie: no YouTube cookies until the viewer presses play */
+          const start = +((eu.match(/[?&](?:t|start)=(\d+)/) || [])[1] || 0);
+          const f = document.createElement('iframe');
+          f.src = 'https://www.youtube-nocookie.com/embed/' + yt + '?rel=0&playsinline=1' + (start ? '&start=' + start : '');
+          f.title = 'YouTube video'; f.referrerPolicy = 'strict-origin-when-cross-origin';
+          f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.setAttribute('allowfullscreen', '');
+          f.addEventListener('load', () => { note.textContent = 'Tap outside the video to continue.'; });
+          holder.classList.add('frame', 'yt'); holder.append(f);
         } else {
           loadX().then(tw => tw.widgets.createTweet(tid, holder, { theme: 'dark', dnt: true, align: 'center' }))
             .then(node => { note.textContent = node ? 'Tap outside the post to continue.' : 'The post did not load here. Use the button to open it.'; })
