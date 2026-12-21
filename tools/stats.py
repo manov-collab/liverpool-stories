@@ -120,6 +120,58 @@ def standings(league, zones):
     return rows, [f'{colour[c]}: {used[c]}' for c in sorted(used)]
 
 
+def roster_stats(league):
+    """Liverpool players with their stats in one competition."""
+    d = get(f'{BASE}/site/v2/sports/soccer/{league}/teams/{TEAM}/roster')
+    players = []
+    for a in d.get('athletes', []):
+        st = {}
+        for c in ((a.get('statistics') or {}).get('splits') or {}).get('categories', []):
+            for x in c.get('stats', []):
+                st[x['name']] = x.get('value')
+        players.append({'name': a['displayName'], 'no': a.get('jersey') or '', 'pos': (a.get('position') or {}).get('abbreviation') or '',
+                        'age': a.get('age'), 'nat': a.get('citizenship') or '', 'apps': st.get('appearances'),
+                        'goals': st.get('totalGoals') or 0, 'ast': st.get('goalAssists') or 0})
+    return players
+
+
+def ucl_scorers():
+    """Slides: the competition's top scorers, then Liverpool's own scorers in it. Empty list if ESPN fails."""
+    s = []
+    try:
+        d = get(f'{BASE}/site/v2/sports/soccer/uefa.champions/statistics')
+        cat = next(c for c in d.get('stats', []) if c.get('name') == 'goalsLeaders')
+        rows, prev, rank = [], None, 0
+        for i, l in enumerate(cat.get('leaders', [])):
+            a = l.get('athlete') or {}
+            team = a.get('team') or {}
+            g = int(l.get('value') or 0)
+            if g != prev:
+                rank, prev = i + 1, g
+            if i >= 10:
+                break
+            rows.append({'n': rank, 'name': a.get('displayName', ''), 'club': team.get('shortDisplayName') or team.get('displayName') or '',
+                         'value': g, 'hl': team.get('id') == TEAM})
+        if rows:
+            s.append({'kind': 'table', 'title': 'Champions League top scorers', 'rows': rows})
+    except Exception as e:
+        print(f'warn: uefa.champions leaders: {e}', file=sys.stderr)
+    try:
+        ps = sorted([p for p in roster_stats('uefa.champions') if p['goals']], key=lambda p: (-p['goals'], -p['ast']))
+        if ps:
+            rows, prev, rank = [], None, 0
+            for i, p in enumerate(ps[:10]):
+                if p['goals'] != prev:
+                    rank, prev = i + 1, p['goals']
+                apps = int(p['apps'] or 0)
+                rows.append({'n': rank, 'name': p['name'], 'club': f"{apps} app{'s' if apps != 1 else ''}, {int(p['ast'])} assist{'s' if p['ast'] != 1 else ''}",
+                             'value': int(p['goals'])})
+            s.append({'kind': 'table', 'title': f"Liverpool's Champions League goals: {int(sum(p['goals'] for p in ps))}", 'rows': rows})
+    except Exception as e:
+        print(f'warn: uefa.champions roster: {e}', file=sys.stderr)
+    return s
+
+
 def chunks(xs, n):
     return [xs[i:i + n] for i in range(0, len(xs), n)]
 
@@ -176,6 +228,7 @@ def build():
               'note': f"{me['v'][2]} points from {me['v'][0]} games. The top eight go straight to the round of 16, 9th to 24th play off."}]
         s += [{'kind': 'standings', 'title': 'Champions League ' + ('table' if i == 0 else 'table, continued'), 'cols': ['P', 'GD', 'Pts'], 'rows': part, 'legend': legend}
               for i, part in enumerate(chunks(rows, 12))]
+        s += ucl_scorers()
         stories.append({'id': 'stats-ucl', 'title': 'Champions League', 'slides': s,
                         'summary': f"{ordinal(me['n'])} in the league phase, {me['v'][2]} pts"})
     # squad

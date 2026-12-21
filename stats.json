@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:38:45Z",
+ "updated": "2026-12-21T21:58:59Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:38:45Z"
+   "published": "2026-12-21T21:58:59Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:38:45Z"
+   "published": "2026-12-21T21:58:59Z"
   },
   {
    "id": "stats-table",
@@ -488,7 +488,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:38:45Z"
+   "published": "2026-12-21T21:58:59Z"
   },
   {
    "id": "stats-ucl",
@@ -943,6 +943,142 @@
       "gold: knockout play-offs",
       "red: out"
      ]
+    },
+    {
+     "kind": "table",
+     "title": "Champions League top scorers",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Kylian Mbappé",
+       "club": "Real Madrid",
+       "value": 8,
+       "hl": false
+      },
+      {
+       "n": 2,
+       "name": "Nicolo Tresoldi",
+       "club": "Club Brugge",
+       "value": 6,
+       "hl": false
+      },
+      {
+       "n": 2,
+       "name": "Luis Suárez",
+       "club": "Sporting CP",
+       "value": 6,
+       "hl": false
+      },
+      {
+       "n": 2,
+       "name": "Tasos Douvikas",
+       "club": "Como",
+       "value": 6,
+       "hl": false
+      },
+      {
+       "n": 2,
+       "name": "Erling Haaland",
+       "club": "Manchester City",
+       "value": 6,
+       "hl": false
+      },
+      {
+       "n": 6,
+       "name": "Donyell Malen",
+       "club": "AS Roma",
+       "value": 5,
+       "hl": false
+      },
+      {
+       "n": 6,
+       "name": "Serhou Guirassy",
+       "club": "Borussia Dortmund",
+       "value": 5,
+       "hl": false
+      },
+      {
+       "n": 6,
+       "name": "Raphinha",
+       "club": "Barcelona",
+       "value": 5,
+       "hl": false
+      },
+      {
+       "n": 9,
+       "name": "Bruno Fernandes",
+       "club": "Manchester United",
+       "value": 4,
+       "hl": false
+      },
+      {
+       "n": 9,
+       "name": "Alexey Batrakov",
+       "club": "Galatasaray",
+       "value": 4,
+       "hl": false
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "title": "Liverpool's Champions League goals: 18",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Florian Wirtz",
+       "club": "6 apps, 1 assist",
+       "value": 3
+      },
+      {
+       "n": 1,
+       "name": "Alexander Isak",
+       "club": "5 apps, 1 assist",
+       "value": 3
+      },
+      {
+       "n": 1,
+       "name": "Bradley Barcola",
+       "club": "6 apps, 1 assist",
+       "value": 3
+      },
+      {
+       "n": 1,
+       "name": "Alexis Mac Allister",
+       "club": "6 apps, 0 assists",
+       "value": 3
+      },
+      {
+       "n": 5,
+       "name": "Ronald Araujo",
+       "club": "5 apps, 1 assist",
+       "value": 2
+      },
+      {
+       "n": 6,
+       "name": "Jeremie Frimpong",
+       "club": "3 apps, 2 assists",
+       "value": 1
+      },
+      {
+       "n": 6,
+       "name": "Dominik Szoboszlai",
+       "club": "4 apps, 1 assist",
+       "value": 1
+      },
+      {
+       "n": 6,
+       "name": "Lewis Koumas",
+       "club": "6 apps, 1 assist",
+       "value": 1
+      },
+      {
+       "n": 6,
+       "name": "Trey Nyoni",
+       "club": "5 apps, 0 assists",
+       "value": 1
+      }
+     ]
     }
    ],
    "summary": "7th in the league phase, 12 pts",
@@ -950,7 +1086,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:38:45Z"
+   "published": "2026-12-21T21:58:59Z"
   },
   {
    "id": "stats-squad",
@@ -1266,7 +1402,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:38:45Z"
+   "published": "2026-12-21T21:58:59Z"
   }
  ]
 }
