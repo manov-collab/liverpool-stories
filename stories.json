@@ -4,6 +4,53 @@
  },
  "stories": [
   {
+   "id": "t-four-issues-spurs",
+   "type": "blog",
+   "title": "Isak's wastefulness, transition woes and more: 4 key issues Liverpool must fix after narrow Spurs victory",
+   "link": "https://tribuna.com/en/blogs/isaks-wastefulness-transition-woes-and-more-4-key-issues-liv/",
+   "published": "2026-12-21T18:05:10Z",
+   "image": "https://pictures.tribuna.com/image/0928283f-5be3-4601-b139-c36afc7bcd2c?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "Alexander Isak",
+    "Andoni Iraola",
+    "Tottenham",
+    "Analysis"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A win with warnings",
+     "body": "Liverpool beat Tottenham 2-1 at Anfield through two Cody Gakpo goals. The post picks out four things that could cost them against stronger sides."
+    },
+    {
+     "kind": "text",
+     "heading": "1. Finishing",
+     "body": "Alexander Isak wasted several good chances, one of them right after the equaliser. With calmer decisions in one-on-ones, the game would not have stayed so close."
+    },
+    {
+     "kind": "text",
+     "heading": "2. Defending transitions",
+     "body": "When Spurs moved the ball forward quickly, gaps opened behind the midfield and the full-backs. James Maddison's goal came before the back line was set, and Alisson had to save from Dominic Solanke."
+    },
+    {
+     "kind": "text",
+     "heading": "3. Midfield cover",
+     "body": "Alexis Mac Allister and Trey Nyoni pressed well and helped win the ball for the first goal. They did not always stop Tottenham passing through the middle."
+    },
+    {
+     "kind": "text",
+     "heading": "4. Managing a lead",
+     "body": "Once ahead, Liverpool rarely slowed the game or kept the ball long enough. The finish was tense even after Gakpo's late winner."
+    },
+    {
+     "kind": "text",
+     "heading": "The point",
+     "body": "Winning narrowly is different from controlling a match. Fix these four areas and the hard-fought wins start to look convincing."
+    }
+   ]
+  },
+  {
    "id": "ext-gakpo-stayed",
    "type": "external",
    "title": "The transfer that didn't happen: why keeping Gakpo paid off",
@@ -113,6 +160,97 @@
    "focus": "52% 30%"
   },
   {
+   "id": "t-szoboszlai-madrid-fans",
+   "type": "blog",
+   "title": "Real Madrid strongly linked with Liverpool star Dominik Szoboszlai – fans say the same thing",
+   "link": "https://tribuna.com/en/blogs/real-madrid-strongly-linked-with-liverpool-star-dominik-szob/",
+   "published": "2026-12-21T17:45:34Z",
+   "image": "https://pictures.tribuna.com/image/4a3a38bc-7f3f-472f-8e9d-0115ae3993ba?width=1080&quality=70",
+   "focus": "50% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Dominik Szoboszlai",
+    "Real Madrid",
+    "Fan reactions",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The link",
+     "body": "Real Madrid are being linked with a summer move for Dominik Szoboszlai. Transfermarkt claims their interest is genuine and that the player would be open to it."
+    },
+    {
+     "kind": "text",
+     "heading": "Why it could happen",
+     "body": "He has often been used away from his best role at Liverpool, even as an emergency right-back, and niggling injuries have hurt his form. With Liverpool pushing for Monaco's Lamine Camara and Trey Nyoni rising, his place is less certain."
+    },
+    {
+     "kind": "quote",
+     "text": "To be honest, I wouldn't mind him leaving.",
+     "by": "A Liverpool fan"
+    },
+    {
+     "kind": "quote",
+     "text": "Honestly, I'd cash in if we plan to stick with Iraola long-term. He just doesn't fit in the double pivot.",
+     "by": "A Liverpool fan"
+    },
+    {
+     "kind": "text",
+     "heading": "Madrid fans agree, in their own way",
+     "body": "Real supporters are no keener. They see too much overlap with Federico Valverde and no free place in midfield."
+    },
+    {
+     "kind": "quote",
+     "text": "Hard pass.",
+     "by": "A Real Madrid fan, listing Bellingham, Guler, Camavinga and Valverde"
+    }
+   ]
+  },
+  {
+   "id": "t-ngumoha-relaxed",
+   "type": "news",
+   "title": "Liverpool relaxed about Bayern Munich interest in Rio Ngumoha - James Pearce",
+   "link": "https://tribuna.com/en/news/2026-12-21-liverpool-relaxed-about-bayern-munich-interest-in-rio-ngumoha-james-pearce/",
+   "published": "2026-12-21T17:05:43Z",
+   "via": "James Pearce",
+   "image": "https://pictures.tribuna.com/image/e59d3bd5-ca23-473b-adf1-9a51667dbbc8?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The mood at Liverpool",
+     "body": "The club are relaxed about Rio Ngumoha and do not expect Bayern Munich to make an approach, according to James Pearce."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool have had no contact from Bayern.",
+     "by": "James Pearce"
+    },
+    {
+     "kind": "text",
+     "heading": "Same as last summer",
+     "body": "Pearce says there was no contact when the rumours first appeared last summer either, and none is anticipated now."
+    },
+    {
+     "kind": "text",
+     "heading": "New contract",
+     "body": "Liverpool are reportedly close to agreeing a new deal with the 18-year-old, with a longer term and a better salary."
+    },
+    {
+     "kind": "stat",
+     "value": "23",
+     "label": "appearances in all competitions this season",
+     "note": "One goal and four assists"
+    }
+   ]
+  },
+  {
    "id": "ext-spurs-midfield",
    "type": "external",
    "title": "How the midfield battle decided Liverpool v Tottenham",
@@ -183,6 +321,53 @@
      "kind": "text",
      "heading": "The difference",
      "body": "Tottenham kept the ball well and lost the one that mattered. Liverpool's 19-year-old led his side for touches, progressive passing and ball-winning in the same game."
+    }
+   ]
+  },
+  {
+   "id": "t-isak-fans",
+   "type": "blog",
+   "title": "'Hurts my soul': Liverpool fans baffled by Isak's sudden drop-off and missed chances in Spurs win",
+   "link": "https://tribuna.com/en/blogs/hurts-my-soul-liverpool-fans-baffled-by-isaks-sudden-dropoff/",
+   "published": "2026-12-21T16:45:38Z",
+   "image": "https://pictures.tribuna.com/image/ab29e7f0-6f10-4cf3-afa8-0cda7c3764eb?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "Alexander Isak",
+    "Fan reactions",
+    "Tottenham"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Another hard afternoon",
+     "body": "Alexander Isak missed several chances in the 2-1 win over Tottenham on 19 December and came off around the 77th minute for Victor Munoz."
+    },
+    {
+     "kind": "stat",
+     "value": "6",
+     "label": "matches without a goal, in all competitions",
+     "note": "He joined from Newcastle for £125m in summer 2025 and started this season well"
+    },
+    {
+     "kind": "quote",
+     "text": "Hurts my soul seeing Isak like this. What's happened to him man?",
+     "by": "Kay"
+    },
+    {
+     "kind": "quote",
+     "text": "This isn't the Isak I saw at Newcastle.",
+     "by": "J"
+    },
+    {
+     "kind": "text",
+     "heading": "The diagnosis varies",
+     "body": "One fan, DK, points out that he still gets into good positions and is missing the same chances he scored early in the season. Another, Fortune, questions his work rate: no runs into the channels, no challenges for headers."
+    },
+    {
+     "kind": "quote",
+     "text": "Take a risk, make a run into space. Make the opportunity rather than waiting for it.",
+     "by": "Samuel"
     }
    ]
   },
