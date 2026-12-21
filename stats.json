@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:58:59Z",
+ "updated": "2026-12-21T22:01:57Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:58:59Z"
+   "published": "2026-12-21T22:01:57Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:58:59Z"
+   "published": "2026-12-21T22:01:57Z"
   },
   {
    "id": "stats-table",
@@ -307,6 +307,17 @@
       },
       {
        "n": 7,
+       "team": "Aston Villa",
+       "v": [
+        "16",
+        "+6",
+        "25"
+       ],
+       "hl": false,
+       "z": 0
+      },
+      {
+       "n": 8,
        "team": "Newcastle",
        "v": [
         "16",
@@ -317,7 +328,7 @@
        "z": 0
       },
       {
-       "n": 8,
+       "n": 9,
        "team": "Hull",
        "v": [
         "16",
@@ -328,22 +339,11 @@
        "z": 0
       },
       {
-       "n": 9,
+       "n": 10,
        "team": "Chelsea",
        "v": [
-        "15",
-        "+3",
-        "23"
-       ],
-       "hl": false,
-       "z": 0
-      },
-      {
-       "n": 10,
-       "team": "Bournemouth",
-       "v": [
         "16",
-        "0",
+        "+1",
         "23"
        ],
        "hl": false,
@@ -367,11 +367,11 @@
      "rows": [
       {
        "n": 11,
-       "team": "Aston Villa",
+       "team": "Bournemouth",
        "v": [
-        "15",
-        "+4",
-        "22"
+        "16",
+        "0",
+        "23"
        ],
        "hl": false,
        "z": 0
@@ -488,7 +488,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:58:59Z"
+   "published": "2026-12-21T22:01:57Z"
   },
   {
    "id": "stats-ucl",
@@ -1086,7 +1086,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:58:59Z"
+   "published": "2026-12-21T22:01:57Z"
   },
   {
    "id": "stats-squad",
@@ -1402,7 +1402,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T21:58:59Z"
+   "published": "2026-12-21T22:01:57Z"
   }
  ]
 }

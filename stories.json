@@ -4,6 +4,161 @@
  },
  "stories": [
   {
+   "id": "ext-balde-liverpool",
+   "type": "external",
+   "title": "Dropped at Barcelona, Alejandro Balde waits for Liverpool",
+   "published": "2026-12-21T22:05:00Z",
+   "via": "Anfield Watch",
+   "image": "https://pictures.tribuna.com/image/e14c023d-5f1d-446a-b51f-916fc87fbaaf?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "Alejandro Balde",
+    "Transfers",
+    "Barcelona",
+    "Milos Kerkez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Out of the team",
+     "body": "Last season Alejandro Balde was Barcelona's first-choice left-back. Since academy graduates broke into the starting XI, he has lost his place."
+    },
+    {
+     "kind": "text",
+     "heading": "Waiting for one call",
+     "body": "Spanish paper SPORT says Balde wanted to stay, but his minutes will only shrink as the big games arrive. Several clubs are interested, yet he is waiting for a Premier League offer, above all from Liverpool. If it comes, he is expected to leave with Barcelona's approval."
+    },
+    {
+     "kind": "text",
+     "heading": "Italy is too expensive",
+     "body": "Roma, Juventus and Milan are also options, but none of them can afford his full salary for the last six months of the season."
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool's left-back problem",
+     "body": "Milos Kerkez has been solid in defence but quiet going forward. Kostas Tsimikas offers more in attack but much less at the back."
+    },
+    {
+     "kind": "stat",
+     "value": "2027",
+     "label": "Kostas Tsimikas's contract runs out in June",
+     "note": "He has barely played this season"
+    },
+    {
+     "kind": "text",
+     "heading": "Loan rather than buy",
+     "body": "Anfield Watch's view: Balde would be an upgrade on Tsimikas but not the long-term heir to Andy Robertson. A six-month loan, or at most an option to buy, makes more sense than a permanent deal."
+    }
+   ]
+  },
+  {
+   "id": "t-carragher-gakpo",
+   "type": "news",
+   "title": "'He's been their best player this season': Jamie Carragher gives verdict on Cody Gakpo's future at Liverpool under Andoni Iraola",
+   "link": "https://tribuna.com/en/news/2026-12-21-hes-been-their-best-player-this-season-jamie-carragher-gives-verdict-on-cody-gakpos-futur/",
+   "published": "2026-12-21T21:39:46Z",
+   "image": "img/ext-gakpo-stayed.webp",
+   "focus": "52% 30%",
+   "tags": [
+    "Cody Gakpo",
+    "Jamie Carragher",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The summer question",
+     "body": "When Liverpool were buying wingers in the summer, Cody Gakpo looked like the one who might leave. Jamie Carragher says selling him would have been a mistake."
+    },
+    {
+     "kind": "quote",
+     "text": "If you look at the games he’s played this season, he’s been Liverpool’s best player.",
+     "by": "Jamie Carragher"
+    },
+    {
+     "kind": "text",
+     "heading": "Straight back in",
+     "body": "Gakpo missed around a month to six weeks through injury, but made an impact as soon as he returned. Carragher ranks him with Florian Wirtz and Jeremy Jacquet as the team's three standout players."
+    },
+    {
+     "kind": "quote",
+     "text": "He’s in Liverpool’s first choice XI, there’s no doubt about it right now. I think the manager sees him as his starting left winger.",
+     "by": "Jamie Carragher"
+    }
+   ]
+  },
+  {
+   "id": "t-carragher-second-half",
+   "type": "news",
+   "title": "'Bradley, Leoni and Ekitike will give Liverpool a real push in the second half of the season': Jamie Carragher",
+   "link": "https://tribuna.com/en/news/2026-12-21-bradley-leoni-and-ekitike-will-give-liverpool-a-real-push-in-the-second-half-of-the-seaso/",
+   "published": "2026-12-21T21:30:00Z",
+   "image": "img/t-carragher-second-half.webp",
+   "focus": "53% 35%",
+   "credit": "PA",
+   "tags": [
+    "Jamie Carragher",
+    "Andoni Iraola",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A good start, all things considered",
+     "body": "Jamie Carragher thinks Andoni Iraola is doing well with what he inherited. The squad is unbalanced and stretched, he says, but the team keeps moving forward."
+    },
+    {
+     "kind": "stat",
+     "value": "4th",
+     "label": "in the Premier League after the 2-1 win over Tottenham",
+     "note": "Liverpool's second home win in a row"
+    },
+    {
+     "kind": "table",
+     "title": "The last four games at Anfield",
+     "rows": [
+      {
+       "n": "",
+       "name": "Tottenham",
+       "club": "Premier League",
+       "value": "W 2–1",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Bournemouth",
+       "club": "League Cup",
+       "value": "W 4–2",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Leeds",
+       "club": "Premier League",
+       "value": "D 0–0"
+      },
+      {
+       "n": "",
+       "name": "FC Porto",
+       "club": "Champions League",
+       "value": "L 1–2"
+      }
+     ],
+     "note": "Carragher: the two recent wins mattered because the two home games before them went badly"
+    },
+    {
+     "kind": "text",
+     "heading": "Three big returns",
+     "body": "Conor Bradley, Giovanni Leoni and Hugo Ekitike are all out injured. Carragher expects their return to give Liverpool a real lift after the turn of the year."
+    },
+    {
+     "kind": "quote",
+     "text": "It’s bubbling along nicely and with hope that it’ll get even better in the second half of the season.",
+     "by": "Jamie Carragher"
+    }
+   ]
+  },
+  {
    "id": "ext-vvd-milan",
    "type": "external",
    "title": "AC Milan dream of signing Virgil van Dijk on a free",
