@@ -4,6 +4,114 @@
  },
  "stories": [
   {
+   "id": "ext-gakpo-stayed",
+   "type": "external",
+   "title": "The transfer that didn't happen: why keeping Gakpo paid off",
+   "published": "2026-12-21T18:03:00Z",
+   "via": "James Pearce",
+   "image": "",
+   "tags": [
+    "Cody Gakpo",
+    "Transfers",
+    "Manchester City",
+    "Tottenham"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "August",
+     "body": "Cody Gakpo looked set to join Manchester City. City were ready to meet the £80m asking price, and the player wanted the move. Tottenham had tracked him all summer too."
+    },
+    {
+     "kind": "text",
+     "heading": "Why it collapsed",
+     "body": "The sale depended on a replacement. Richard Hughes wanted a specialist right winger, but Brighton turned down £50m and £60m for Yankuba Minteh, and Crystal Palace said no on Ismaila Sarr. On the second-last day of the window, Hughes called the deal off."
+    },
+    {
+     "kind": "stat",
+     "value": "11",
+     "label": "goal involvements this season: five goals, six assists",
+     "note": "All competitions, despite two short injury lay-offs picked up with the Netherlands"
+    },
+    {
+     "kind": "bars",
+     "title": "Minutes per goal involvement, Liverpool forwards (lower is better)",
+     "items": [
+      {
+       "label": "Cody Gakpo",
+       "value": 101
+      },
+      {
+       "label": "Victor Munoz",
+       "value": 126
+      },
+      {
+       "label": "Florian Wirtz",
+       "value": 129
+      },
+      {
+       "label": "Alexander Isak",
+       "value": 136
+      },
+      {
+       "label": "Bradley Barcola",
+       "value": 142
+      },
+      {
+       "label": "Rio Ngumoha",
+       "value": 213
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The men who would have replaced him",
+     "body": "Minteh was recovering from foot surgery when Liverpool bid, returned in late October and has not started for Brighton this season. Sarr has played once for Palace. Neither has scored since May."
+    },
+    {
+     "kind": "stat",
+     "value": "7",
+     "label": "goals in 10 matches against Tottenham",
+     "note": "Two more in the 2-1 win on Saturday"
+    },
+    {
+     "kind": "table",
+     "title": "Gakpo against Tottenham",
+     "rows": [
+      {
+       "n": "",
+       "name": "Shots",
+       "club": "Most in the match",
+       "value": "6",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Dribbles",
+       "club": "Most in the match",
+       "value": "4"
+      },
+      {
+       "n": "",
+       "name": "Duels won",
+       "club": "77%",
+       "value": "10/13"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "How he took it",
+     "body": "Liverpool had answered Mohamed Salah's exit by buying Barcola and Munoz, then entertained offers for Gakpo and changed their mind. The 27-year-old could have sulked. He got on with it."
+    },
+    {
+     "kind": "text",
+     "heading": "A footnote on Barcola",
+     "body": "His cross for the winner was his fifth Premier League assist in 13 games. Only Philippe Coutinho, in 12 in 2012/13, got there faster for Liverpool. He has one league goal."
+    }
+   ]
+  },
+  {
    "id": "ext-spurs-midfield",
    "type": "external",
    "title": "How the midfield battle decided Liverpool v Tottenham",
