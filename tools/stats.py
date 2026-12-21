@@ -162,7 +162,7 @@ def build():
         top = rows[0]
         s.insert(0, {'kind': 'stat', 'value': f"{me['n']}", 'label': 'Liverpool in the Premier League table',
                      'note': f"{me['v'][2]} points from {me['v'][0]} games, {int(top['v'][2]) - int(me['v'][2])} behind {top['team']}" if me is not top else f"{me['v'][2]} points from {me['v'][0]} games, top of the table"})
-    stories.append({'id': 'stats-table', 'title': 'Table', 'slides': s,
+    stories.append({'id': 'stats-table', 'title': 'Premier League', 'slides': s,
                     'summary': f"{ordinal(me['n'])}, {me['v'][2]} pts" if me else ''})
     # Champions League league phase
     try:
