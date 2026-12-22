@@ -4,6 +4,61 @@
  },
  "stories": [
   {
+   "id": "ext-injury-update-hull",
+   "type": "external",
+   "title": "Van Dijk aims for Hull, Gravenberch still not ready: Liverpool's injury picture",
+   "published": "2026-12-22T11:02:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-injury-update-hull.webp",
+   "focus": "50% 28%",
+   "credit": "IMAGO",
+   "tags": [
+    "Virgil van Dijk",
+    "Ryan Gravenberch",
+    "Injuries",
+    "Hugo Ekitike"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Before Boxing Day",
+     "body": "Liverpool travel to Hull on 26 December after beating Tottenham 2-1. The festive run is long, and several senior players are still missing."
+    },
+    {
+     "kind": "stat",
+     "value": "4",
+     "label": "games Virgil van Dijk has missed",
+     "note": "A swollen knee picked up against Chelsea took longer to settle than expected"
+    },
+    {
+     "kind": "quote",
+     "text": "The good thing is he's improving and I think we will try for the game against Hull.",
+     "by": "Andoni Iraola, on Van Dijk"
+    },
+    {
+     "kind": "stat",
+     "value": "11",
+     "label": "games Ryan Gravenberch has missed with a fractured heel",
+     "note": "He is still not training with the group, and there is no return date"
+    },
+    {
+     "kind": "quote",
+     "text": "He can run, touch a ball, everything normal with the shoes, but he still feels pain with the boots.",
+     "by": "Andoni Iraola, on Gravenberch"
+    },
+    {
+     "kind": "text",
+     "heading": "Ekitike on schedule",
+     "body": "Hugo Ekitike has been out since tearing his Achilles against PSG in April. His camp has denied talk of a setback: rehab is going to plan, and a return is expected in January."
+    },
+    {
+     "kind": "text",
+     "heading": "The defenders",
+     "body": "Giovanni Leoni has been building up minutes with the U21s without any reaction and could be near the squad. Conor Bradley is a step behind, with early January, around the Nottingham Forest cup tie, looking realistic."
+    }
+   ]
+  },
+  {
    "id": "ext-neville-carragher-tots",
    "type": "external",
    "title": "Neville picks Araujo, Carragher picks Jacquet: Liverpool's defenders in the pundits' best XIs",
