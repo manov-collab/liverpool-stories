@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:10:54Z",
+ "updated": "2026-12-22T09:17:29Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:10:54Z"
+   "published": "2026-12-22T09:17:29Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:10:54Z"
+   "published": "2026-12-22T09:17:29Z"
   },
   {
    "id": "stats-table",
@@ -535,44 +535,44 @@
        "hl": false
       },
       {
-       "n": 5,
+       "n": 4,
+       "name": "Alysson",
+       "club": "Aston Villa",
+       "value": 8,
+       "hl": false
+      },
+      {
+       "n": 6,
        "name": "Thierno Barry",
        "club": "Everton",
        "value": 7,
        "hl": false
       },
       {
-       "n": 5,
+       "n": 6,
        "name": "Bruno Fernandes",
        "club": "Manchester United",
        "value": 7,
        "hl": false
       },
       {
-       "n": 5,
+       "n": 6,
        "name": "Alexander Isak",
        "club": "Liverpool",
        "value": 7,
        "hl": true
       },
       {
-       "n": 5,
+       "n": 6,
        "name": "Oliver McBurnie",
        "club": "Hull City",
        "value": 7,
        "hl": false
       },
       {
-       "n": 9,
-       "name": "Pascal Gross",
-       "club": "Brighton & Hove Albion",
-       "value": 6,
-       "hl": false
-      },
-      {
-       "n": 9,
-       "name": "Evanilson",
-       "club": "AFC Bournemouth",
+       "n": 10,
+       "name": "Morgan Rogers",
+       "club": "Chelsea",
        "value": 6,
        "hl": false
       }
@@ -639,7 +639,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:10:54Z"
+   "published": "2026-12-22T09:17:29Z"
   },
   {
    "id": "stats-ucl",
@@ -1273,7 +1273,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:10:54Z"
+   "published": "2026-12-22T09:17:29Z"
   },
   {
    "id": "stats-squad",
@@ -1563,7 +1563,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-21T22:10:54Z"
+   "published": "2026-12-22T09:17:29Z"
   }
  ]
 }

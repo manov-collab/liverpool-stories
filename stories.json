@@ -4,6 +4,85 @@
  },
  "stories": [
   {
+   "id": "ext-endrick-loan",
+   "type": "external",
+   "title": "Real Madrid's board could open the door to an Endrick loan",
+   "published": "2026-12-22T09:18:00Z",
+   "via": "Anfield Watch",
+   "image": "https://pictures.tribuna.com/image/8db106f7-dcb1-4120-9318-e88611fc0172?width=1080&quality=70",
+   "focus": "55% 35%",
+   "tags": [
+    "Endrick",
+    "Real Madrid",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The new twist",
+     "body": "Jose Mourinho has made it clear he does not want Endrick to leave mid-season. But transfer reporter Ekrem Konur says Real Madrid's board may overrule the coach and allow a January exit."
+    },
+    {
+     "kind": "stat",
+     "value": "263",
+     "label": "minutes Endrick has played this season",
+     "note": "He still has three goal involvements in that time"
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool's plan",
+     "body": "The Reds are preparing an initial loan approach for when the window opens. They are not alone: clubs from Serie A have also put proposals on the table."
+    },
+    {
+     "kind": "text",
+     "heading": "Why it could fit",
+     "body": "Endrick, 20, can play anywhere across the front line. Andoni Iraola has already helped Rio Ngumoha and Trey Nyoni grow, and could be the coach to get the Brazilian's career moving again."
+    }
+   ]
+  },
+  {
+   "id": "t-lavia-fans-mock",
+   "type": "blog",
+   "title": "'Now you have our attention': Liverpool fans mock Romeo Lavia after Chelsea defeat against Aston Villa",
+   "link": "https://tribuna.com/en/blogs/now-you-have-our-attention-liverpool-fans-mock-romeo-lavia-a/",
+   "published": "2026-12-21T22:30:42Z",
+   "image": "img/t-lavia-fans-mock.webp",
+   "focus": "50% 22%",
+   "tags": [
+    "Romeo Lavia",
+    "Fan reactions",
+    "Chelsea"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Bad timing",
+     "body": "Earlier the same day Romeo Lavia had said Liverpool fans who still mock him for choosing Chelsea do it because they wish he were theirs. That evening Chelsea lost 2-0 at home to Aston Villa."
+    },
+    {
+     "kind": "stat",
+     "value": "£58m",
+     "label": "the deal that took Lavia from Southampton to Chelsea in 2023",
+     "note": "Liverpool had already agreed a fee with Southampton"
+    },
+    {
+     "kind": "text",
+     "heading": "His evening",
+     "body": "Lavia started next to Moises Caicedo, made the error that led to Villa's second goal and was taken off around the hour mark for Joao Pedro."
+    },
+    {
+     "kind": "quote",
+     "text": "The same day Lavia decided to run his mouth about Liverpool, Chelsea went and lost.",
+     "by": "Soloball, Liverpool fan"
+    },
+    {
+     "kind": "text",
+     "heading": "Not everyone gloated",
+     "body": "Some supporters said they had long felt he was not good enough, or fit enough, for Liverpool, and were simply glad the deal never happened."
+    }
+   ]
+  },
+  {
    "id": "ext-balde-liverpool",
    "type": "external",
    "title": "Dropped at Barcelona, Alejandro Balde waits for Liverpool",
