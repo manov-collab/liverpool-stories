@@ -4,6 +4,48 @@
  },
  "stories": [
   {
+   "id": "ext-wirtz-captain",
+   "type": "external",
+   "title": "After Van Dijk: why Florian Wirtz could be Liverpool's next captain",
+   "published": "2026-12-22T13:03:00Z",
+   "via": "Anfield Watch",
+   "image": "img/1000483919.webp",
+   "focus": "50% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Virgil van Dijk",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "An armband without an heir",
+     "body": "Virgil van Dijk's contract ends this summer, and in a few days he can start talking to clubs outside England. Anfield Watch thinks his exit in 2027 is looking more and more likely."
+    },
+    {
+     "kind": "text",
+     "heading": "A thin back line",
+     "body": "Joe Gomez is out of contract too. Of the centre-backs who have started for Liverpool, only Jeremy Jacquet and Giovanni Leoni are signed beyond this season."
+    },
+    {
+     "kind": "text",
+     "heading": "Few leaders left",
+     "body": "Robertson, Alexander-Arnold and Salah are gone, and Alisson may follow. The squad is young, and there is no obvious next captain."
+    },
+    {
+     "kind": "text",
+     "heading": "Lead by example",
+     "body": "The site's answer is Florian Wirtz. He is not a shouter in the Jordan Henderson mould, but he is the team's best player and the one Liverpool lean on."
+    },
+    {
+     "kind": "text",
+     "heading": "A statement",
+     "body": "Giving Wirtz the armband would be a risk, Anfield Watch admits, but also a sign that the club is built around him for the long term."
+    }
+   ]
+  },
+  {
    "id": "ext-chiesa-italy",
    "type": "external",
    "title": "Roma, Lazio and Como: Chiesa's possible way back to Italy",
