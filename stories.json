@@ -4,6 +4,538 @@
  },
  "stories": [
   {
+   "id": "ext-alisson-renewal",
+   "type": "external",
+   "title": "A £50m question: Liverpool weigh up a new deal for Alisson",
+   "published": "2026-12-22T22:14:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-alisson-renewal.webp",
+   "focus": "50% 20%",
+   "credit": "Timmy96 / Wikimedia Commons",
+   "tags": [
+    "Alisson Becker",
+    "Julian Ward",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Ward's dilemma",
+     "body": "Anfield Watch says sporting director Julian Ward is weighing up a new contract for Alisson Becker. The goalkeeper is happy to stay; the issue is the cost."
+    },
+    {
+     "kind": "stat",
+     "value": "£50m",
+     "label": "reported total cost of a three-year deal",
+     "note": "Alisson is 34"
+    },
+    {
+     "kind": "text",
+     "heading": "Why it may still add up",
+     "body": "At most positions that would be a non-starter for a 34-year-old. But finding a better goalkeeper for that money over three years looks unlikely, and a new signing would probably cost more."
+    },
+    {
+     "kind": "text",
+     "heading": "The succession plan",
+     "body": "Liverpool have already signed teenage goalkeeper Lucca Brughmans, who joins properly next summer. A three-year deal for Alisson would take Brughmans into his early 20s, ready to take over."
+    },
+    {
+     "kind": "text",
+     "heading": "A busy desk",
+     "body": "It is one of several contract calls for Ward, with Virgil van Dijk's deal also running out at the end of the season. The site expects Liverpool to accept Alisson's terms."
+    }
+   ]
+  },
+  {
+   "id": "ext-mcgeady-barcola",
+   "type": "external",
+   "title": "McGeady: Barcola would have been better off staying at PSG",
+   "published": "2026-12-22T22:14:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-mcgeady-barcola.webp",
+   "focus": "34% 14%",
+   "credit": "IMAGO",
+   "tags": [
+    "Bradley Barcola",
+    "Opinion",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The verdict",
+     "body": "Former winger Aiden McGeady told Anfield Index that Bradley Barcola's £120m move from Paris Saint-Germain was the wrong step for his development."
+    },
+    {
+     "kind": "quote",
+     "text": "In my personal opinion, I think Barcola would have been better staying at PSG for his development.",
+     "by": "Aiden McGeady"
+    },
+    {
+     "kind": "stat",
+     "value": "1",
+     "label": "Premier League goal in 13 games",
+     "note": "But five assists, second only to Florian Wirtz at Liverpool"
+    },
+    {
+     "kind": "text",
+     "heading": "Patience needed",
+     "body": "McGeady rates his raw pace but thinks he leans on it too much in one-v-one situations. Replacing a scorer like Mo Salah brings huge expectations, and he says new signings need time."
+    },
+    {
+     "kind": "quote",
+     "text": "But I think he is so much more than what he's shown. The potential – the sky's the limit for him.",
+     "by": "Aiden McGeady"
+    },
+    {
+     "kind": "text",
+     "heading": "Bright spots",
+     "body": "His hat-trick in the 6-3 Champions League win over LASK is still his best night in red. Hull, Aston Villa and Coventry in seven days give him a chance to build momentum."
+    }
+   ]
+  },
+  {
+   "id": "ext-fixture-changes",
+   "type": "external",
+   "title": "Four February games moved: Liverpool's packed road to spring",
+   "published": "2026-12-22T22:14:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-fixture-changes.webp",
+   "focus": "52% 15%",
+   "credit": "IMAGO",
+   "tags": [
+    "Andoni Iraola",
+    "Premier League",
+    "Crystal Palace"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Four changes",
+     "body": "The Premier League has moved four of Liverpool's February games for TV. They sit tight around the Carabao Cup semi-final and the end of the Champions League league phase."
+    },
+    {
+     "kind": "grid",
+     "title": "New dates",
+     "cols": [
+      {
+       "h": "Feb",
+       "s": "date"
+      },
+      {
+       "h": "Time",
+       "s": "UK"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Arsenal (A), Sun",
+       "v": [
+        "7",
+        "16:30"
+       ]
+      },
+      {
+       "label": "Coventry (A), Wed",
+       "v": [
+        "10",
+        "19:30"
+       ]
+      },
+      {
+       "label": "Hull (H), Sun",
+       "v": [
+        "21",
+        "14:00"
+       ]
+      },
+      {
+       "label": "Tottenham (A), Sat",
+       "v": [
+        "27",
+        "17:30"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Spurs could move",
+     "body": "The Tottenham game may shift to 20:00, depending on Manchester City's Champions League play-off dates."
+    },
+    {
+     "kind": "text",
+     "heading": "Before February",
+     "body": "The festive run is already packed: Hull away on Boxing Day, Aston Villa away on 30 December, Coventry at home on 2 January, Sunderland away on 5 January, then an FA Cup tie at Nottingham Forest."
+    },
+    {
+     "kind": "text",
+     "heading": "Cups and Europe",
+     "body": "Crystal Palace await in the Carabao Cup semi-final on 13 January and 3 February, the second leg four days before Arsenal. Inter and Lens complete the Champions League league phase on 19 and 27 January."
+    },
+    {
+     "kind": "versus",
+     "title": "Where Liverpool stand",
+     "left": "Premier League",
+     "right": "Champions League",
+     "rows": [
+      {
+       "label": "Position",
+       "l": "4th",
+       "r": "7th"
+      },
+      {
+       "label": "Points",
+       "l": "29",
+       "r": "12"
+      },
+      {
+       "label": "Games",
+       "l": "16",
+       "r": "6"
+      }
+     ],
+     "note": "Arsenal lead the Premier League by eight points"
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-terms",
+   "type": "external",
+   "title": "Report: Liverpool and Lamine Camara broadly agree personal terms",
+   "published": "2026-12-22T22:14:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-camara-terms.webp",
+   "focus": "57% 30%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Monaco"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "One step further",
+     "body": "TEAMtalk reports, via Anfield Index, that Liverpool and Lamine Camara have reached a broad agreement on personal terms. Liverpool are said to be the club working hardest on a deal."
+    },
+    {
+     "kind": "bars",
+     "title": "Camara's price, £m",
+     "items": [
+      {
+       "label": "Chelsea's near-deal, September",
+       "value": 47
+      },
+      {
+       "label": "Monaco's valuation now",
+       "value": 59
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Monaco prepare",
+     "body": "Monaco would rather keep him until the summer but would listen to a serious offer, and they have started looking at replacements in Ligue 1. His contract runs until 2029."
+    },
+    {
+     "kind": "text",
+     "heading": "Funding the move",
+     "body": "Liverpool could raise money by selling Federico Chiesa, who has interest from three Serie A clubs, and by moving on Kostas Tsimikas as his contract runs down."
+    },
+    {
+     "kind": "text",
+     "heading": "Not done yet",
+     "body": "There is still no formal bid and no agreement between the clubs. Andoni Iraola is reportedly pushing for the deal."
+    }
+   ]
+  },
+  {
+   "id": "ext-mcloughlin-interviews",
+   "type": "external",
+   "title": "25 years of interviewing Liverpool players: what Chris McLoughlin learned",
+   "published": "2026-12-22T22:14:00Z",
+   "via": "This Is Anfield",
+   "image": "img/ext-vvd-milan.webp",
+   "focus": "53% 25%",
+   "tags": [
+    "Virgil van Dijk",
+    "Steven Gerrard",
+    "History"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Where it began",
+     "body": "Chris McLoughlin, who writes Liverpool's matchday programme, has looked back on 25 years of interviewing the club's players. The first was Djimi Traore, on a bench outside the old Melwood clubhouse in 2000."
+    },
+    {
+     "kind": "text",
+     "heading": "Easy and hard",
+     "body": "Jamie Carragher and Steven Gerrard were open and straight-talking. Harry Kewell kept his answers short, and Christian Ziege said the right things without sounding like he meant them."
+    },
+    {
+     "kind": "text",
+     "heading": "Future managers",
+     "body": "Xabi Alonso already spoke with a manager's authority. Danny Murphy seemed made for punditry, and McLoughlin thinks Jordan Henderson could coach too."
+    },
+    {
+     "kind": "text",
+     "heading": "Interviews on the road",
+     "body": "In the early Klopp years, players busy after training would promise to ring back. That is how he ended up talking to Christian Benteke on the East Lancs Road and Adam Lallana in a bus layby."
+    },
+    {
+     "kind": "quote",
+     "text": "Alisson is as nice as you think he is and was brave enough to do his first interview in English with me directly after a match at Anfield.",
+     "by": "Chris McLoughlin"
+    },
+    {
+     "kind": "text",
+     "heading": "The aura",
+     "body": "One current player stands apart: Virgil van Dijk, whose presence McLoughlin ranks alongside only Gerrard's. When Van Dijk leaves, he writes, Liverpool will lose far more than a footballer."
+    }
+   ]
+  },
+  {
+   "id": "t-ngumoha-five-years",
+   "type": "news",
+   "title": "'Obviously winning Premier League': Rio Ngumoha opens up on five-year target",
+   "link": "https://tribuna.com/en/news/2026-12-22-obviously-winning-premier-league-rio-ngumoha-opens-up-on-fiveyear-target/",
+   "published": "2026-12-22T21:55:46Z",
+   "image": "img/t-ngumoha-five-years.webp",
+   "focus": "51% 30%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Rio Ngumoha",
+    "Premier League",
+    "Bayern"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Five years from now",
+     "body": "In a video for Pro Direct Soccer, Rio Ngumoha was asked where he sees himself in five years. The 18-year-old Liverpool winger aimed high."
+    },
+    {
+     "kind": "quote",
+     "text": "Hopefully to win the Euros and the World Cup with England.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "quote",
+     "text": "Obviously winning Premier League titles, Champions League titles, and just being known as one of the best players in the world.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "text",
+     "heading": "A hint for Liverpool",
+     "body": "Premier League titles came first among his club goals. That could suggest he is not planning to leave England soon, which would help Liverpool as they try to extend his contract and keep Bayern Munich away."
+    },
+    {
+     "kind": "stat",
+     "value": "14",
+     "label": "Premier League games this season",
+     "note": "One goal and one assist"
+    },
+    {
+     "kind": "quote",
+     "text": "I'm looking forward to the next five years. I'm going to keep working hard.",
+     "by": "Rio Ngumoha"
+    }
+   ]
+  },
+  {
+   "id": "t-bhatia-control",
+   "type": "news",
+   "title": "Amit Bhatia-led consortium likely to take Liverpool controlling stake this summer — reports",
+   "link": "https://tribuna.com/en/news/2026-12-22-amit-bhatialed-consortium-likely-to-take-liverpool-controlling-stake-this-summer-reports/",
+   "published": "2026-12-22T20:17:43Z",
+   "image": "img/t-bhatia-control.webp",
+   "focus": "50% 50%",
+   "credit": "Getty Images",
+   "tags": [
+    "Amit Bhatia",
+    "FSG",
+    "Ownership"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Change at the top",
+     "body": "Ben Jacobs reports that the direction of travel points to a consortium led by Amit Bhatia taking a controlling stake in Liverpool this summer."
+    },
+    {
+     "kind": "stat",
+     "value": "38%",
+     "label": "minority stake agreed by 1892 Holdings",
+     "note": "In a deal reported at around £2 billion. Jeff Bezos' K5 Sports fund is part of the group"
+    },
+    {
+     "kind": "stat",
+     "value": "69%",
+     "label": "the stake the group can move up to",
+     "note": "Or it can buy the whole club. The option runs until December 2027"
+    },
+    {
+     "kind": "text",
+     "heading": "End of an era?",
+     "body": "A takeover would close the Fenway Sports Group era. John W Henry took over in October 2010, and Liverpool went on to win every major trophy under FSG."
+    }
+   ]
+  },
+  {
+   "id": "t-araujo-barca-price",
+   "type": "news",
+   "title": "Barcelona strongly refuse to lower asking price for Ronald Araujo – reports",
+   "link": "https://tribuna.com/en/news/2026-12-22-barcelona-strongly-refuse-to-lower-asking-price-for-ronald-araujo-reports/",
+   "published": "2026-12-22T19:57:20Z",
+   "image": "img/t-araujo-barca-price.webp",
+   "focus": "54% 35%",
+   "credit": "Getty Images",
+   "tags": [
+    "Ronald Araujo",
+    "Barcelona",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "No discount",
+     "body": "According to Marca, Barcelona will not lower the €55 million purchase option in Ronald Araujo's loan deal, whenever Liverpool decide to make the move permanent."
+    },
+    {
+     "kind": "stat",
+     "value": "21",
+     "label": "Premier League and Champions League games",
+     "note": "18 of them as a starter under Andoni Iraola"
+    },
+    {
+     "kind": "bars",
+     "title": "In 16 Premier League games",
+     "items": [
+      {
+       "label": "Duels won",
+       "value": 75
+      },
+      {
+       "label": "Aerial duels won",
+       "value": 48
+      },
+      {
+       "label": "Ball recoveries",
+       "value": 46
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "Champions League goals",
+     "note": "Plus one assist, starting all five of his European games"
+    },
+    {
+     "kind": "text",
+     "heading": "Why Barcelona won't budge",
+     "body": "Liverpool hope to agree a lower fee, but Barcelona see €55 million as a fair market price, not an opening offer. With Inter and Bayern Munich also watching, they see no reason to give a discount."
+    }
+   ]
+  },
+  {
+   "id": "t-klopp-wirtz",
+   "type": "news",
+   "title": "'He's now truly arrived': Jurgen Klopp happy with Florian Wirtz taking next step",
+   "link": "https://tribuna.com/en/news/2026-12-22-hes-now-truly-arrived-jurgen-klopp-happy-with-florian-wirtz-taking-next-step/",
+   "published": "2026-12-22T18:15:29Z",
+   "image": "img/t-klopp-wirtz.webp",
+   "focus": "50% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Jurgen Klopp",
+    "Germany"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A proud mentor",
+     "body": "Jurgen Klopp, who now works with Florian Wirtz in Germany's set-up, told SportBILD he is delighted with how the 23-year-old has developed."
+    },
+    {
+     "kind": "text",
+     "heading": "Everything looks different",
+     "body": "Klopp said he can see that Wirtz has truly arrived: in his interviews, in his eyes, in the way he celebrates his goals."
+    },
+    {
+     "kind": "text",
+     "heading": "Time to grow",
+     "body": "Football rarely gives players time, Klopp argued, and is too quick to ask whether someone is good enough or too expensive. Wirtz never set his own price; all he did was play brilliant football."
+    },
+    {
+     "kind": "stat",
+     "value": "52",
+     "label": "chances created, most in the Premier League",
+     "note": "After 16 matchdays"
+    },
+    {
+     "kind": "bars",
+     "title": "Liverpool's Premier League assists",
+     "items": [
+      {
+       "label": "Florian Wirtz",
+       "value": 6
+      },
+      {
+       "label": "Bradley Barcola",
+       "value": 5
+      },
+      {
+       "label": "Cody Gakpo",
+       "value": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t-leoni-no-loan",
+   "type": "news",
+   "title": "Liverpool close doors on Giovanni Leoni loan amid interest from Italy — Romano",
+   "link": "https://tribuna.com/en/news/2026-12-22-liverpool-close-doors-on-giovanni-leoni-loan-amid-interest-from-italy-romano/",
+   "published": "2026-12-22T18:04:38Z",
+   "image": "img/t-leoni-no-loan.webp",
+   "focus": "49% 15%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Giovanni Leoni",
+    "Fabrizio Romano",
+    "Serie A",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Not for loan",
+     "body": "Fabrizio Romano reports that Liverpool have shut the door on loaning out Giovanni Leoni, who is close to a first-team return after more than a year out."
+    },
+    {
+     "kind": "text",
+     "heading": "Italian interest",
+     "body": "Several Serie A clubs, Napoli and Juventus among them, asked about taking the Italian centre-back until the end of the season. Liverpool told all of them no."
+    },
+    {
+     "kind": "stat",
+     "value": "15",
+     "label": "months since his knee injury",
+     "note": "Suffered in September 2025. He is now back in first-team training"
+    },
+    {
+     "kind": "text",
+     "heading": "The long view",
+     "body": "The club are happy with his recovery and confident in his long-term development."
+    }
+   ]
+  },
+  {
    "id": "t-eight-points-better",
    "type": "blog",
    "title": "Liverpool are 8 points better off than last season against the same opponents, yet fans still see one big problem",
