@@ -4,6 +4,274 @@
  },
  "stories": [
   {
+   "id": "ext-ngumoha-bayern-alt",
+   "type": "external",
+   "title": "Bayern's new target could ease the pressure on Ngumoha",
+   "published": "2026-12-22T09:25:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-ngumoha-bayern-alt.webp",
+   "focus": "50% 27%",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Another name on the list",
+     "body": "Bayern Munich have spent months pursuing Rio Ngumoha. Now, according to Sacha Tavolieri, they are also watching Tornike Kvaratskhelia, the 16-year-old brother of PSG's Khvicha."
+    },
+    {
+     "kind": "quote",
+     "text": "Chelsea and Bayern Munich are closely monitoring Tornike Kvaratskhelia, the brother of Khvicha, currently under contract with Dinamo Tbilisi.",
+     "by": "Sacha Tavolieri, Sky Sports"
+    },
+    {
+     "kind": "text",
+     "heading": "Why it matters",
+     "body": "Bayern mainly want a young left winger to back up Luis Diaz. Tornike plays in the same position as Ngumoha, so a cheaper option could cool their chase for the Liverpool teenager."
+    },
+    {
+     "kind": "stat",
+     "value": "2028",
+     "label": "Ngumoha's current contract runs until June",
+     "note": "Liverpool and the player are talking about a new deal"
+    },
+    {
+     "kind": "text",
+     "heading": "Nothing settled",
+     "body": "This is a reading of the market, not a decision. Bayern can still keep both players on their list, and Ngumoha's new contract is the real key."
+    }
+   ]
+  },
+  {
+   "id": "ext-gomez-mattar",
+   "type": "external",
+   "title": "Liverpool keep an eye on Newell's teenage captain Jeronimo Gomez Mattar",
+   "published": "2026-12-22T09:25:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-gomez-mattar.webp",
+   "focus": "62% 15%",
+   "tags": [
+    "Jerónimo Gómez Mattar",
+    "Transfers",
+    "Brighton"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "On the radar",
+     "body": "Liverpool have looked at Newell's Old Boys midfielder Jerónimo Gómez Mattar in recent months, Sport Witness reports. Brighton's interest is newer, and Arsenal checked on him earlier this year."
+    },
+    {
+     "kind": "stat",
+     "value": "16",
+     "label": "his age at his senior debut",
+     "note": "Within weeks he became the youngest captain in Newell's history"
+    },
+    {
+     "kind": "bars",
+     "title": "Per 90 minutes",
+     "items": [
+      {
+       "label": "Duels won",
+       "value": 6.4
+      },
+      {
+       "label": "Ball recoveries",
+       "value": 6.3
+      },
+      {
+       "label": "Long balls tried",
+       "value": 5.9
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "78%",
+     "label": "passing accuracy",
+     "note": "The part of his game that still needs work"
+    },
+    {
+     "kind": "text",
+     "heading": "The contract",
+     "body": "He is about to enter the last 12 months of his deal. A €9.3m package with add-ons has been mentioned, but it is unofficial, and he has been at Newell's since he was four."
+    },
+    {
+     "kind": "text",
+     "heading": "Watching brief",
+     "body": "No club has made an offer yet. Next checkpoint: the South American U20 Championship in Colombia, where he hopes to play for Argentina."
+    }
+   ]
+  },
+  {
+   "id": "ext-jagger-herrera",
+   "type": "external",
+   "title": "Boca put a £15.7m price on Liverpool target Facundo Jagger Herrera",
+   "published": "2026-12-22T09:25:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-jagger-herrera.webp",
+   "focus": "57% 22%",
+   "credit": "IMAGO",
+   "tags": [
+    "Facundo Jagger Herrera",
+    "Transfers",
+    "Boca Juniors"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A new name",
+     "body": "Liverpool are tracking Boca Juniors centre-back Facundo Jagger Herrera, Argentine outlet El Crack Deportivo reports. Inter, Lazio, Manchester United and Arsenal are watching too."
+    },
+    {
+     "kind": "stat",
+     "value": "£15.7m",
+     "label": "his release clause",
+     "note": "$20m, and Boca say it is the only way in"
+    },
+    {
+     "kind": "stat",
+     "value": "21",
+     "label": "first-team games for Boca",
+     "note": "The 20-year-old broke through in 2026"
+    },
+    {
+     "kind": "text",
+     "heading": "Boca dig in",
+     "body": "His contract already runs to 2028, but club president Juan Roman Riquelme has opened talks on a better, longer deal to keep European clubs away."
+    },
+    {
+     "kind": "text",
+     "heading": "For Liverpool",
+     "body": "For now it is about gathering information. A young defender from Argentina may need time to adapt, so any move would have to fit a clear plan for the back line."
+    }
+   ]
+  },
+  {
+   "id": "ext-scanlon-cardiff",
+   "type": "external",
+   "title": "Liverpool's left-back answer could already be on loan at Cardiff",
+   "published": "2026-12-22T09:25:00Z",
+   "via": "Anfield Watch",
+   "image": "https://pictures.tribuna.com/image/e14c023d-5f1d-446a-b51f-916fc87fbaaf?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "Calum Scanlon",
+    "Milos Kerkez",
+    "Academy",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The problem",
+     "body": "Left-back has been a weak spot this season. Milos Kerkez and Kostas Tsimikas have been inconsistent, and Liverpool have been linked with Alejandro Balde and Archie Brown."
+    },
+    {
+     "kind": "text",
+     "heading": "The loanee",
+     "body": "Academy graduate Calum Scanlon, 21, is on loan at Cardiff City. He mostly plays at left-back, sometimes on the right, and has become a regular."
+    },
+    {
+     "kind": "versus",
+     "title": "At Cardiff",
+     "left": "Last season",
+     "right": "This season",
+     "rows": [
+      {
+       "label": "Appearances",
+       "l": 8,
+       "r": 21
+      }
+     ],
+     "note": "He has one assist so far; his value is in his running and defending."
+    },
+    {
+     "kind": "bars",
+     "title": "Scanlon vs Bristol City",
+     "items": [
+      {
+       "label": "Touches",
+       "value": 83
+      },
+      {
+       "label": "Ball carries",
+       "value": 25
+      },
+      {
+       "label": "Recoveries",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "87%",
+     "label": "pass accuracy against Bristol City",
+     "note": "He also won every tackle and every aerial duel he went for"
+    },
+    {
+     "kind": "text",
+     "heading": "The idea",
+     "body": "If he keeps this level, Scanlon could return in summer 2027 and push for a place, so Liverpool might not need to buy a new left-back."
+    }
+   ]
+  },
+  {
+   "id": "ext-white-kit-1998",
+   "type": "external",
+   "title": "The night Liverpool wore white at Anfield",
+   "published": "2026-12-22T09:25:00Z",
+   "via": "This Is Anfield",
+   "image": "img/ext-white-kit-1998.webp",
+   "focus": "75% 40%",
+   "tags": [
+    "History",
+    "Kits",
+    "Valencia"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Red since 1896",
+     "body": "Liverpool have played in red at home for 130 years. Once, in October 1998, they wore their white Reebok away kit at Anfield, with white shorts and socks."
+    },
+    {
+     "kind": "text",
+     "heading": "Blame Valencia",
+     "body": "In the UEFA Cup second round, Valencia's white home shirt would not have clashed. But they brought only their bright orange away kit, and UEFA's rule then said the home side must change."
+    },
+    {
+     "kind": "stat",
+     "value": "0-0",
+     "label": "the result at Anfield on 20 October",
+     "note": "26,004 watched; Michael Owen started on the bench"
+    },
+    {
+     "kind": "embed",
+     "heading": "The game in white",
+     "body": "Footage from the first leg at Anfield, with Roy Evans and Gerard Houllier in charge.",
+     "url": "https://www.youtube.com/watch?v=ORcVmOME5tk",
+     "label": "Watch on YouTube"
+    },
+    {
+     "kind": "text",
+     "heading": "The twist",
+     "body": "Two weeks later in Spain, Liverpool wore red and Valencia white, the very mix that should have been seen at Anfield. Steve McManaman and Patrik Berger scored in a 2-2 draw, and Liverpool went through on away goals."
+    },
+    {
+     "kind": "embed",
+     "heading": "The second leg",
+     "body": "Valencia 2-2 Liverpool, the night the Reds went through.",
+     "url": "https://www.youtube.com/watch?v=kHHd4REivn4&t=12",
+     "label": "Watch on YouTube"
+    }
+   ]
+  },
+  {
    "id": "ext-endrick-loan",
    "type": "external",
    "title": "Real Madrid's board could open the door to an Endrick loan",
@@ -37,6 +305,85 @@
      "kind": "text",
      "heading": "Why it could fit",
      "body": "Endrick, 20, can play anywhere across the front line. Andoni Iraola has already helped Rio Ngumoha and Trey Nyoni grow, and could be the coach to get the Brazilian's career moving again."
+    }
+   ]
+  },
+  {
+   "id": "t-szoboszlai-ngumoha-rule",
+   "type": "blog",
+   "title": "Dominik Szoboszlai reveals simple 10-out-of-10 dribbling rule Rio Ngumoha must fix",
+   "link": "https://tribuna.com/en/blogs/dominik-szoboszlai-reveals-simple-10outof10-dribbling-rule-r/",
+   "published": "2026-12-22T06:50:08Z",
+   "image": "img/t-szoboszlai-ngumoha-rule.webp",
+   "focus": "51% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Dominik Szoboszlai",
+    "Fan reactions",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "One-v-two, go five out of 10 times. One-v-three, don't go!",
+     "by": "Dominik Szoboszlai on Rio Ngumoha"
+    },
+    {
+     "kind": "text",
+     "heading": "When he said it",
+     "body": "After the 4-0 win over Manchester United on 22 November. Ngumoha set up Florian Wirtz and scored from Bradley Barcola's pass, becoming the youngest scorer in the fixture ahead of Michael Owen."
+    },
+    {
+     "kind": "text",
+     "heading": "The rule",
+     "body": "Against one defender, always take him on. Against two, pick your moment. Against three, pass. Szoboszlai called him an unbelievable player who is still learning that balance."
+    },
+    {
+     "kind": "versus",
+     "title": "Two different Rios",
+     "left": "Premier League",
+     "right": "Champions League",
+     "rows": [
+      {
+       "label": "Minutes",
+       "l": 439,
+       "r": 399
+      },
+      {
+       "label": "Completed dribbles",
+       "l": 17,
+       "r": 32
+      },
+      {
+       "label": "Dribble success",
+       "l": "50%",
+       "r": "76%",
+       "win": "r"
+      },
+      {
+       "label": "Assists",
+       "l": 1,
+       "r": 3
+      }
+     ],
+     "note": "In the Champions League his 32 completed dribbles are the most in the competition."
+    },
+    {
+     "kind": "stat",
+     "value": "16",
+     "label": "times dispossessed in the Premier League",
+     "note": "Almost as often as he completes a dribble"
+    },
+    {
+     "kind": "quote",
+     "text": "He needs to learn when to dribble and when to pass, because many times the team lost the momentum waiting for him.",
+     "by": "A Liverpool fan"
+    },
+    {
+     "kind": "text",
+     "heading": "Minutes managed",
+     "body": "Andoni Iraola gave him 76 minutes in the 4-2 Carabao Cup win over Bournemouth, then only three off the bench against Tottenham. The club still believe in him and are close to a new long-term deal until 2031."
     }
    ]
   },
