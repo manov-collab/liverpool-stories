@@ -4,6 +4,114 @@
  },
  "stories": [
   {
+   "id": "ext-neville-carragher-tots",
+   "type": "external",
+   "title": "Neville picks Araujo, Carragher picks Jacquet: Liverpool's defenders in the pundits' best XIs",
+   "published": "2026-12-22T10:03:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-neville-carragher-tots.webp",
+   "focus": "49% 22%",
+   "credit": "Getty Images",
+   "tags": [
+    "Ronald Araujo",
+    "Jeremy Jacquet",
+    "Jamie Carragher",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "One Red each",
+     "body": "On Monday Night Football, Gary Neville and Jamie Carragher named their Premier League teams of the season so far. Each found room for exactly one Liverpool player, and both chose a defender."
+    },
+    {
+     "kind": "stat",
+     "value": "4th",
+     "label": "Liverpool after 16 league games",
+     "note": "29 points, 8 behind leaders Arsenal"
+    },
+    {
+     "kind": "text",
+     "heading": "Neville: Araujo at right-back",
+     "body": "Neville put the on-loan Barcelona defender at right-back. In his view, moving Araujo there was the turning point that made Liverpool's back four look organised again."
+    },
+    {
+     "kind": "quote",
+     "text": "I think he's had a massive impact at right-back, with Jacquet at centre-back and Van Dijk.",
+     "by": "Gary Neville"
+    },
+    {
+     "kind": "photo",
+     "image": "img/ext-neville-carragher-tots-jacquet.webp",
+     "focus": "62% 20%",
+     "heading": "Carragher: Jacquet",
+     "body": "Carragher went for the 21-year-old centre-back, crediting him with keeping Liverpool steady even when Virgil van Dijk is missing."
+    },
+    {
+     "kind": "quote",
+     "text": "He's 21 years of age. He's a Rolls-Royce. I think he's arguably Liverpool's standout player this season.",
+     "by": "Jamie Carragher"
+    },
+    {
+     "kind": "embed",
+     "heading": "Watch the picks",
+     "body": "Neville and Carragher argue over their teams of the season so far on Sky Sports.",
+     "url": "https://www.youtube.com/watch?v=t63m-7zVssM&t=185",
+     "label": "Watch on YouTube"
+    },
+    {
+     "kind": "text",
+     "heading": "What comes next",
+     "body": "Araujo is only on loan, and Liverpool are reported to want a permanent deal. Keep him and Jacquet together and the defence after Van Dijk already has a shape."
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-romano",
+   "type": "external",
+   "title": "Romano: Liverpool now the most concrete club for Lamine Camara",
+   "published": "2026-12-22T10:03:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-camara-romano.webp",
+   "focus": "52% 18%",
+   "credit": "Getty Images",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Andoni Iraola",
+    "Chelsea"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Ahead of Chelsea",
+     "body": "Fabrizio Romano says Liverpool, not Chelsea, are now the most serious suitors for Monaco midfielder Lamine Camara. Chelsea were close to a deal in the summer before talks collapsed on deadline day."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool are the most concrete club in terms of sides interested in Lamine Camara.",
+     "by": "Fabrizio Romano"
+    },
+    {
+     "kind": "text",
+     "heading": "A long look",
+     "body": "Liverpool's scouts watched him several times, even before Chelsea's move. The club considered him in the summer but chose not to bid. Now they have been in contact with people close to the player."
+    },
+    {
+     "kind": "text",
+     "heading": "January or summer?",
+     "body": "Liverpool have not decided whether to act in January or wait. Monaco would like to keep him until the end of the season, but Romano says they will sell for a good offer."
+    },
+    {
+     "kind": "embed",
+     "heading": "Romano's update",
+     "body": "Fabrizio Romano on Camara and Liverpool's interest, on his YouTube channel.",
+     "url": "https://www.youtube.com/watch?v=crKSqkuIBgI",
+     "label": "Watch on YouTube"
+    }
+   ]
+  },
+  {
    "id": "ext-ngumoha-bayern-alt",
    "type": "external",
    "title": "Bayern's new target could ease the pressure on Ngumoha",
