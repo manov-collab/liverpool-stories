@@ -4,6 +4,157 @@
  },
  "stories": [
   {
+   "id": "ext-chiesa-italy",
+   "type": "external",
+   "title": "Roma, Lazio and Como: Chiesa's possible way back to Italy",
+   "published": "2026-12-22T12:03:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-chiesa-italy.webp",
+   "focus": "52% 26%",
+   "credit": "IMAGO",
+   "tags": [
+    "Federico Chiesa",
+    "Transfers",
+    "Serie A",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Three Italian options",
+     "body": "Federico Chiesa wants to leave Liverpool in January and would prefer to go home. According to journalist Sébastien Vidal, Roma, Lazio and Como are all interested in the 29-year-old forward."
+    },
+    {
+     "kind": "stat",
+     "value": "2 min",
+     "label": "Chiesa's league football this season",
+     "note": "One substitute appearance, against Manchester City"
+    },
+    {
+     "kind": "text",
+     "heading": "No place under Iraola",
+     "body": "An early injury kept him out, and once fit he still could not break into the side. When Andoni Iraola has needed extra cover in attack, he has usually turned to Lewis Koumas instead."
+    },
+    {
+     "kind": "embed",
+     "heading": "The report",
+     "body": "Sébastien Vidal on the Italian clubs following Chiesa.",
+     "url": "https://x.com/sebecrivainfoot/status/2134190383223431425",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Loan or sale",
+     "body": "Both are on the table. A loan would get him playing until the summer; a permanent sale would give Liverpool money back, free up wages and make room for a January signing."
+    }
+   ]
+  },
+  {
+   "id": "t-aldridge-szoboszlai-rb",
+   "type": "news",
+   "title": "John Aldridge backs Szoboszlai at right-back and urges Liverpool to target League Cup glory",
+   "link": "https://tribuna.com/en/news/2026-12-22-john-aldridge-backs-szoboszlai-at-rightback-and-urges-liverpool-to-target-league-cup-glor/",
+   "published": "2026-12-22T11:33:14Z",
+   "image": "https://pictures.tribuna.com/image/cb6f5d0e-0d0e-4ae3-8cc9-d1ef4c526d92?width=1080&quality=70",
+   "focus": "49% 35%",
+   "tags": [
+    "Dominik Szoboszlai",
+    "Andoni Iraola",
+    "Crystal Palace",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Behind in midfield",
+     "body": "John Aldridge thinks Dominik Szoboszlai has fallen behind Trey Nyoni and Alexis Mac Allister in midfield, with Florian Wirtz holding the No.10 role. So he sees right-back as a sensible place for him for now."
+    },
+    {
+     "kind": "quote",
+     "text": "Szoboszlai is a top player and has magnificent ability, and was excellent last season. But this time around his standard has dropped and he knows it.",
+     "by": "John Aldridge"
+    },
+    {
+     "kind": "text",
+     "heading": "More discipline",
+     "body": "Aldridge also wants the Hungary international to be more disciplined when he plays in the middle of the pitch."
+    },
+    {
+     "kind": "text",
+     "heading": "Likely to stay at Hull",
+     "body": "With Ronald Araujo suspended and Virgil van Dijk a doubt, Szoboszlai could keep his place at right-back away at Hull on Boxing Day."
+    },
+    {
+     "kind": "quote",
+     "text": "It's better to have the chance to experience them than not reach the final at all. The Reds simply have to go for it.",
+     "by": "John Aldridge on the League Cup"
+    },
+    {
+     "kind": "text",
+     "heading": "Full strength for Palace",
+     "body": "Aldridge calls the League Cup Liverpool's best chance of a trophy this season and wants Andoni Iraola to pick his strongest side for the semi-final against Crystal Palace."
+    }
+   ]
+  },
+  {
+   "id": "t-jacquet-noise",
+   "type": "blog",
+   "title": "Jérémy Jacquet reveals the one thing that differs massively between the Premier League and Ligue 1",
+   "link": "https://tribuna.com/en/blogs/jeremy-jacquet-reveals-the-one-thing-that-differs-massively/",
+   "published": "2026-12-22T11:13:24Z",
+   "image": "https://pictures.tribuna.com/image/af3ed89b-ea50-438e-a2a6-3452671324b2?width=1080&quality=70",
+   "focus": "53% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Jeremy Jacquet",
+    "Hugo Ekitike",
+    "Bradley Barcola",
+    "Virgil van Dijk"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Anfield cheers a tackle",
+     "body": "In a supporters' Q&A with fellow Frenchmen Hugo Ekitike and Bradley Barcola, Jérémy Jacquet named the biggest change since leaving Ligue 1: in England the crowd roars for defending."
+    },
+    {
+     "kind": "quote",
+     "text": "In France, you do a defensive action and you don't hear a lot of noise like here. Here, it's a lot louder.",
+     "by": "Jérémy Jacquet"
+    },
+    {
+     "kind": "stat",
+     "value": "16/16",
+     "label": "Premier League starts",
+     "note": "The only Liverpool centre-back to start every league game: 1,405 of 1,440 minutes"
+    },
+    {
+     "kind": "versus",
+     "title": "Defensive actions per 90 (Sportmonks)",
+     "left": "Jacquet",
+     "right": "Van Dijk",
+     "rows": [
+      {
+       "label": "Tackles won + interceptions",
+       "l": 3.78,
+       "r": 1.79
+      }
+     ],
+     "note": "Jacquet: 36 tackles won, 23 interceptions, 6 clean sheets"
+    },
+    {
+     "kind": "text",
+     "heading": "Started as a midfielder",
+     "body": "Jacquet grew up idolising Paul Pogba, because he was a tall, slightly nonchalant midfielder himself. He also joked with Ekitike and Barcola over whether bolognese or quiche counts as real cooking."
+    },
+    {
+     "kind": "text",
+     "heading": "Next: Hull",
+     "body": "Signed from Rennes for £55m plus add-ons, he faces another test at Hull on Boxing Day, with Van Dijk still out with knee inflammation."
+    }
+   ]
+  },
+  {
    "id": "ext-injury-update-hull",
    "type": "external",
    "title": "Van Dijk aims for Hull, Gravenberch still not ready: Liverpool's injury picture",
