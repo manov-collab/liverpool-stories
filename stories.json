@@ -4,6 +4,103 @@
  },
  "stories": [
   {
+   "id": "t-eight-points-better",
+   "type": "blog",
+   "title": "Liverpool are 8 points better off than last season against the same opponents, yet fans still see one big problem",
+   "link": "https://tribuna.com/en/blogs/liverpool-are-8-points-better-off-than-last-season-against-t/",
+   "published": "2026-12-22T13:46:22Z",
+   "image": "img/t-eight-points-better.webp",
+   "focus": "40% 22%",
+   "tags": [
+    "Andoni Iraola",
+    "Fan reactions",
+    "Premier League",
+    "Stats"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Same opponents, more points",
+     "body": "A fan's comparison on Reddit matched Liverpool's first 16 league games with the same fixtures from 2025/26, using FixtureMeter data. Promoted Ipswich stand in for relegated Burnley."
+    },
+    {
+     "kind": "versus",
+     "title": "16 matched fixtures",
+     "left": "2025/26",
+     "right": "2026/27",
+     "rows": [
+      {
+       "label": "Points",
+       "l": 21,
+       "r": 29,
+       "win": "r"
+      },
+      {
+       "label": "Goals conceded*",
+       "l": 24,
+       "r": 16,
+       "win": "r",
+       "low": true
+      }
+     ],
+     "note": "*After 16 league games by calendar. Liverpool are 4th, three points up on last season's 26 by matchweek."
+    },
+    {
+     "kind": "text",
+     "heading": "Defeats turned into wins",
+     "body": "Four of last season's losses in these fixtures became victories: 4-0 against Manchester United at Anfield, 3-1 at Crystal Palace, 2-1 at Brentford and 1-0 at Bournemouth."
+    },
+    {
+     "kind": "quote",
+     "text": "This season it looks like we are building something, last season it looked we were declining.",
+     "by": "ImprovementKnown2491, Reddit"
+    },
+    {
+     "kind": "versus",
+     "title": "The split that worries fans",
+     "left": "Other 13 sides",
+     "right": "Big three",
+     "rows": [
+      {
+       "label": "Won",
+       "l": 8,
+       "r": 0,
+       "win": "l"
+      },
+      {
+       "label": "Drawn",
+       "l": 5,
+       "r": 0
+      },
+      {
+       "label": "Lost",
+       "l": 0,
+       "r": 3,
+       "win": "l",
+       "low": true
+      },
+      {
+       "label": "Goals",
+       "l": "23-9",
+       "r": "0-7",
+       "win": "l"
+      }
+     ],
+     "note": "Arsenal 0-1, Manchester City 0-3, Chelsea 0-3"
+    },
+    {
+     "kind": "quote",
+     "text": "If we dont make a January signing I expect morale may drop again.",
+     "by": "Magicsamz, Reddit"
+    },
+    {
+     "kind": "text",
+     "heading": "Room to stretch the gap",
+     "body": "Last season Liverpool lost 2-1 at Wolves and 4-2 at Aston Villa in the matching fixtures. This time they visit Hull on 26 December and Villa on 30 December with nothing to defend."
+    }
+   ]
+  },
+  {
    "id": "ext-wirtz-captain",
    "type": "external",
    "title": "After Van Dijk: why Florian Wirtz could be Liverpool's next captain",
