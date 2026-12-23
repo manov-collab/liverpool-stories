@@ -4,6 +4,146 @@
  },
  "stories": [
   {
+   "id": "ext-balde-napoli",
+   "type": "external",
+   "title": "Napoli bid €18m for Alejandro Balde, but he wants the Premier League",
+   "published": "2026-12-23T09:03:00Z",
+   "via": "Anfield Watch",
+   "image": "https://pictures.tribuna.com/image/e14c023d-5f1d-446a-b51f-916fc87fbaaf?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "Alejandro Balde",
+    "Transfers",
+    "Napoli",
+    "Barcelona"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Napoli move first",
+     "body": "Italian outlet CalcioNapoli24 reports that Napoli have offered Barcelona €18m plus bonuses for left-back Alejandro Balde. It is the first concrete bid reported for him this winter."
+    },
+    {
+     "kind": "stat",
+     "value": "€18m",
+     "label": "Napoli's offer for Balde, plus bonuses",
+     "note": "About £15m"
+    },
+    {
+     "kind": "text",
+     "heading": "On hold",
+     "body": "Balde has put the offer on standby. He would rather move to the Premier League than to Italy."
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool in the frame",
+     "body": "Spanish paper SPORT names Liverpool as the only English club interested. Anfield Watch says it understands the interest is real, but no firm offer has been made yet."
+    },
+    {
+     "kind": "text",
+     "heading": "Why January",
+     "body": "Milos Kerkez has not made the left-back spot his own, and Kostas Tsimikas's contract ends in the summer. If Liverpool see Balde as the answer, waiting could mean losing him."
+    },
+    {
+     "kind": "text",
+     "heading": "A system question",
+     "body": "Anfield Watch's warning: an attacking left-back can be stifled in Liverpool's set-up, as Kerkez has been. Any money spent on Balde should come with a tactical rethink."
+    }
+   ]
+  },
+  {
+   "id": "ext-training-hull",
+   "type": "external",
+   "title": "Van Dijk in the gym, Barcola and Gakpo train alone before Hull",
+   "published": "2026-12-23T09:03:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-training-hull.webp",
+   "focus": "47% 35%",
+   "credit": "Getty Images",
+   "tags": [
+    "Virgil van Dijk",
+    "Bradley Barcola",
+    "Cody Gakpo",
+    "Injuries"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A thin session",
+     "body": "Several players were missing from Liverpool's group training on Tuesday, Sky Sports News reported. The squad is preparing for the Boxing Day trip to Hull."
+    },
+    {
+     "kind": "text",
+     "heading": "The captain",
+     "body": "Virgil van Dijk missed group training again and worked in the gym instead. He has not been ruled out of the Hull game."
+    },
+    {
+     "kind": "text",
+     "heading": "Forwards managed",
+     "body": "Bradley Barcola and Cody Gakpo trained on their own, which looks like fitness management rather than injury. Victor Munoz was off sick but is expected to be available on Saturday."
+    },
+    {
+     "kind": "text",
+     "heading": "Still watching",
+     "body": "Ryan Gravenberch and Conor Bradley were at the AXA Training Centre, but only to watch as they continue their recoveries."
+    },
+    {
+     "kind": "stat",
+     "value": "5",
+     "label": "points Hull are behind fourth-placed Liverpool",
+     "note": "Hull is the first of four games in 11 days"
+    },
+    {
+     "kind": "text",
+     "heading": "Next update",
+     "body": "Andoni Iraola gives his pre-match press conference on Wednesday afternoon, with fuller team news expected."
+    }
+   ]
+  },
+  {
+   "id": "ext-january-plan",
+   "type": "external",
+   "title": "Midfield now, defence later: Liverpool's two-step plan for 2027",
+   "published": "2026-12-23T09:03:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-january-plan.webp",
+   "focus": "57% 15%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Andoni Iraola",
+    "Alisson Becker"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Priority one",
+     "body": "According to a Sky Sports round-up, a defensive midfielder is Liverpool's main January target. Monaco's Lamine Camara is still among the leading names; Chelsea are interested too, but in less of a hurry."
+    },
+    {
+     "kind": "text",
+     "heading": "A sale first",
+     "body": "The catch: Liverpool may have to let someone go before pushing for Camara. Federico Chiesa, who has interest from Italy, is the obvious way to free up space and money."
+    },
+    {
+     "kind": "text",
+     "heading": "The summer list",
+     "body": "Centre-back, full-back and goalkeeper are also on the list for 2027, but most of that work is expected in the summer rather than mid-season."
+    },
+    {
+     "kind": "text",
+     "heading": "Contracts come first",
+     "body": "Alisson and Virgil van Dijk are both out of contract in the summer. Talks with Alisson are ongoing and he has signalled he wants to stay. The club are also determined to keep Rio Ngumoha."
+    },
+    {
+     "kind": "quote",
+     "text": "There is always an uncertainty before you approach any market, especially winter because it is always tricky.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
    "id": "ext-chiesa-price",
    "type": "external",
    "title": "€12m to €18m: what Liverpool want for Federico Chiesa",
