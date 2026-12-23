@@ -4,6 +4,50 @@
  },
  "stories": [
   {
+   "id": "ext-ganiou-gomez",
+   "type": "external",
+   "title": "Report: Liverpool line up Lens defender Ganiou to replace Joe Gomez",
+   "published": "2026-12-23T22:03:00Z",
+   "via": "Anfield Watch",
+   "image": "img/t-iraola-hull-warning.webp",
+   "focus": "46% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Ismaelo Ganiou",
+    "Joe Gomez",
+    "Transfers",
+    "AC Milan"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Gomez's last season",
+     "body": "Anfield Watch reports that Liverpool will not offer Joe Gomez a new contract, so he is expected to leave in the summer after more than a decade at Anfield. His injury record and his place among the higher earners count against a renewal."
+    },
+    {
+     "kind": "text",
+     "heading": "This time, a replacement",
+     "body": "Unlike with some past squad players, the club want to replace him. Julian Ward believes Andoni Iraola needs more depth to win trophies, not just compete, and the shortlist is built around a centre-back who can also play full-back."
+    },
+    {
+     "kind": "stat",
+     "value": "€40m",
+     "label": "what Lens would reportedly accept for Ismaelo Ganiou",
+     "note": "Liverpool's scouts have followed him for two seasons"
+    },
+    {
+     "kind": "text",
+     "heading": "Milan want him sooner",
+     "body": "AC Milan are also interested and want a defender in January. Lens, though, do not want to lose Ganiou in the middle of the season."
+    },
+    {
+     "kind": "text",
+     "heading": "A summer deal, like Jacquet",
+     "body": "Liverpool would more likely agree a deal now for a summer move, as they did with Jeremy Jacquet. Adding another non-homegrown player to the Champions League squad would first require some sales."
+    }
+   ]
+  },
+  {
    "id": "ext-szoboszlai-guardian",
    "type": "external",
    "title": "Szoboszlai is Liverpool's best on the Guardian's top 100 list",
