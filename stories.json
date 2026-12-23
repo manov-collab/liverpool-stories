@@ -4,6 +4,245 @@
  },
  "stories": [
   {
+   "id": "ext-guardiola-klopp",
+   "type": "external",
+   "title": "Guardiola to Klopp: your Liverpool cost me nights of sleep",
+   "published": "2026-12-23T10:04:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-guardiola-klopp.webp",
+   "focus": "44% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Jurgen Klopp",
+    "Pep Guardiola",
+    "Trent Alexander-Arnold",
+    "History"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A message from an old rival",
+     "body": "Jurgen Klopp was the guest on Sport Bild's video podcast Phrasen Mäher. Among the voice messages sent in for him was one from Pep Guardiola."
+    },
+    {
+     "kind": "text",
+     "heading": "Sleepless nights",
+     "body": "Guardiola said Klopp's Liverpool kept him awake at night: how to beat the high press, how to cope with the counter-press after losing the ball. Klopp, he admitted, was a real headache."
+    },
+    {
+     "kind": "text",
+     "heading": "The names he picked",
+     "body": "Guardiola singled out Trent Alexander-Arnold breaking the lines every time he had the ball, his link with Salah and Mane, Robertson's combinations with Mane and the runs in behind."
+    },
+    {
+     "kind": "embed",
+     "heading": "Guardiola's message",
+     "body": "A clip from the podcast, shared on X.",
+     "url": "https://x.com/huseyinozkok/status/2135402515785032011",
+     "label": "Watch on X"
+    },
+    {
+     "kind": "text",
+     "heading": "A way back for Trent?",
+     "body": "The praise revived an old question: could Alexander-Arnold, short of minutes at Real Madrid, return to Anfield? Ronald Araujo has done well on loan at right-back, and left-back is the bigger problem, so a move looks unlikely."
+    }
+   ]
+  },
+  {
+   "id": "ext-ngumoha-mccoist",
+   "type": "external",
+   "title": "McCoist: Ngumoha would be crazy to swap Liverpool for Bayern",
+   "published": "2026-12-23T10:04:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-ngumoha-ambition.webp",
+   "focus": "50% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Ally McCoist",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A plea on the radio",
+     "body": "On talkSPORT's breakfast show, Ally McCoist urged Rio Ngumoha to ignore Bayern Munich's interest. His point: the 18-year-old plays a lot at Liverpool, and would not get the same minutes in Munich."
+    },
+    {
+     "kind": "quote",
+     "text": "It doesn't make sense. That'd be crazy. I think he's a great talent. I love watching the kid.",
+     "by": "Ally McCoist"
+    },
+    {
+     "kind": "text",
+     "heading": "Broken glasses",
+     "body": "McCoist got so carried away that he broke his glasses live on air, mid-rant about Ngumoha."
+    },
+    {
+     "kind": "bars",
+     "title": "Minutes this season",
+     "items": [
+      {
+       "label": "Cody Gakpo",
+       "value": 1107
+      },
+      {
+       "label": "Rio Ngumoha",
+       "value": 1067
+      },
+      {
+       "label": "Victor Munoz",
+       "value": 1006
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Ngumoha's own words",
+     "body": "In a Pro:Direct Soccer feature, the winger said he was only at the start of his journey and that both he and the team still have another level to reach."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool fans for me are the best in the world. Anfield, there's nothing like Anfield.",
+     "by": "Rio Ngumoha"
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-scott",
+   "type": "external",
+   "title": "Romano: Chelsea now prefer Alex Scott, clearing Liverpool's path to Camara",
+   "published": "2026-12-23T10:04:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-camara-lynch.webp",
+   "focus": "57% 10%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Chelsea",
+    "Fabrizio Romano"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Chelsea look elsewhere",
+     "body": "Fabrizio Romano says Chelsea currently rate Bournemouth's Alex Scott higher than Lamine Camara, the Monaco midfielder they nearly signed on summer deadline day."
+    },
+    {
+     "kind": "quote",
+     "text": "At the moment, players like Alex Scott are higher on the list compared to Lamine Camara.",
+     "by": "Fabrizio Romano"
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool's opening",
+     "body": "Camara is on Liverpool's midfield shortlist. Chelsea have not dropped him, but if they focus on Scott, Liverpool would face much less competition."
+    },
+    {
+     "kind": "embed",
+     "heading": "Romano's update",
+     "body": "Romano on Camara and Liverpool, on X.",
+     "url": "https://x.com/FabrizioRomano/status/2135626206112264207",
+     "label": "Watch on X"
+    },
+    {
+     "kind": "text",
+     "heading": "January or summer",
+     "body": "Liverpool still have to decide when to move. Monaco would like to keep him until the end of the season, but that depends on the offer and on whether Chelsea sign a midfielder."
+    }
+   ]
+  },
+  {
+   "id": "ext-endrick-milan-blocked",
+   "type": "external",
+   "title": "Real Madrid stand in Milan's way on Endrick: a warning for Liverpool",
+   "published": "2026-12-23T10:04:00Z",
+   "via": "Anfield Watch",
+   "image": "https://pictures.tribuna.com/image/8db106f7-dcb1-4120-9318-e88611fc0172?width=1080&quality=70",
+   "focus": "55% 35%",
+   "tags": [
+    "Endrick",
+    "Real Madrid",
+    "AC Milan",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Milan turned away",
+     "body": "Florian Plettenberg reports that AC Milan have agreed personal terms with Endrick, but a January deal is now considered unlikely. The main obstacle is Real Madrid."
+    },
+    {
+     "kind": "embed",
+     "heading": "Plettenberg's report",
+     "body": "The update on Endrick and Milan, on X.",
+     "url": "https://x.com/Plettigoal/status/2134368272539943333",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "What it means for Liverpool",
+     "body": "Liverpool want the 20-year-old on an initial loan in January. If Madrid will not even negotiate with Milan, Liverpool's task looks just as hard."
+    },
+    {
+     "kind": "stat",
+     "value": "10",
+     "label": "appearances for Real Madrid this season",
+     "note": "One goal and two assists. His only full 90 minutes came in the Copa del Rey"
+    },
+    {
+     "kind": "text",
+     "heading": "Staying put?",
+     "body": "For now it looks increasingly likely that Endrick stays in Madrid beyond January."
+    }
+   ]
+  },
+  {
+   "id": "ext-alder-hey-2026",
+   "type": "external",
+   "title": "Iraola's first Alder Hey visit: Liverpool's Christmas tradition",
+   "published": "2026-12-23T10:04:00Z",
+   "via": "This Is Anfield",
+   "image": "img/ext-fixture-changes.webp",
+   "focus": "52% 15%",
+   "credit": "IMAGO",
+   "tags": [
+    "Andoni Iraola",
+    "Virgil van Dijk",
+    "Florian Wirtz",
+    "Conor Bradley"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A December tradition",
+     "body": "Liverpool's men's squad made their annual Christmas visit to Alder Hey Children's Hospital on Tuesday. Players and staff toured the wards, met patients, families and hospital staff, and handed out LFC gifts."
+    },
+    {
+     "kind": "text",
+     "heading": "A first for the coach",
+     "body": "It was Andoni Iraola's first visit. The group also joined a meet-and-greet party just days before Christmas."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool is a massive club so we have to be there in these places.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "quote",
+     "text": "A five or 10-minute chat you have with the parents and the kids can mean so much for them.",
+     "by": "Virgil van Dijk"
+    },
+    {
+     "kind": "text",
+     "heading": "A thank-you",
+     "body": "As part of the club's 'Nice One' campaign, Florian Wirtz and Conor Bradley invited five Alder Hey staff, nominated by colleagues, to the home game against Crystal Palace in January."
+    }
+   ]
+  },
+  {
    "id": "ext-balde-napoli",
    "type": "external",
    "title": "Napoli bid €18m for Alejandro Balde, but he wants the Premier League",
