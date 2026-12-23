@@ -4,6 +4,592 @@
  },
  "stories": [
   {
+   "id": "ext-szoboszlai-guardian",
+   "type": "external",
+   "title": "Szoboszlai is Liverpool's best on the Guardian's top 100 list",
+   "published": "2026-12-23T20:21:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-szoboszlai-guardian.webp",
+   "focus": "48% 30%",
+   "credit": "Dan Istitene/Getty Images",
+   "tags": [
+    "Dominik Szoboszlai",
+    "Florian Wirtz",
+    "Alexis Mac Allister",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Top of the Liverpool list",
+     "body": "The Guardian is counting down the 100 best male footballers of 2026. Dominik Szoboszlai is the highest-placed Liverpool player so far, with the top 10 still to come."
+    },
+    {
+     "kind": "table",
+     "title": "Liverpool players in the Guardian's 100",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Dominik Szoboszlai",
+       "club": "Midfielder",
+       "value": "47th",
+       "hl": true
+      },
+      {
+       "n": 2,
+       "name": "Bradley Barcola",
+       "club": "Forward",
+       "value": "51st"
+      },
+      {
+       "n": 3,
+       "name": "Alexis Mac Allister",
+       "club": "Midfielder",
+       "value": "56th"
+      },
+      {
+       "n": 4,
+       "name": "Virgil van Dijk",
+       "club": "Defender",
+       "value": "63rd"
+      },
+      {
+       "n": 5,
+       "name": "Florian Wirtz",
+       "club": "Midfielder",
+       "value": "66th"
+      },
+      {
+       "n": 6,
+       "name": "Alexander Isak",
+       "club": "Forward",
+       "value": "73rd"
+      },
+      {
+       "n": 7,
+       "name": "Alisson Becker",
+       "club": "Goalkeeper",
+       "value": "83rd"
+      }
+     ],
+     "note": "Places 1 to 10 have not been revealed yet"
+    },
+    {
+     "kind": "versus",
+     "title": "Szoboszlai's 2025-26",
+     "left": "Goals",
+     "right": "Assists",
+     "rows": [
+      {
+       "label": "All competitions",
+       "l": 13,
+       "r": 12
+      }
+     ],
+     "note": "He was Liverpool's player of the season"
+    },
+    {
+     "kind": "text",
+     "heading": "A harder season",
+     "body": "This season has been less convincing. Wirtz is Andoni Iraola's first-choice No.10, the space Szoboszlai likes to play in, and the most balanced midfield has been Nyoni, Mac Allister and Wirtz."
+    },
+    {
+     "kind": "text",
+     "heading": "Right-back for now",
+     "body": "With Van Dijk out and Araujo moved into the middle, Szoboszlai has done well at right-back. Empire of the Kop doubts he would want that long term, and argues he is too good to become a squad player."
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-expert",
+   "type": "external",
+   "title": "A French view on Lamine Camara, and an Arsenal twist in the race",
+   "published": "2026-12-23T20:21:00Z",
+   "via": "This Is Anfield, Empire of the Kop",
+   "image": "img/ext-camara-expert.webp",
+   "focus": "52% 22%",
+   "credit": "Jan Kruger/Getty Images",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Andoni Iraola",
+    "Arsenal"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Why Camara?",
+     "body": "This Is Anfield asked French football journalist Leo Aschi what Liverpool would get in Lamine Camara, the Monaco midfielder at the top of many fans' January wish lists."
+    },
+    {
+     "kind": "text",
+     "heading": "The profile",
+     "body": "Aschi sees him as a defensive midfielder at his best in a double pivot, as he plays alongside Denis Zakaria at Monaco. He works hard off the ball, wins it back often, carries it forward and can score from distance."
+    },
+    {
+     "kind": "quote",
+     "text": "He could slot perfectly into Iraola's system.",
+     "by": "Leo Aschi"
+    },
+    {
+     "kind": "bars",
+     "title": "Camara's price, £m",
+     "items": [
+      {
+       "label": "Metz to Monaco, 2024",
+       "value": 12.6
+      },
+      {
+       "label": "Monaco's reported price now",
+       "value": 60
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Worth it, says Aschi",
+     "body": "At 22 he already has European and international experience, and Aschi thinks he could fit almost any team. He also sees him as a natural replacement if Mac Allister ever left."
+    },
+    {
+     "kind": "text",
+     "heading": "The Arsenal twist",
+     "body": "Sky Sports reports Arsenal could try to beat Chelsea and Liverpool to Bournemouth's Alex Scott, but would first need to sell a midfielder. If Chelsea lost Scott, they could turn back to Camara."
+    }
+   ]
+  },
+  {
+   "id": "ext-ngumoha-iraola-jacobs",
+   "type": "external",
+   "title": "Iraola stays out of Ngumoha's contract talk as Liverpool stay calm on Bayern",
+   "published": "2026-12-23T20:21:00Z",
+   "via": "This Is Anfield, Anfield Index",
+   "image": "img/ext-ngumoha-iraola-jacobs.webp",
+   "focus": "52% 36%",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Andoni Iraola",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Still unsigned",
+     "body": "Rio Ngumoha was expected to sign a new deal when he turned 18 in August, but he has not. Bayern Munich's interest has grown in the meantime."
+    },
+    {
+     "kind": "quote",
+     "text": "Contract questions are something for the player, for the club and I am not going to get involved in that.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "quote",
+     "text": "He is helping us a lot and I think he has to continue his development.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "What Bayern have done",
+     "body": "Journalist Ben Jacobs told talkSPORT that Bayern have told the player's representatives they want to sign him in 2027. They have made no direct approach to Liverpool, and Ngumoha has not complained to the club about his minutes."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool's perspective is that they don't want to sell. They're calm about things.",
+     "by": "Ben Jacobs"
+    },
+    {
+     "kind": "stat",
+     "value": "2028",
+     "label": "when Ngumoha's current contract ends",
+     "note": "Liverpool do not expect anything to happen in January"
+    }
+   ]
+  },
+  {
+   "id": "ext-leoni-minutes",
+   "type": "external",
+   "title": "Leoni 'not far': Iraola hopes to give him minutes over the festive period",
+   "published": "2026-12-23T20:21:00Z",
+   "via": "This Is Anfield",
+   "image": "img/ext-leoni-minutes.webp",
+   "focus": "42% 14%",
+   "tags": [
+    "Giovanni Leoni",
+    "Andoni Iraola",
+    "Injuries",
+    "Virgil van Dijk"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Closing in",
+     "body": "Giovanni Leoni has been out with an ACL injury since September 2025. He is back in first-team training and now close to only his second senior appearance for Liverpool."
+    },
+    {
+     "kind": "bars",
+     "title": "Leoni's U21 minutes on the way back",
+     "items": [
+      {
+       "label": "First game",
+       "value": 45
+      },
+      {
+       "label": "Second game",
+       "value": 60
+      },
+      {
+       "label": "Third game",
+       "value": 90
+      }
+     ]
+    },
+    {
+     "kind": "quote",
+     "text": "I think he's not far, and it's a decision we will have to make. But I hope in this period he has his first minutes.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "When?",
+     "body": "Iraola did not rule out Leoni for Hull on Boxing Day, with Van Dijk still a doubt. Aston Villa, Coventry and Sunderland follow before the FA Cup trip to Nottingham Forest on 9 January, a likely game to rotate."
+    }
+   ]
+  },
+  {
+   "id": "ext-araujo-second-home",
+   "type": "external",
+   "title": "Araujo: Barcelona remain my second home",
+   "published": "2026-12-23T20:21:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-araujo-second-home.webp",
+   "focus": "57% 27%",
+   "credit": "Kate McShane/Getty Images",
+   "tags": [
+    "Ronald Araujo",
+    "Barcelona",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A door left open",
+     "body": "In an interview with Convocados, reported by Sport, Ronald Araujo called Barcelona his second home and said his departure is, for now, only for this season."
+    },
+    {
+     "kind": "text",
+     "heading": "What Barca gave him",
+     "body": "He said he arrived at the club almost as a boy and left as a more mature man, through good times and hard ones, including Messi's exit and the club's money troubles."
+    },
+    {
+     "kind": "text",
+     "heading": "Happy at Liverpool",
+     "body": "Araujo has also said he is enjoying life on Merseyside and is said to get on well with Andoni Iraola."
+    },
+    {
+     "kind": "stat",
+     "value": "£46m",
+     "label": "Barcelona's purchase option in the loan deal",
+     "note": "Liverpool reportedly value him far lower"
+    },
+    {
+     "kind": "text",
+     "heading": "A permanent move is far from certain",
+     "body": "Liverpool may look for a natural right-back next summer, and Leoni's return gives them a long-term centre-back pair in mind. That could leave Araujo without a regular role in his best position."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-hull-warning",
+   "type": "news",
+   "title": "'You cannot get overconfident': Andoni Iraola warns Liverpool over Hull City threat",
+   "link": "https://tribuna.com/en/news/2026-12-23-you-cannot-get-overconfident-andoni-iraola-warns-liverpool-over-hull-city-threat/",
+   "published": "2026-12-23T18:07:41Z",
+   "image": "img/t-iraola-hull-warning.webp",
+   "focus": "46% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Andoni Iraola",
+    "Hull City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A Boxing Day warning",
+     "body": "Liverpool go to newly promoted Hull on 26 December. At his pre-match press conference Andoni Iraola made clear he expects anything but an easy afternoon."
+    },
+    {
+     "kind": "quote",
+     "text": "I think they have incredible stats until Christmas.",
+     "by": "Andoni Iraola, on Hull City"
+    },
+    {
+     "kind": "text",
+     "heading": "Hard to beat at home",
+     "body": "Hull have not lost a home game this season, and nobody has scored three goals against them. No team has beaten them by more than one goal."
+    },
+    {
+     "kind": "quote",
+     "text": "They need one mistake to punish you.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Watch the transitions",
+     "body": "Iraola wants his side to stay alert even in possession, because Hull score many of their goals on the break. In his words, it will come down to small details and fine margins."
+    }
+   ]
+  },
+  {
+   "id": "t-formby-mansion",
+   "type": "blog",
+   "title": "Millionaire's Row: Inside the £4m Liverpool mansion once home to Gerrard, Rodgers and Klopp",
+   "link": "https://tribuna.com/en/blogs/millionaires-row-inside-the-4m-liverpool-mansion-once-home-t/",
+   "published": "2026-12-23T18:07:41Z",
+   "image": "img/t-formby-mansion.webp",
+   "focus": "40% 30%",
+   "tags": [
+    "Steven Gerrard",
+    "Jurgen Klopp",
+    "History"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "One house, three Liverpool stories",
+     "body": "A mansion on Formby's Millionaire's Row was home first to a Liverpool captain and then to two Liverpool managers. Its story with the club lasted two decades."
+    },
+    {
+     "kind": "text",
+     "heading": "Gerrard's home",
+     "body": "Steven Gerrard bought the newly built house in 2005 and lived there with Alex Curran. It was called the largest house built in Formby in 90 years, with a pool, a cinema, a spa and a copper-and-glass gym added around 2008."
+    },
+    {
+     "kind": "photo",
+     "image": "img/t-formby-mansion-house.webp",
+     "focus": "50% 50%",
+     "heading": "From captain to managers",
+     "body": "When Gerrard left for LA Galaxy in 2015, Brendan Rodgers kept the house and later let his successor, Jurgen Klopp, move in."
+    },
+    {
+     "kind": "stat",
+     "value": "£3.75m",
+     "label": "what Liverpool reportedly paid Rodgers for the house in 2019",
+     "note": "The club saw it as an investment and a possible home for future managers"
+    },
+    {
+     "kind": "text",
+     "heading": "Slot said no",
+     "body": "Klopp lived there until 2024. Arne Slot was shown around but chose to live elsewhere, so the club listed it for £4.25m in October 2024 and later cut the price to £4m."
+    },
+    {
+     "kind": "text",
+     "heading": "Back in private hands",
+     "body": "The house was sold in June 2026. Neither the buyer nor the final price has been made public."
+    }
+   ]
+  },
+  {
+   "id": "t-espindola",
+   "type": "news",
+   "title": "Liverpool, Chelsea and Arsenal track River Plate youngster Santiago Espindola with €100M release clause",
+   "link": "https://tribuna.com/en/news/2026-12-23-liverpool-chelsea-and-arsenal-track-river-plate-youngster-santiago-espindola-with-100m-re/",
+   "published": "2026-12-23T17:58:18Z",
+   "image": "img/t-espindola.webp",
+   "focus": "48% 15%",
+   "credit": "River Plate",
+   "tags": [
+    "Santiago Espindola",
+    "Transfers",
+    "River Plate",
+    "Chelsea"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Another River Plate teenager",
+     "body": "Liverpool, Arsenal and Chelsea are watching Santiago Espindola, an 18-year-old midfielder and a regular in Argentina's youth teams, according to El Intransigente."
+    },
+    {
+     "kind": "stat",
+     "value": "6",
+     "label": "first-team games for River Plate so far",
+     "note": "Enough to draw interest from England"
+    },
+    {
+     "kind": "text",
+     "heading": "River's plan",
+     "body": "Coach Leonardo Ponzio has told him he believes in him and that another year at the club would be best. The plan is for him to stay in the first-team squad throughout 2027."
+    },
+    {
+     "kind": "stat",
+     "value": "€100m",
+     "label": "Espindola's release clause",
+     "note": "His contract runs until 2030"
+    },
+    {
+     "kind": "text",
+     "heading": "The profile",
+     "body": "A traditional central midfielder who covers a lot of ground, defends well and keeps his passing simple and accurate."
+    }
+   ]
+  },
+  {
+   "id": "t-ekitike-fans",
+   "type": "blog",
+   "title": "'Give him the season off': Liverpool fans fear the worst after latest Hugo Ekitike Achilles update",
+   "link": "https://tribuna.com/en/blogs/give-him-the-season-off-liverpool-fans-fear-the-worst-after/",
+   "published": "2026-12-23T17:58:18Z",
+   "image": "img/t-ekitike-fans.webp",
+   "focus": "52% 20%",
+   "tags": [
+    "Hugo Ekitike",
+    "Fan reactions",
+    "Andoni Iraola",
+    "Injuries"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Slower than hoped",
+     "body": "Before the Boxing Day trip to Hull, Andoni Iraola admitted Hugo Ekitike's recovery from his Achilles injury is behind schedule, though only slightly. He has not yet returned to first-team training."
+    },
+    {
+     "kind": "quote",
+     "text": "Slower than we expected but not a lot.",
+     "by": "Andoni Iraola, on Ekitike"
+    },
+    {
+     "kind": "text",
+     "heading": "January in doubt",
+     "body": "Liverpool had hoped to have him back for the Champions League games against Inter and Lens in January. Until then, Alexander Isak leads the attack, with Cody Gakpo and Victor Munoz as the alternatives."
+    },
+    {
+     "kind": "versus",
+     "title": "Ekitike's 2025-26 before the injury",
+     "left": "Goals",
+     "right": "Assists",
+     "rows": [
+      {
+       "label": "In 45 games",
+       "l": 17,
+       "r": 6
+      }
+     ],
+     "note": "He was hurt in April"
+    },
+    {
+     "kind": "quote",
+     "text": "Going into this season with only one striker was ridiculous. Anything we get from Ekitike this season should be considered a bonus.",
+     "by": "A Liverpool fan on social media"
+    },
+    {
+     "kind": "quote",
+     "text": "Just give him the season off.",
+     "by": "Another fan"
+    }
+   ]
+  },
+  {
+   "id": "t-andrada",
+   "type": "news",
+   "title": "Liverpool and Chelsea join Atletico Madrid in race for young midfielder Tobias Andrada",
+   "link": "https://tribuna.com/en/news/2026-12-23-liverpool-and-chelsea-join-atletico-madrid-in-race-for-young-midfielder-tobias-andrada/",
+   "published": "2026-12-23T17:09:15Z",
+   "image": "img/t-andrada.webp",
+   "focus": "48% 18%",
+   "credit": "Getty Images",
+   "tags": [
+    "Tobias Andrada",
+    "Transfers",
+    "River Plate",
+    "Chelsea"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A crowded race",
+     "body": "Liverpool and Chelsea are reported to be watching River Plate's 19-year-old midfielder Tobias Andrada, admired for his physicality, vision and energy. Atletico Madrid, Juventus, Inter, Como and Fenerbahce are also interested."
+    },
+    {
+     "kind": "bars",
+     "title": "Andrada at River Plate",
+     "items": [
+      {
+       "label": "Games",
+       "value": 20
+      },
+      {
+       "label": "Goals",
+       "value": 2
+      },
+      {
+       "label": "Assists",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "His family want him to stay",
+     "body": "River do not want to sell, and the player's family would like him to keep developing in Argentina."
+    },
+    {
+     "kind": "quote",
+     "text": "Andrada's father approached me on the pitch and asked us not to sell his son.",
+     "by": "Stefano Di Carlo, River Plate president"
+    },
+    {
+     "kind": "stat",
+     "value": "€100m",
+     "label": "Andrada's reported release clause",
+     "note": "His contract runs until December 2030"
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-christmas-wish",
+   "type": "blog",
+   "title": "'Away from football': Andoni Iraola shares heartfelt Christmas wish ahead of Hull City trip",
+   "link": "https://tribuna.com/en/blogs/away-from-football-andoni-iraola-shares-heartfelt-christmas/",
+   "published": "2026-12-23T17:00:03Z",
+   "image": "img/t-eight-points-better.webp",
+   "focus": "40% 22%",
+   "tags": [
+    "Andoni Iraola",
+    "Alder Hey",
+    "Hull City"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Not a football wish",
+     "body": "Asked what he wanted for Christmas, Andoni Iraola talked about hospital patients and the people caring for them. The day before, the squad had visited Alder Hey Children's Hospital."
+    },
+    {
+     "kind": "quote",
+     "text": "Probably you want a lot of things, but I will take it away from football.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "For patients and staff",
+     "body": "He hoped those spending the holidays in hospital recover and that some can get home for Christmas. He also thanked the staff working through the festive days."
+    },
+    {
+     "kind": "quote",
+     "text": "I wish them good recoveries and I hope they can have a good Christmas.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "4th",
+     "label": "Liverpool's place before Boxing Day",
+     "note": "29 points from 16 games after beating Tottenham 2-1"
+    }
+   ]
+  },
+  {
    "id": "ext-guardiola-klopp",
    "type": "external",
    "title": "Guardiola to Klopp: your Liverpool cost me nights of sleep",
