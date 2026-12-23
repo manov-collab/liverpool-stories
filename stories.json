@@ -4,6 +4,205 @@
  },
  "stories": [
   {
+   "id": "ext-chiesa-price",
+   "type": "external",
+   "title": "€12m to €18m: what Liverpool want for Federico Chiesa",
+   "published": "2026-12-23T08:04:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-chiesa-italy.webp",
+   "focus": "52% 26%",
+   "credit": "IMAGO",
+   "tags": [
+    "Federico Chiesa",
+    "Transfers",
+    "Serie A",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "€18m",
+     "label": "top of Liverpool's asking range for Chiesa",
+     "note": "The range is €12m–€18m, according to transfer reporter Ekrem Konur"
+    },
+    {
+     "kind": "quote",
+     "text": "Out of favor under Andoni Iraola at Liverpool, Federico Chiesa is ready to push for a January exit!",
+     "by": "Ekrem Konur"
+    },
+    {
+     "kind": "text",
+     "heading": "Five clubs in the frame",
+     "body": "Lazio, Como, Roma and Napoli are the Italian options, with Besiktas interested from Turkey. Most of them would rather take him on loan with an option to buy."
+    },
+    {
+     "kind": "embed",
+     "heading": "The report",
+     "body": "Ekrem Konur on Chiesa's suitors and Liverpool's valuation.",
+     "url": "https://x.com/ekremkonur/status/2135087910701633645",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Why a sale makes sense",
+     "body": "Chiesa has played two minutes of league football this season and was left out of the Champions League squad again. Selling him would free a Premier League registration spot and add money for January."
+    }
+   ]
+  },
+  {
+   "id": "ext-raum-decision",
+   "type": "external",
+   "title": "David Raum to decide his Leipzig future within days",
+   "published": "2026-12-23T08:04:00Z",
+   "via": "Anfield Watch",
+   "image": "https://pictures.tribuna.com/image/e14c023d-5f1d-446a-b51f-916fc87fbaaf?width=1080&quality=70",
+   "focus": "50% 25%",
+   "tags": [
+    "David Raum",
+    "Milos Kerkez",
+    "Transfers",
+    "RB Leipzig"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A left-back on the clock",
+     "body": "Liverpool are looking for a left-back this winter, and RB Leipzig captain David Raum is one of the most attractive names available. His contract runs out in the summer."
+    },
+    {
+     "kind": "stat",
+     "value": "7",
+     "label": "months left on Raum's Leipzig contract",
+     "note": "He is 28 and has plenty of Champions League experience"
+    },
+    {
+     "kind": "text",
+     "heading": "Leipzig's offer",
+     "body": "According to German journalist Philipp Hinze, Leipzig have put a new contract on the table and Raum has taken a few days to think it over. An answer is expected soon."
+    },
+    {
+     "kind": "embed",
+     "heading": "The report",
+     "body": "Philipp Hinze on Raum's talks with Leipzig.",
+     "url": "https://x.com/philipphinze24/status/2134373726301175856",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Where Liverpool stand",
+     "body": "Kostas Tsimikas, 30, is attracting interest and looks set to leave in January or for free in July. If Raum turns Leipzig down, he could arrive as an experienced partner for Milos Kerkez, with Andoni Iraola deciding who starts."
+    }
+   ]
+  },
+  {
+   "id": "ext-mfuni-academy",
+   "type": "external",
+   "title": "Josh Mfuni: the academy defender Liverpool are excited about",
+   "published": "2026-12-23T08:04:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-vvd-milan.webp",
+   "focus": "53% 25%",
+   "tags": [
+    "Josh Mfuni",
+    "Academy",
+    "Virgil van Dijk",
+    "England"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Next off the line",
+     "body": "Behind the scenes, Liverpool are very optimistic about Josh Mfuni, a left-footed defender who has been with the club since pre-academy level. Some already talk of him as a long-term successor to Virgil van Dijk."
+    },
+    {
+     "kind": "text",
+     "heading": "A football family",
+     "body": "His older brother Stephen started at Liverpool before moving to Manchester City's academy. He is now an England Under-21 international and on loan at Coventry this season."
+    },
+    {
+     "kind": "text",
+     "heading": "Ahead of his age",
+     "body": "Josh captained Liverpool to victory at the first Virgil Legacy Tournament in 2025 and has kept playing an age group above his own, at left centre-back or left-back."
+    },
+    {
+     "kind": "stat",
+     "value": "89%",
+     "label": "passes completed on his England U15 debut",
+     "note": "78 of 88 across three friendlies against Portugal, France and Italy, 144 minutes in total"
+    },
+    {
+     "kind": "bars",
+     "title": "Mfuni for England U15, three games",
+     "items": [
+      {
+       "label": "Recoveries",
+       "value": 19
+      },
+      {
+       "label": "Defensive duels won (of 16)",
+       "value": 12
+      },
+      {
+       "label": "Interceptions",
+       "value": 7
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Still early",
+     "body": "His recovery speed stood out as much as his passing. He is still growing, and the next step is to follow his brother up the ranks for club and country."
+    }
+   ]
+  },
+  {
+   "id": "ext-anfield-tour-guide",
+   "type": "external",
+   "title": "From Bulgaria to the Kop: the Anfield guide who showed Chiesa around",
+   "published": "2026-12-23T08:04:00Z",
+   "via": "This Is Anfield",
+   "image": "img/ext-anfield-tour-guide.webp",
+   "focus": "50% 30%",
+   "tags": [
+    "Federico Chiesa",
+    "Anfield",
+    "Fans"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A familiar face",
+     "body": "Mario Djuninski is often spotted on TV in the Anfield crowd. Born in Bulgaria and raised in Italy, he moved to Liverpool more than ten years ago and now works as a stadium tour guide."
+    },
+    {
+     "kind": "quote",
+     "text": "Everyone has a faith, a destiny in their life, and my destiny was Liverpool.",
+     "by": "Mario Djuninski"
+    },
+    {
+     "kind": "text",
+     "heading": "Hooked by Owen",
+     "body": "He was eight in 1997 when he happened to see Michael Owen score a hat-trick against Grimsby on TV. Nobody in his family supported Liverpool, but from then on he did."
+    },
+    {
+     "kind": "stat",
+     "value": "3 hours",
+     "label": "his private Anfield tour for Federico Chiesa",
+     "note": "Given in Italian to Chiesa and his wife after the forward joined"
+    },
+    {
+     "kind": "text",
+     "heading": "The matchday ritual",
+     "body": "Before every game Phil Thompson walks from the LFCTV spot towards the Kop, and Mario is always at the front waiting for a high five."
+    },
+    {
+     "kind": "text",
+     "heading": "Dinner for three",
+     "body": "His dream guests would be Bill Shankly, Steven Gerrard and Jurgen Klopp. The one match he would relive from the stands is Istanbul 2005, which fell on his 16th birthday."
+    }
+   ]
+  },
+  {
    "id": "ext-alisson-renewal",
    "type": "external",
    "title": "A £50m question: Liverpool weigh up a new deal for Alisson",
