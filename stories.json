@@ -4,6 +4,440 @@
  },
  "stories": [
   {
+   "id": "ext-ramon-vvd",
+   "type": "external",
+   "title": "Opinion: Como's Jacobo Ramon is the closest thing to a Van Dijk heir",
+   "published": "2026-12-24T11:06:00Z",
+   "via": "Anfield Watch",
+   "author": "Alex Caple",
+   "image": "img/ext-ramon-vvd.webp",
+   "focus": "50% 20%",
+   "credit": "IMAGO",
+   "tags": [
+    "Jacobo Ramon",
+    "Virgil van Dijk",
+    "Como",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The clock is ticking",
+     "body": "Virgil van Dijk's contract ends in 2027, and in just over a week he can agree terms with another club. Anfield Watch's Alex Caple argues that nobody can truly replace him, but one player comes close."
+    },
+    {
+     "kind": "text",
+     "heading": "The candidate",
+     "body": "Como's Jacobo Ramon, 21, has been a top-three centre-back in Europe's big five leagues this season in the site's own player model, and at one point ranked first."
+    },
+    {
+     "kind": "stat",
+     "value": "19",
+     "label": "defensive contributions against AC Milan",
+     "note": "In Como's draw with Milan at the weekend"
+    },
+    {
+     "kind": "bars",
+     "title": "Ramon this season, all competitions",
+     "items": [
+      {
+       "label": "Goals",
+       "value": 5
+      },
+      {
+       "label": "Assists",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Why he fits",
+     "body": "Caple's case: Ramon stands out in Serie A for passing and attacking, yet still does the defensive work. That mix, he says, is the only way to replace Van Dijk."
+    }
+   ]
+  },
+  {
+   "id": "ext-hull-fan-view",
+   "type": "external",
+   "title": "'Beyond a dream': a Hull fan on the side Liverpool face on Boxing Day",
+   "published": "2026-12-24T11:06:00Z",
+   "via": "This Is Anfield",
+   "author": "Henry Jackson",
+   "image": "img/ext-hull-fan-view.webp",
+   "focus": "58% 22%",
+   "tags": [
+    "Hull City",
+    "Andoni Iraola",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Tipped to go down",
+     "body": "Many expected Hull to fight relegation. Instead they go into Boxing Day ninth in the Premier League, ahead of Liverpool's visit to the MKM Stadium."
+    },
+    {
+     "kind": "quote",
+     "text": "To be in the top 10 at Christmas is beyond a dream when you consider where we were two years ago.",
+     "by": "Ryan Frankish, Hull fan, to This Is Anfield"
+    },
+    {
+     "kind": "text",
+     "heading": "A squad of mates",
+     "body": "Frankish credits team spirit: players who do each other's running. He names Oli McBurnie, Regan Slater and Semi Ajayi as Hull's standouts."
+    },
+    {
+     "kind": "text",
+     "heading": "His view of Liverpool",
+     "body": "He sees a clear direction under Andoni Iraola but calls this a teething season, and doubts Liverpool can string together the run needed to chase Arsenal."
+    },
+    {
+     "kind": "text",
+     "heading": "The plan",
+     "body": "He expects a rigid 5-3-2 from Hull, with the two forwards drifting wide, and backs his side to beat Liverpool."
+    }
+   ]
+  },
+  {
+   "id": "t-henry-kop",
+   "type": "blog",
+   "title": "'If you touch one Liverpool fan, you touch them all': Arsenal legend Thierry Henry explains why the Kop is unlike anywhere else",
+   "link": "https://tribuna.com/en/blogs/if-you-touch-one-liverpool-fan-you-touch-them-all-arsenal-le/",
+   "published": "2026-12-24T10:29:50Z",
+   "image": "img/t-henry-kop.webp",
+   "focus": "59% 18%",
+   "credit": "Getty Images",
+   "tags": [
+    "Thierry Henry",
+    "Anfield",
+    "Fans",
+    "History"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Respect from a rival",
+     "body": "Thierry Henry speaks in The Kop: 120 Years of the World's Most Iconic Stand, a new LFC documentary on All Red Video. The Arsenal great says nothing beats Highbury for him, but Anfield is something else."
+    },
+    {
+     "kind": "quote",
+     "text": "How many times that Kop won you points, it's unreal.",
+     "by": "Thierry Henry"
+    },
+    {
+     "kind": "text",
+     "heading": "Why the comebacks happen",
+     "body": "For Henry, the stand is the reason for so many late goals and turnarounds at Anfield: the crowd pushes players to their limit, so they always believe they can reverse a result."
+    },
+    {
+     "kind": "versus",
+     "title": "Henry against Liverpool",
+     "left": "All games",
+     "right": "At Anfield",
+     "rows": [
+      {
+       "label": "Games",
+       "l": 18,
+       "r": 8,
+       "win": "none"
+      },
+      {
+       "label": "Goals",
+       "l": 9,
+       "r": 2,
+       "win": "none"
+      },
+      {
+       "label": "Wins",
+       "l": 9,
+       "r": 3,
+       "win": "none"
+      },
+      {
+       "label": "Draws",
+       "l": 3,
+       "r": 1,
+       "win": "none"
+      },
+      {
+       "label": "Defeats",
+       "l": 6,
+       "r": 4,
+       "win": "none"
+      }
+     ],
+     "note": "With Arsenal, in all competitions"
+    },
+    {
+     "kind": "text",
+     "heading": "One of the two",
+     "body": "One of his two Anfield goals came in Arsenal's 3-1 FA Cup win in January 2007, the day of the Kop's six-minute Hillsborough protest."
+    },
+    {
+     "kind": "quote",
+     "text": "If you touch one Liverpool fan, you touch them all.",
+     "by": "Thierry Henry"
+    },
+    {
+     "kind": "text",
+     "heading": "Klopp got it",
+     "body": "Henry, who talks about the club with his CBS colleague Jamie Carragher, says Jurgen Klopp understood the bond between city and club early. He also names Steven Gerrard among those who embodied it."
+    },
+    {
+     "kind": "quote",
+     "text": "Anfield is different. You guys are different and will always be different. Don't ever change.",
+     "by": "Thierry Henry"
+    }
+   ]
+  },
+  {
+   "id": "t-fajardo-technical-director",
+   "type": "news",
+   "title": "Liverpool working to appoint Real Betis sporting director Manu Fajardo as new technical director - David Ornstein",
+   "link": "https://tribuna.com/en/news/2026-12-24-liverpool-working-to-appoint-real-betis-sporting-director-manu-fajardo-as-new-technical-d/",
+   "published": "2026-12-24T10:19:29Z",
+   "image": "img/t-fajardo-technical-director.webp",
+   "focus": "61% 28%",
+   "credit": "Raúl Doblado",
+   "tags": [
+    "Manu Fajardo",
+    "Julian Ward",
+    "Real Betis",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Ward's choice",
+     "body": "Liverpool are working on a deal for Real Betis sporting director Manu Fajardo to become their new technical director, David Ornstein reports. He came out on top of a search led by sporting director Julian Ward and would report to him."
+    },
+    {
+     "kind": "text",
+     "heading": "Not before summer",
+     "body": "Fajardo is committed to Betis for the January window, and in July he extended his contract there until 2030. Any move is expected after the winter market, in time for next summer."
+    },
+    {
+     "kind": "stat",
+     "value": "41",
+     "label": "Fajardo's age",
+     "note": "He joined Betis in 2023 and became sporting director in February 2024. Before that: Rayo Vallecano, Racing Santander and Levante"
+    },
+    {
+     "kind": "text",
+     "heading": "His Betis record",
+     "body": "Under Fajardo, Betis reached the 2025 Conference League final, lost to Chelsea, and qualified for this season's Champions League. They are fourth in La Liga and fifth in the Champions League table."
+    },
+    {
+     "kind": "text",
+     "heading": "A new structure",
+     "body": "Ward replaced Richard Hughes in September, Michael Edwards left FSG in July and Pedro Marques has just gone to Mallorca. Recruitment staff Mark Burchill and Craig McKee followed Hughes to Al Hilal."
+    }
+   ]
+  },
+  {
+   "id": "t-ngumoha-five-signs",
+   "type": "blog",
+   "title": "Is Rio Ngumoha really going to Bayern Munich? 5 clear signs the Liverpool wonderkid is staying put",
+   "link": "https://tribuna.com/en/blogs/is-rio-ngumoha-really-going-to-bayern-munich-5-clear-signs-t/",
+   "published": "2026-12-24T09:30:06Z",
+   "image": "img/t-ngumoha-five-signs.webp",
+   "focus": "49% 28%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Andoni Iraola",
+    "Trey Nyoni"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "1. The coach sees no problem",
+     "body": "German reports keep linking Rio Ngumoha with Bayern, but Andoni Iraola says the 18-year-old is happy, asks for videos and wants to improve. Julian Ward has flagged no issue in contract talks."
+    },
+    {
+     "kind": "quote",
+     "text": "I see Rio, honestly, in a really good place.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool fans for me are the best in the world. Anfield, there's nothing like Anfield.",
+     "by": "Rio Ngumoha, to Pro:Direct Soccer"
+    },
+    {
+     "kind": "text",
+     "heading": "2. His own words",
+     "body": "Asked about the next five years, Ngumoha talked about the Euros and the World Cup with England, and Premier League and Champions League titles. Germany did not come up."
+    },
+    {
+     "kind": "versus",
+     "title": "3. More football than last season",
+     "left": "2025-26",
+     "right": "2026-27",
+     "rows": [
+      {
+       "label": "Games",
+       "l": 25,
+       "r": 23,
+       "win": "none"
+      },
+      {
+       "label": "Starts",
+       "l": 7,
+       "r": 12,
+       "win": "r"
+      }
+     ],
+     "note": "Premier League, Champions League and League Cup. Last season's full campaign brought 790 minutes; he has already passed that before Christmas"
+    },
+    {
+     "kind": "stat",
+     "value": "1 + 4",
+     "label": "goal and assists this season",
+     "note": "Including five starts and three assists in six Champions League games"
+    },
+    {
+     "kind": "text",
+     "heading": "4. No call from Munich",
+     "body": "The Athletic's James Pearce reports that Bayern have never contacted Liverpool about Ngumoha. Even Sky Germany's Florian Plettenberg expects him to extend at Anfield."
+    },
+    {
+     "kind": "text",
+     "heading": "5. Time and a template",
+     "body": "His contract runs until summer 2028. Trey Nyoni signed a new deal until 2032 on 4 December, and Iraola expects Ngumoha to follow."
+    }
+   ]
+  },
+  {
+   "id": "t-elliott-valencia-exit",
+   "type": "news",
+   "title": "Valencia consider ending Harvey Elliott's loan early but face major obstacle - The Athletic",
+   "link": "https://tribuna.com/en/news/2026-12-24-valencia-consider-ending-harvey-elliotts-loan-early-but-face-major-obstacle-the-athletic/",
+   "published": "2026-12-24T09:19:32Z",
+   "image": "img/t-elliott-valencia-exit.webp",
+   "focus": "57% 33%",
+   "credit": "Valencia CF",
+   "tags": [
+    "Harvey Elliott",
+    "Valencia",
+    "Transfers",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Valencia want out",
+     "body": "Valencia are considering ending Harvey Elliott's season-long loan in January. They pay his wages in full and would rather spend that money on Javier Aguirre's squad."
+    },
+    {
+     "kind": "text",
+     "heading": "No break clause",
+     "body": "According to The Athletic, the deal has no break clause, so Valencia cannot cancel it without Liverpool's approval. Liverpool still expect him to stay all season and hope he plays more after the winter break."
+    },
+    {
+     "kind": "embed",
+     "heading": "Elliott asks to go",
+     "body": "Marca's Matteo Moretto reports that the player himself has now asked to leave Valencia.",
+     "url": "https://x.com/mattemoretto/status/2136032507875275011",
+     "label": "Open on X"
+    },
+    {
+     "kind": "versus",
+     "title": "Elliott at Valencia",
+     "left": "La Liga",
+     "right": "Copa del Rey",
+     "rows": [
+      {
+       "label": "Games",
+       "l": 7,
+       "r": 3,
+       "win": "none"
+      },
+      {
+       "label": "Starts",
+       "l": 0,
+       "r": 3,
+       "win": "none"
+      },
+      {
+       "label": "Goals",
+       "l": 0,
+       "r": 2,
+       "win": "none"
+      }
+     ],
+     "note": "167 minutes in La Liga, all as a substitute"
+    },
+    {
+     "kind": "text",
+     "heading": "No way back to Anfield",
+     "body": "Liverpool are unlikely to agree to an early return just to add him to Andoni Iraola's squad, where his system leaves little room. A new loan elsewhere is possible if a club covers his salary."
+    },
+    {
+     "kind": "text",
+     "heading": "Who might want him",
+     "body": "This Is Anfield, citing Spanish journalist Nacho Sanchis, reports interest from the Championship. Elliott, 23, enters the final year of his contract next summer."
+    }
+   ]
+  },
+  {
+   "id": "t-balde-loan-gap",
+   "type": "news",
+   "title": "Alejandro Balde prioritises Liverpool move in January; not interested in Man Utd - reports",
+   "link": "https://tribuna.com/en/news/2026-12-24-alejandro-balde-prioritises-liverpool-move-in-january-not-interested-in-man-utd-reports/",
+   "published": "2026-12-24T09:19:32Z",
+   "image": "img/t-balde-loan-gap.webp",
+   "focus": "49% 22%",
+   "tags": [
+    "Alejandro Balde",
+    "Transfers",
+    "Barcelona",
+    "Manchester United"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Liverpool first",
+     "body": "Alejandro Balde wants to join Liverpool in January and is not interested in Manchester United, reports say. He likes the project and the idea of playing in the Premier League."
+    },
+    {
+     "kind": "bars",
+     "title": "Balde's season at Barcelona",
+     "items": [
+      {
+       "label": "Appearances",
+       "value": 9
+      },
+      {
+       "label": "Starts",
+       "value": 2
+      },
+      {
+       "label": "Unused on bench",
+       "value": 14
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Behind three others",
+     "body": "The 23-year-old has dropped behind Joao Cancelo, Xavi Espart and Gerard Martin in the left-back pecking order."
+    },
+    {
+     "kind": "text",
+     "heading": "Loan or sale?",
+     "body": "Liverpool's interest is not advanced, and they are only exploring a loan. Barcelona would prefer a permanent transfer."
+    },
+    {
+     "kind": "text",
+     "heading": "Italy watching",
+     "body": "AC Milan, Inter, Juventus, Roma and Napoli are also monitoring Balde."
+    }
+   ]
+  },
+  {
    "id": "ext-ngumoha-steele",
    "type": "external",
    "title": "Liverpool relaxed, Bayern silent: the real state of Rio Ngumoha's future",
