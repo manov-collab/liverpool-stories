@@ -4,6 +4,276 @@
  },
  "stories": [
   {
+   "id": "ext-hull-predicted-xi",
+   "type": "external",
+   "title": "Predicted XI at Hull: Gomez in, Van Dijk a late call",
+   "published": "2026-12-24T13:04:00Z",
+   "via": "This Is Anfield",
+   "author": "Sam Millne",
+   "image": "img/ext-hull-predicted-xi.webp",
+   "focus": "40% 30%",
+   "tags": [
+    "Joe Gomez",
+    "Virgil van Dijk",
+    "Hull City",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Missing for Boxing Day",
+     "body": "Ronald Araujo is suspended, and Ryan Gravenberch, Conor Bradley and Hugo Ekitike are out. Virgil van Dijk has not been ruled out, but he was missing from training until at least Thursday."
+    },
+    {
+     "kind": "quote",
+     "text": "It's also a kind of game where you want to have Virgil and Ronald because they are very good at defending our box.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "If Van Dijk misses out",
+     "body": "Alisson; Frimpong, Jacquet, Gomez, Kerkez; Mac Allister, Nyoni; Barcola, Wirtz, Gakpo; Isak. Szoboszlai at right-back instead of Frimpong is a coin toss."
+    },
+    {
+     "kind": "text",
+     "heading": "If the captain is fit",
+     "body": "Alisson; Gomez, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Barcola, Wirtz, Gakpo; Isak. Gomez gives height at right-back, and 19-year-old Nyoni gets a rest."
+    },
+    {
+     "kind": "stat",
+     "value": "5",
+     "label": "starts in a row without a goal for Alexander Isak",
+     "note": "He is still Liverpool's top Premier League scorer with 7"
+    },
+    {
+     "kind": "text",
+     "heading": "Hull are short too",
+     "body": "Sergej Jakirovic could be without at least seven players, top scorer Oli McBurnie among them. Hull's strength, though, has been their discipline as a group."
+    }
+   ]
+  },
+  {
+   "id": "ext-ngumoha-nicol",
+   "type": "external",
+   "title": "Steve Nicol: too early for Ngumoha to jump ship to Bayern",
+   "published": "2026-12-24T13:04:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-ngumoha-nicol.webp",
+   "focus": "50% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Steve Nicol",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Another legend weighs in",
+     "body": "On ESPN FC, Liverpool great Steve Nicol was asked whether Rio Ngumoha should go to Bayern Munich, whose sporting director Max Eberl sees the 18-year-old as cover for Luis Diaz."
+    },
+    {
+     "kind": "quote",
+     "text": "It's a little early to be jumping ship, isn't it? He's still learning the game…",
+     "by": "Steve Nicol"
+    },
+    {
+     "kind": "quote",
+     "text": "If Bayern get everyone fit, is he going to be in any different position than he is at Liverpool now?",
+     "by": "Steve Nicol"
+    },
+    {
+     "kind": "text",
+     "heading": "Crowded wings in Munich",
+     "body": "Bayern have Diaz on the left and Michael Olise on the right. Olise is linked with Real Madrid and PSG, but a gap opening there is a gamble, while Ngumoha already plays plenty under Andoni Iraola."
+    },
+    {
+     "kind": "embed",
+     "heading": "Nicol on ESPN FC",
+     "body": "The debate in full, shared by ESPN Podcasts.",
+     "url": "https://x.com/espnpodcasts/status/2135866279190028382",
+     "label": "Watch on X"
+    }
+   ]
+  },
+  {
+   "id": "t-chiesa-ghost",
+   "type": "blog",
+   "title": "Federico Chiesa: how a signing becomes a ghost",
+   "link": "https://tribuna.com/en/blogs/federico-chiesa-how-a-signing-becomes-a-ghost/",
+   "published": "2026-12-24T12:50:36Z",
+   "image": "img/t-chiesa-ghost.webp",
+   "focus": "45% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Federico Chiesa",
+    "Transfers",
+    "Serie A",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The cheap part was the fee",
+     "body": "Liverpool paid Juventus an initial £10m plus £2.5m in add-ons in August 2024, a fraction of the €67m Juventus had once paid Fiorentina. The real bill is what Chiesa costs every year he stays."
+    },
+    {
+     "kind": "bars",
+     "title": "Chiesa's Premier League minutes",
+     "items": [
+      {
+       "label": "2024–25",
+       "value": 104
+      },
+      {
+       "label": "2025–26",
+       "value": 339
+      }
+     ]
+    },
+    {
+     "kind": "quote",
+     "text": "The truth is, I'm selecting Lewis Koumas in front of him.",
+     "by": "Andoni Iraola, 15 December"
+    },
+    {
+     "kind": "text",
+     "heading": "He wants out",
+     "body": "Chiesa has asked to leave in January and is ready to take a pay cut. Italy is his priority, with Lazio, Roma, Como and Napoli linked; Besiktas have also called. A Juventus return looks unlikely."
+    },
+    {
+     "kind": "bars",
+     "title": "What he costs a year, £m (estimates)",
+     "items": [
+      {
+       "label": "Wages",
+       "value": 9
+      },
+      {
+       "label": "Amortisation",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The new rules bite",
+     "body": "The Premier League now caps squad costs at 85% of revenue, measured on 1 March; UEFA's limit is 70%. Chiesa also takes up a non-homegrown squad place that Iraola would rather use."
+    },
+    {
+     "kind": "stat",
+     "value": "1.3",
+     "label": "points of Liverpool's squad cost ratio tied up in Chiesa",
+     "note": "Upper estimate. On the same model, three January signings would add about one point"
+    },
+    {
+     "kind": "text",
+     "heading": "Endo leaves for free, Chiesa doesn't",
+     "body": "Wataru Endo's deal ends on 1 July, so he simply drops off the books. Chiesa's runs to June 2028, which is why Liverpool need a buyer rather than a calendar."
+    },
+    {
+     "kind": "bars",
+     "title": "Saving versus keeping him to 2028, £m",
+     "items": [
+      {
+       "label": "Sale at £6m",
+       "value": 19
+      },
+      {
+       "label": "Mutual termination",
+       "value": 13
+      },
+      {
+       "label": "Loan to June",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Why January",
+     "body": "A loan only works for Liverpool with an obligation to buy. With 18 months left he is worth more now than in the summer, and moving him before 1 March helps the ratio when it is measured."
+    },
+    {
+     "kind": "text",
+     "heading": "How a ghost is made",
+     "body": "A contract longer than the manager's plan, a change of manager, and a younger, cheaper option. Chiesa was signed for Arne Slot's squad; Iraola chose Koumas."
+    }
+   ]
+  },
+  {
+   "id": "t-lucas-wirtz",
+   "type": "blog",
+   "title": "'He will be a key player for many years to come': Former Reds star makes bold long-term prediction about Florian Wirtz at Liverpool",
+   "link": "https://tribuna.com/en/blogs/he-will-be-a-key-player-for-many-years-to-come-former-reds-s/",
+   "published": "2026-12-24T12:09:10Z",
+   "image": "img/t-lucas-wirtz.webp",
+   "focus": "52% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Lucas Leiva",
+    "Andoni Iraola",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A former Red's verdict",
+     "body": "Lucas Leiva, a Liverpool midfielder from 2007 to 2017, told BOYLE Sports that Florian Wirtz looks far more at ease in his second season than after his June 2025 move from Leverkusen."
+    },
+    {
+     "kind": "quote",
+     "text": "He's just that player who finds the little pockets, finds the space where he can really affect the game with assists and goals.",
+     "by": "Lucas Leiva"
+    },
+    {
+     "kind": "versus",
+     "title": "Wirtz in the Premier League",
+     "left": "2025–26",
+     "right": "2026–27",
+     "rows": [
+      {
+       "label": "Games",
+       "l": 33,
+       "r": 16,
+       "win": "none"
+      },
+      {
+       "label": "Goals",
+       "l": 5,
+       "r": 3,
+       "win": "none"
+      },
+      {
+       "label": "Assists",
+       "l": 3,
+       "r": 6,
+       "win": "r"
+      }
+     ],
+     "note": "This season's numbers after 16 games"
+    },
+    {
+     "kind": "stat",
+     "value": "52",
+     "label": "chances created, the most in the Premier League",
+     "note": "Wirtz was the league's Player of the Month for November"
+    },
+    {
+     "kind": "quote",
+     "text": "For sure he is already one of the key players, but he will be for many years to come, I'm sure of that.",
+     "by": "Lucas Leiva"
+    },
+    {
+     "kind": "text",
+     "heading": "One voice of many",
+     "body": "Jurgen Klopp and Andy Robertson praised Wirtz this week too, and Andoni Iraola said he is now finding the pockets he loves. He is expected to start at Hull on Boxing Day."
+    }
+   ]
+  },
+  {
    "id": "ext-ramon-vvd",
    "type": "external",
    "title": "Opinion: Como's Jacobo Ramon is the closest thing to a Van Dijk heir",
