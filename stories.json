@@ -4,6 +4,377 @@
  },
  "stories": [
   {
+   "id": "ext-ngumoha-steele",
+   "type": "external",
+   "title": "Liverpool relaxed, Bayern silent: the real state of Rio Ngumoha's future",
+   "published": "2026-12-24T08:45:00Z",
+   "via": "Daily Mail",
+   "author": "Lewis Steele",
+   "image": "img/ext-ngumoha-steele.webp",
+   "focus": "52% 20%",
+   "tags": [
+    "Rio Ngumoha",
+    "Bayern",
+    "Transfers",
+    "Trey Nyoni"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Fans nervous, club calm",
+     "body": "Lewis Steele writes that Liverpool have not heard from Bayern Munich and do not expect to. The hierarchy have no intention of letting Ngumoha go, and his contract runs out in 18 months."
+    },
+    {
+     "kind": "text",
+     "heading": "Why fans still worry",
+     "body": "Ngumoha once left Chelsea for a better pathway, and Trent Alexander-Arnold and Ibrahima Konate both left Anfield for free. Chelsea will receive at most £6.8m for him."
+    },
+    {
+     "kind": "bars",
+     "title": "Ngumoha's minutes this season",
+     "items": [
+      {
+       "label": "Premier League",
+       "value": 439
+      },
+      {
+       "label": "Champions League",
+       "value": 398
+      },
+      {
+       "label": "League Cup",
+       "value": 230
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Uneasy over Barcola",
+     "body": "According to the report, the winger felt uneasy when £123m Bradley Barcola arrived in the summer. Sources close to him say several clubs are watching, but he is happy at Anfield."
+    },
+    {
+     "kind": "text",
+     "heading": "Managed on purpose",
+     "body": "He is not a guaranteed starter because Iraola, like Arne Slot before him, protects his body. The club still remember how injuries derailed Stefan Bajcetic."
+    },
+    {
+     "kind": "quote",
+     "text": "He has the ability to go all the way. Rio is just a top, top, top talent with a great mentality and unbelievable ability.",
+     "by": "Saul Isaksson-Hurst, his early coach at Chelsea"
+    },
+    {
+     "kind": "text",
+     "heading": "Euros calling",
+     "body": "With four England caps already, Ngumoha is wanted by Under-21 boss Lee Carsley for next summer's Euros in Albania and Serbia. Trey Nyoni, who just signed a six-year deal, may go too."
+    }
+   ]
+  },
+  {
+   "id": "ext-christmas-wishlist",
+   "type": "external",
+   "title": "Contracts, a Gomez goal and a cup run: Liverpool fans' Christmas list",
+   "published": "2026-12-24T08:45:00Z",
+   "via": "This Is Anfield",
+   "image": "img/ext-alisson-renewal.webp",
+   "focus": "50% 25%",
+   "tags": [
+    "Alisson Becker",
+    "Virgil van Dijk",
+    "Joe Gomez",
+    "Fans"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Dear Santa",
+     "body": "This Is Anfield wrote a letter to Santa on behalf of Liverpool fans. At the top: new contracts for Alisson and Virgil van Dijk, because replacing two legends would only lengthen the to-do list."
+    },
+    {
+     "kind": "text",
+     "heading": "Joe Gomez, finally",
+     "body": "The penalty against Chelsea in front of the Kop was a start, but fans want the real thing. His contract ends in the summer, so time is running out."
+    },
+    {
+     "kind": "table",
+     "title": "Longest goalless runs in Liverpool history",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Ephraim Longworth",
+       "club": "games",
+       "value": 370
+      },
+      {
+       "n": 2,
+       "name": "Jamie Carragher",
+       "club": "games",
+       "value": 305
+      }
+     ],
+     "note": "Gomez is next on the list. Carragher did go on to score five times for Liverpool."
+    },
+    {
+     "kind": "text",
+     "heading": "January and a trophy",
+     "body": "More depth in midfield and at full-back, with Lamine Camara and Alex Scott named. And a cup run, since the league looks a stretch this season."
+    },
+    {
+     "kind": "text",
+     "heading": "Barcola and the returns",
+     "body": "Bradley Barcola has the pace, now he needs to finish his chances. Fans also just want to see Conor Bradley and Hugo Ekitike back on the pitch."
+    },
+    {
+     "kind": "stat",
+     "value": "13 of 30",
+     "label": "home games Liverpool failed to win in 2026",
+     "note": "Hence the wish to make Anfield a fortress again"
+    },
+    {
+     "kind": "text",
+     "heading": "Smaller wishes",
+     "body": "More academy breakouts, perhaps a Will Wright debut. New clubs for Federico Chiesa and Wataru Endo, full-back targets for the summer and a first look at Giovanni Leoni alongside Jeremy Jacquet."
+    }
+   ]
+  },
+  {
+   "id": "ext-osorio-salah",
+   "type": "external",
+   "title": "Opinion: Dario Osorio was the Salah successor Liverpool let slip",
+   "published": "2026-12-24T08:45:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-osorio-salah.webp",
+   "focus": "58% 22%",
+   "tags": [
+    "Dario Osorio",
+    "Mohamed Salah",
+    "Crystal Palace",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Still no natural right winger",
+     "body": "Anfield Watch argues that Liverpool never truly replaced Mohamed Salah. Bradley Barcola arrived, but he is not a natural right winger."
+    },
+    {
+     "kind": "text",
+     "heading": "Late attempts",
+     "body": "Near the end of the window Liverpool tried for Yankuba Minteh and Ismaila Sarr. The column says their form this season shows neither would have been good enough."
+    },
+    {
+     "kind": "text",
+     "heading": "The one that got away",
+     "body": "Liverpool had followed Chilean winger Dario Osorio since early 2026 but judged him unproven. Crystal Palace moved first and took him on loan."
+    },
+    {
+     "kind": "stat",
+     "value": "£25m",
+     "label": "Osorio's fee as the loan turns permanent",
+     "note": "Palace reportedly asked well over £50m for Sarr"
+    },
+    {
+     "kind": "text",
+     "heading": "What he offers",
+     "body": "The 22-year-old plays mostly on the right, sometimes as a No. 10. He is quick, crosses well and scored twice in Palace's recent 2-2 draw with Sunderland."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-ngumoha-ballon",
+   "type": "news",
+   "title": "'He is not the full package': Andoni Iraola responds to Rio Ngumoha's Ballon d'Or ambition",
+   "link": "https://tribuna.com/en/news/2026-12-24-he-is-not-the-full-package-andoni-iraola-responds-to-rio-ngumohas-ballon-dor-ambition/",
+   "published": "2026-12-24T08:29:29Z",
+   "image": "img/t-iraola-ngumoha-ballon.webp",
+   "focus": "76% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Andoni Iraola",
+    "Ballon d'Or"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A big dream",
+     "body": "In a video for Pro:Direct Soccer, Rio Ngumoha named the Ballon d'Or among his long-term goals. Asked about it, Andoni Iraola was in no hurry to raise the bar for the 18-year-old."
+    },
+    {
+     "kind": "quote",
+     "text": "He is not full package and he has room to grow.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "No extra pressure",
+     "body": "Iraola said it would be unfair to load the winger with huge expectations. Liverpool have taken him through every step, and his growth should come naturally."
+    },
+    {
+     "kind": "quote",
+     "text": "The process has to be natural, he is improving as a player and we can see where he can arrive at, no?",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Happy with the attitude",
+     "body": "The head coach praised how Ngumoha takes advice from the staff and keeps trying to improve. In his words, the teenager is becoming a better player."
+    }
+   ]
+  },
+  {
+   "id": "t-klopp-guardiola-influence",
+   "type": "news",
+   "title": "'No one has changed football like him': Jurgen Klopp names Pep Guardiola most influential coach of modern era",
+   "link": "https://tribuna.com/en/news/2026-12-24-no-one-has-changed-football-like-him-jurgen-klopp-names-pep-guardiola-most-influential-co/",
+   "published": "2026-12-24T06:49:32Z",
+   "image": "img/t-klopp-guardiola-influence.webp",
+   "focus": "40% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Jurgen Klopp",
+    "Pep Guardiola",
+    "History"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The answer to Pep",
+     "body": "Pep Guardiola recently admitted that Klopp's Liverpool cost him nights of sleep. Klopp has now returned the compliment, without the insomnia."
+    },
+    {
+     "kind": "quote",
+     "text": "I didn't have any sleepless nights because of City. It was the greatest challenge, the greatest fun I could have, thinking about how to break down his team.",
+     "by": "Jurgen Klopp"
+    },
+    {
+     "kind": "versus",
+     "title": "The rivalry in years",
+     "left": "Klopp",
+     "right": "Guardiola",
+     "rows": [
+      {
+       "label": "Started in England",
+       "l": "2015",
+       "r": "2016",
+       "win": "none"
+      },
+      {
+       "label": "Left",
+       "l": "2024",
+       "r": "2026",
+       "win": "none"
+      }
+     ],
+     "note": "Klopp at Liverpool, Guardiola at Manchester City"
+    },
+    {
+     "kind": "text",
+     "heading": "2020",
+     "body": "Their title races defined an era. Liverpool broke City's run of consecutive titles in 2020 and won the league for the first time in 30 years."
+    },
+    {
+     "kind": "quote",
+     "text": "Since I've been a coach, there hasn't been anyone who has changed the game like him.",
+     "by": "Jurgen Klopp"
+    },
+    {
+     "kind": "text",
+     "heading": "A meeting ahead",
+     "body": "Klopp also mentioned a planned meeting with Guardiola and said he loved both watching and playing against his teams."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-halfway",
+   "type": "news",
+   "title": "'We still have the chance to add more points': Iraola sets Liverpool target before Premier League halfway point",
+   "link": "https://tribuna.com/en/news/2026-12-24-we-still-have-the-chance-to-add-more-points-iraola-sets-liverpool-target-before-premier-l/",
+   "published": "2026-12-24T06:38:55Z",
+   "image": "img/t-iraola-halfway.webp",
+   "focus": "50% 40%",
+   "credit": "Getty Images",
+   "tags": [
+    "Andoni Iraola",
+    "Premier League",
+    "Hull City"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The first checkpoint",
+     "body": "For Andoni Iraola, the halfway mark is the first fair reading of the table, because by then everyone has played everyone. Liverpool have three league games left to get there."
+    },
+    {
+     "kind": "bars",
+     "title": "Points after 16 games",
+     "items": [
+      {
+       "label": "Arsenal",
+       "value": 37
+      },
+      {
+       "label": "Man City",
+       "value": 31
+      },
+      {
+       "label": "Brighton",
+       "value": 30
+      },
+      {
+       "label": "Liverpool",
+       "value": 29
+      }
+     ]
+    },
+    {
+     "kind": "quote",
+     "text": "We still have the chance to add more points and we need to in these three games.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "grid",
+     "title": "Road to the halfway point",
+     "cols": [
+      {
+       "h": "26 Dec",
+       "s": "Sat"
+      },
+      {
+       "h": "30 Dec",
+       "s": "Wed"
+      },
+      {
+       "h": "2 Jan",
+       "s": "Sat"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Opponent",
+       "v": [
+        "Hull",
+        "Villa",
+        "Coventry"
+       ]
+      },
+      {
+       "label": "Venue",
+       "v": [
+        "Away",
+        "Away",
+        "Home"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "quote",
+     "text": "We need to go to difficult places and get the points.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
    "id": "ext-ganiou-gomez",
    "type": "external",
    "title": "Report: Liverpool line up Lens defender Ganiou to replace Joe Gomez",
