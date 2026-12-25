@@ -4,6 +4,276 @@
  },
  "stories": [
   {
+   "id": "ext-saunders-trent",
+   "type": "external",
+   "title": "Saunders' one January signing: Trent Alexander-Arnold",
+   "published": "2026-12-25T07:16:00Z",
+   "via": "Empire of the Kop",
+   "author": "Farrell Keeling",
+   "image": "img/ext-saunders-trent.webp",
+   "focus": "38% 30%",
+   "tags": [
+    "Trent Alexander-Arnold",
+    "Dean Saunders",
+    "Transfers",
+    "Ronald Araujo"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A controversial pick",
+     "body": "Asked on talkSPORT to name the one player Liverpool should sign in January, former Reds striker Dean Saunders chose Trent Alexander-Arnold, and admitted it would divide fans."
+    },
+    {
+     "kind": "quote",
+     "text": "The team would be miles better with him in it. But controversial because some people won’t accept him back.",
+     "by": "Dean Saunders, talkSPORT"
+    },
+    {
+     "kind": "embed",
+     "heading": "Saunders on air",
+     "body": "The clip from talkSPORT.",
+     "url": "https://x.com/talkSPORT/status/2136054287667274215",
+     "label": "Open on X"
+    },
+    {
+     "kind": "stat",
+     "value": "585",
+     "label": "minutes for Alexander-Arnold at Real Madrid this season",
+     "note": "In all competitions under Jose Mourinho. Madrid paid £8.5m in 2025 to end his Liverpool contract early"
+    },
+    {
+     "kind": "text",
+     "heading": "Not the urgent spot",
+     "body": "Right-back is hardly Liverpool's biggest problem: Ronald Araujo has impressed on loan from Barcelona, while Milos Kerkez draws criticism on the other flank."
+    },
+    {
+     "kind": "text",
+     "heading": "A summer question",
+     "body": "Liverpool can buy Araujo, but his permanent stay is far from certain, and Conor Bradley's injury record could push them into the right-back market. Other clubs will be watching Alexander-Arnold's situation in Madrid too."
+    }
+   ]
+  },
+  {
+   "id": "ext-wirtz-pleased",
+   "type": "external",
+   "title": "Wirtz 'very pleased': the chemistry up front is still growing",
+   "published": "2026-12-25T07:16:00Z",
+   "via": "Anfield Index",
+   "author": "Ryan Anderson",
+   "image": "img/ext-wirtz-pleased.webp",
+   "focus": "49% 22%",
+   "credit": "IMAGO",
+   "tags": [
+    "Florian Wirtz",
+    "Hull City",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "Now I’m really happy that I can bring my football on the pitch, create chances for my teammates and also get my assists and goals.",
+     "by": "Florian Wirtz, to liverpoolfc.com"
+    },
+    {
+     "kind": "versus",
+     "title": "Wirtz this season",
+     "left": "All comps",
+     "right": "Premier League",
+     "rows": [
+      {
+       "label": "Games",
+       "l": 24,
+       "r": 16,
+       "win": "none"
+      },
+      {
+       "label": "Goals",
+       "l": 6,
+       "r": 3,
+       "win": "none"
+      },
+      {
+       "label": "Assists",
+       "l": 8,
+       "r": 6,
+       "win": "none"
+      }
+     ],
+     "note": "November's Premier League Player of the Month"
+    },
+    {
+     "kind": "stat",
+     "value": "52",
+     "label": "chances created in 16 Premier League games",
+     "note": "More than anyone else in the league"
+    },
+    {
+     "kind": "quote",
+     "text": "I think the understanding is really good. It’s improving every game.",
+     "by": "Florian Wirtz"
+    },
+    {
+     "kind": "text",
+     "heading": "Rotation is no problem",
+     "body": "Iraola still changes the wingers and strikers, but Wirtz says the chemistry up front is very good, and Liverpool could have scored even more in some games."
+    },
+    {
+     "kind": "text",
+     "heading": "Hull's home record",
+     "body": "Ninth-placed Hull are still unbeaten at home in the Premier League. Wirtz called it a big challenge and a good one, and hopes Liverpool can hand them their first home defeat on Boxing Day."
+    }
+   ]
+  },
+  {
+   "id": "ext-fajardo-romano",
+   "type": "external",
+   "title": "Romano: 'here we go soon' for Manu Fajardo at Liverpool",
+   "published": "2026-12-25T07:16:00Z",
+   "via": "Anfield Watch",
+   "author": "Bence Bocsak",
+   "image": "img/t-fajardo-technical-director.webp",
+   "focus": "61% 28%",
+   "credit": "Raúl Doblado",
+   "tags": [
+    "Manu Fajardo",
+    "Julian Ward",
+    "Fabrizio Romano",
+    "Real Betis"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Almost done",
+     "body": "Fabrizio Romano says Liverpool's agreement to bring in Real Betis sporting director Manu Fajardo is imminent. In his words, it is a 'here we go soon'."
+    },
+    {
+     "kind": "embed",
+     "heading": "Romano's update",
+     "body": "He gave the news on his YouTube channel.",
+     "url": "https://www.youtube.com/watch?v=JLpRk8nAEAs",
+     "label": "Watch on YouTube"
+    },
+    {
+     "kind": "text",
+     "heading": "An Iraola connection",
+     "body": "Fajardo is highly rated in Spain for his work at Betis. Earlier in his career he worked with Andoni Iraola at Rayo Vallecano."
+    },
+    {
+     "kind": "text",
+     "heading": "Marques' successor",
+     "body": "He would replace Pedro Marques, who has left for Mallorca, though in a somewhat different role, working under sporting director Julian Ward."
+    },
+    {
+     "kind": "text",
+     "heading": "Timing",
+     "body": "David Ornstein reported earlier that Fajardo is committed to Betis through the January window, so his move is expected after the winter market."
+    }
+   ]
+  },
+  {
+   "id": "t-vvd-romano-barcelona",
+   "type": "news",
+   "title": "Fabrizio Romano rules out winter Barcelona move for Virgil van Dijk as Liverpool captain eyes top-level European future: 'Virgil van Dijk is Liverpool'",
+   "link": "https://tribuna.com/en/news/2026-12-25-fabrizio-romano-rules-out-winter-barcelona-move-for-virgil-van-dijk-as-liverpool-captain/",
+   "published": "2026-12-25T06:52:57Z",
+   "image": "img/t-vvd-romano-barcelona.webp",
+   "focus": "48% 26%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Virgil van Dijk",
+    "Barcelona",
+    "Fabrizio Romano",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Not this winter",
+     "body": "Fabrizio Romano says a January move to Barcelona is definitely off for Virgil van Dijk. He is not aware of any contact between the Catalan club and Liverpool's captain."
+    },
+    {
+     "kind": "quote",
+     "text": "Virgil is the captain, the face of Liverpool’s project. Virgil van Dijk is Liverpool.",
+     "by": "Fabrizio Romano"
+    },
+    {
+     "kind": "text",
+     "heading": "Only the top level",
+     "body": "According to Romano, Van Dijk still sees himself among Europe's elite. A mid-table side, MLS or the Middle East are not on his mind: his future, wherever it is, lies in Europe."
+    },
+    {
+     "kind": "text",
+     "heading": "A joint decision",
+     "body": "Whether he signs a new deal or leaves at the end of the season will be settled together with the club over the coming months. Romano does not expect it now, and probably not in January either."
+    },
+    {
+     "kind": "text",
+     "heading": "Milan were turned away",
+     "body": "Last summer AC Milan owner Gerry Cardinale saw Van Dijk as the ideal signing, but it never reached talks because the defender wanted to stay. After Mohamed Salah and Andy Robertson left, Liverpool were not ready to lose another leader."
+    },
+    {
+     "kind": "stat",
+     "value": "2027",
+     "label": "summer when Van Dijk's contract runs out",
+     "note": "He is 35 and has 20 appearances this season, without a goal or an assist"
+    }
+   ]
+  },
+  {
+   "id": "t-ngumoha-nyoni",
+   "type": "news",
+   "title": "'My closest boy': Rio Ngumoha opens up on Trey Nyoni friendship",
+   "link": "https://tribuna.com/en/news/2026-12-24-my-closest-boy-rio-ngumoha-opens-up-on-trey-nyoni-friendship/",
+   "published": "2026-12-24T22:10:50Z",
+   "image": "img/t-ngumoha-five-years.webp",
+   "focus": "51% 30%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Rio Ngumoha",
+    "Trey Nyoni",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "Trey’s my boy. My closest boy in the team.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "text",
+     "heading": "The same road",
+     "body": "Ngumoha says the two have travelled the same path through the academy. Now he watches his friend play more often and show people what he can do."
+    },
+    {
+     "kind": "text",
+     "heading": "A later breakthrough",
+     "body": "Nyoni is a year older but took longer to establish himself in the first team. Under Andoni Iraola he has arguably become Liverpool's best midfielder."
+    },
+    {
+     "kind": "versus",
+     "title": "Two academy graduates",
+     "left": "Ngumoha",
+     "right": "Nyoni",
+     "rows": [
+      {
+       "label": "Age",
+       "l": 18,
+       "r": 19,
+       "win": "none"
+      },
+      {
+       "label": "PL apps",
+       "l": 14,
+       "r": 14,
+       "win": "none"
+      }
+     ],
+     "note": "Premier League appearances this season"
+    }
+   ]
+  },
+  {
    "id": "ext-hull-predicted-xi",
    "type": "external",
    "title": "Predicted XI at Hull: Gomez in, Van Dijk a late call",
