@@ -4,6 +4,147 @@
  },
  "stories": [
   {
+   "id": "ext-gravenberch-13",
+   "type": "external",
+   "title": "Gravenberch out for 13 games: a 'day-to-day' injury becomes a major concern",
+   "published": "2026-12-30T21:03:00Z",
+   "via": "Empire of the Kop, Liverpool Echo",
+   "image": "img/ext-gravenberch-13.webp",
+   "focus": "51% 20%",
+   "credit": "Michael Regan / Getty Images",
+   "tags": [
+    "Ryan Gravenberch",
+    "Injuries",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Nine weeks and counting",
+     "body": "Ryan Gravenberch last played in the League Cup win over Chelsea. Andoni Iraola first described his heel injury as a day-to-day matter, but he was missing again at Villa Park."
+    },
+    {
+     "kind": "stat",
+     "value": "13",
+     "label": "games missed in a row",
+     "note": "Seven league appearances this season, none since October"
+    },
+    {
+     "kind": "quote",
+     "text": "Iraola’s updates over what is now nearly two months have been consistent but vague.",
+     "by": "Paul Gorst, Liverpool Echo"
+    },
+    {
+     "kind": "quote",
+     "text": "He’s been absent for the busiest part of the season, when he was needed most. I can understand the worry over this problem now.",
+     "by": "Paul Gorst, Liverpool Echo"
+    },
+    {
+     "kind": "text",
+     "heading": "No date from Iraola",
+     "body": "After the draw at Hull, the head coach was asked about Gravenberch and Virgil van Dijk. He suggested the midfielder was the less likely of the two to be back soon."
+    },
+    {
+     "kind": "stat",
+     "value": "14+",
+     "label": "Liverpool games in January and February",
+     "note": "With Wataru Endo also injured, much of the midfield load falls on Trey Nyoni and the other regulars"
+    }
+   ]
+  },
+  {
+   "id": "t-villa-two-goals",
+   "type": "blog",
+   "title": "Aston Villa strike twice in five minutes to put Liverpool under pressure with 2-0 lead in first half",
+   "link": "https://tribuna.com/en/blogs/aston-villa-score-twice-in-five-minutes-to-take-20-lead-over/",
+   "published": "2026-12-30T21:01:46Z",
+   "image": "https://pictures.tribuna.com/image/9d1fa074-7a9e-470c-869f-b4694b4c7253?width=1080&quality=70",
+   "focus": "48% 50%",
+   "tags": [
+    "Alexis Mac Allister",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Five minutes, two goals",
+     "body": "Liverpool fell two behind at Villa Park before the half-hour. A corner and a penalty did the damage."
+    },
+    {
+     "kind": "stat",
+     "value": "21'",
+     "label": "Pau Torres, 1-0",
+     "note": "Taylor Harwood-Bellis flicked on a corner and Torres finished at the far post, with no Liverpool defender reacting"
+    },
+    {
+     "kind": "text",
+     "heading": "Then the penalty",
+     "body": "Johan Manzambi dribbled past Florian Wirtz and went down under Alexis Mac Allister's challenge in the box. Referee Andy Madley pointed to the spot, and the Argentine was not happy about it."
+    },
+    {
+     "kind": "stat",
+     "value": "26'",
+     "label": "John McGinn, 2-0",
+     "note": "Alisson went the right way but could not reach the ball"
+    },
+    {
+     "kind": "text",
+     "heading": "Rattled in midfield",
+     "body": "The second goal shook Liverpool. Mistakes followed in the middle of the pitch as Villa pressed higher and kept creating danger."
+    },
+    {
+     "kind": "stat",
+     "value": "40'",
+     "label": "Tyrone Mings sent off",
+     "note": "Liverpool get a way back in: Villa are down to ten men before the break"
+    }
+   ]
+  },
+  {
+   "id": "t-mac-allister-contract",
+   "type": "news",
+   "title": "\"I will thank you for the time we have spent together\" - Alexis Mac Allister sends message to Liverpool over contract uncertainty",
+   "link": "https://tribuna.com/en/news/2026-12-30-i-will-thank-you-for-the-time-we-have-spent-together-alexis-mac-allister-sends-message-to/",
+   "published": "2026-12-30T20:31:56Z",
+   "image": "https://pictures.tribuna.com/image/62453310-3866-451b-840e-8ab01e7aba51?width=1080&quality=70",
+   "focus": "44% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Alexis Mac Allister",
+    "Contracts",
+    "Argentina"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Up to the club",
+     "body": "Alexis Mac Allister says he would accept it if Liverpool chose not to offer him a new contract. His long-term future at Anfield is still unresolved."
+    },
+    {
+     "kind": "quote",
+     "text": "If Liverpool decides to renew my contract, that would be great.",
+     "by": "Alexis Mac Allister, to DSports"
+    },
+    {
+     "kind": "quote",
+     "text": "But if you decide not to, I will thank you for the time we have spent together and I will keep fighting to compete and win.",
+     "by": "Alexis Mac Allister, to DSports"
+    },
+    {
+     "kind": "stat",
+     "value": "2028",
+     "label": "the year his current deal runs out",
+     "note": "Talks over his future remain unresolved"
+    },
+    {
+     "kind": "text",
+     "heading": "Focus on the pitch",
+     "body": "The midfielder says he understands his situation. For now his attention is on playing better and helping the team compete."
+    }
+   ]
+  },
+  {
    "id": "ext-munoz-ill",
    "type": "external",
    "title": "Munoz waited at the hotel, then missed Villa with a temperature",
