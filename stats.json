@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:40:10Z",
+ "updated": "2026-12-30T22:02:25Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T16:40:10Z"
+   "published": "2026-12-30T22:02:25Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T16:40:10Z"
+   "published": "2026-12-30T22:02:25Z"
   },
   {
    "id": "stats-table",
@@ -228,7 +228,7 @@
      "kind": "stat",
      "value": "5",
      "label": "Liverpool in the Premier League table",
-     "note": "30 points from 17 games, 8 behind Arsenal"
+     "note": "30 points from 17 games, 11 behind Arsenal"
     },
     {
      "kind": "standings",
@@ -243,13 +243,13 @@
        "n": 1,
        "team": "Arsenal",
        "v": [
-        "17",
-        "+14",
-        "38"
+        "18",
+        "+15",
+        "41"
        ],
        "hl": false,
        "z": 1,
-       "gf": "29"
+       "gf": "31"
       },
       {
        "n": 2,
@@ -301,6 +301,18 @@
       },
       {
        "n": 6,
+       "team": "Brentford",
+       "v": [
+        "18",
+        "+14",
+        "29"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "32"
+      },
+      {
+       "n": 7,
        "team": "Aston Villa",
        "v": [
         "17",
@@ -310,18 +322,6 @@
        "hl": false,
        "z": 0,
        "gf": "31"
-      },
-      {
-       "n": 7,
-       "team": "Brentford",
-       "v": [
-        "17",
-        "+12",
-        "26"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "29"
       },
       {
        "n": 8,
@@ -339,25 +339,25 @@
        "n": 9,
        "team": "Newcastle",
        "v": [
-        "17",
+        "18",
         "+3",
-        "25"
+        "26"
        ],
        "hl": false,
        "z": 0,
-       "gf": "26"
+       "gf": "28"
       },
       {
        "n": 10,
-       "team": "Hull",
+       "team": "Bournemouth",
        "v": [
         "18",
         "+1",
-        "25"
+        "26"
        ],
        "hl": false,
        "z": 0,
-       "gf": "23"
+       "gf": "24"
       }
      ],
      "legend": [
@@ -377,6 +377,18 @@
      "rows": [
       {
        "n": 11,
+       "team": "Hull",
+       "v": [
+        "18",
+        "+1",
+        "25"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "23"
+      },
+      {
+       "n": 12,
        "team": "Spurs",
        "v": [
         "18",
@@ -388,19 +400,19 @@
        "gf": "19"
       },
       {
-       "n": 12,
-       "team": "Bournemouth",
+       "n": 13,
+       "team": "Nottm Forest",
        "v": [
-        "17",
-        "-1",
-        "23"
+        "18",
+        "-6",
+        "19"
        ],
        "hl": false,
        "z": 0,
-       "gf": "22"
+       "gf": "19"
       },
       {
-       "n": 13,
+       "n": 14,
        "team": "Everton",
        "v": [
         "18",
@@ -412,23 +424,23 @@
        "gf": "18"
       },
       {
-       "n": 14,
-       "team": "Nottm Forest",
+       "n": 15,
+       "team": "Man Utd",
        "v": [
-        "17",
-        "-6",
-        "18"
+        "18",
+        "-10",
+        "17"
        ],
        "hl": false,
        "z": 0,
-       "gf": "17"
+       "gf": "25"
       },
       {
-       "n": 15,
+       "n": 16,
        "team": "Sunderland",
        "v": [
-        "17",
-        "-9",
+        "18",
+        "-11",
         "17"
        ],
        "hl": false,
@@ -436,55 +448,31 @@
        "gf": "16"
       },
       {
-       "n": 16,
+       "n": 17,
        "team": "Coventry",
        "v": [
-        "17",
-        "-19",
+        "18",
+        "-21",
         "16"
        ],
        "hl": false,
        "z": 0,
-       "gf": "18"
-      },
-      {
-       "n": 17,
-       "team": "Man Utd",
-       "v": [
-        "17",
-        "-12",
-        "14"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "23"
+       "gf": "19"
       },
       {
        "n": 18,
        "team": "Fulham",
        "v": [
-        "17",
-        "-12",
+        "18",
+        "-13",
         "13"
        ],
        "hl": false,
        "z": 3,
-       "gf": "15"
+       "gf": "16"
       },
       {
        "n": 19,
-       "team": "C Palace",
-       "v": [
-        "17",
-        "-16",
-        "13"
-       ],
-       "hl": false,
-       "z": 3,
-       "gf": "23"
-      },
-      {
-       "n": 20,
        "team": "Ipswich",
        "v": [
         "17",
@@ -494,6 +482,18 @@
        "hl": false,
        "z": 3,
        "gf": "18"
+      },
+      {
+       "n": 20,
+       "team": "C Palace",
+       "v": [
+        "18",
+        "-18",
+        "13"
+       ],
+       "hl": false,
+       "z": 3,
+       "gf": "23"
       }
      ],
      "legend": [
@@ -639,7 +639,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T16:40:10Z"
+   "published": "2026-12-30T22:02:25Z"
   },
   {
    "id": "stats-ucl",
@@ -1273,7 +1273,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T16:40:10Z"
+   "published": "2026-12-30T22:02:25Z"
   },
   {
    "id": "stats-squad",
@@ -1569,7 +1569,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T16:40:10Z"
+   "published": "2026-12-30T22:02:25Z"
   }
  ]
 }

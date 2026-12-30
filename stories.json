@@ -4,6 +4,257 @@
  },
  "stories": [
   {
+   "id": "ext-mings-var",
+   "type": "external",
+   "title": "'Straight leg, serious foul play': how VAR turned Mings' yellow into a red",
+   "published": "2026-12-30T22:04:00Z",
+   "via": "Empire of the Kop, Premier League Match Centre",
+   "image": "img/ext-mings-var.webp",
+   "focus": "60% 35%",
+   "tags": [
+    "Alexis Mac Allister",
+    "VAR",
+    "Aston Villa",
+    "Cody Gakpo"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The decision, explained",
+     "body": "The Premier League has published the reasoning behind Tyrone Mings' dismissal at Villa Park. Referee Andy Madley first showed a yellow for the foul on Alexis Mac Allister, then went to the monitor."
+    },
+    {
+     "kind": "quote",
+     "text": "On the shin, with studs. Straight leg, serious foul play.",
+     "by": "VAR, via the Premier League Match Centre"
+    },
+    {
+     "kind": "quote",
+     "text": "After review, Aston Villa No.5 commits a serious foul play challenge, with excessive force and studs into his opponent’s ankle.",
+     "by": "Andy Madley, to the crowd at Villa Park"
+    },
+    {
+     "kind": "embed",
+     "heading": "The official wording",
+     "body": "The Premier League Match Centre on the overturned yellow card.",
+     "url": "https://x.com/PLMatchCentre/status/2138380593347916050",
+     "label": "Open on X"
+    },
+    {
+     "kind": "embed",
+     "heading": "The challenge",
+     "body": "Sky Sports' clip of the tackle on Mac Allister.",
+     "url": "https://x.com/SkySportsPL/status/2138379854529606042",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool remember Mings",
+     "body": "In May 2023 at Anfield he caught Cody Gakpo in the stomach with a high boot that left visible marks. He was not sent off that day."
+    }
+   ]
+  },
+  {
+   "id": "ext-mac-allister-lazy-leg",
+   "type": "external",
+   "title": "'A lazy leg, really': Alan Smith on Mac Allister's penalty at Villa",
+   "published": "2026-12-30T22:04:00Z",
+   "via": "Empire of the Kop, Sky Sports",
+   "image": "img/ext-mac-allister-lazy-leg.webp",
+   "focus": "51% 20%",
+   "credit": "Shaun Botterill / Getty Images",
+   "tags": [
+    "Alexis Mac Allister",
+    "Alan Smith",
+    "Aston Villa",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The second goal",
+     "body": "Liverpool were already a goal down when Alexis Mac Allister was penalised for a foul on Johan Manzambi in the box. John McGinn scored from the spot to make it 2-0."
+    },
+    {
+     "kind": "quote",
+     "text": "What a few minutes for Villa! Mac Allister dangled out a leg – a lazy leg, really.",
+     "by": "Alan Smith, Sky Sports co-commentator"
+    },
+    {
+     "kind": "text",
+     "heading": "Mac Allister disagreed",
+     "body": "He protested strongly to referee Andy Madley. VAR checked the incident and the on-field decision stood."
+    },
+    {
+     "kind": "text",
+     "heading": "Soft, but avoidable",
+     "body": "Empire of the Kop felt Manzambi was already going down a split second before the contact. It still called the challenge careless, and an unnecessary risk for a player of Mac Allister's experience."
+    }
+   ]
+  },
+  {
+   "id": "t-jackson-frimpong",
+   "type": "blog",
+   "title": "Caught on camera: Nicolas Jackson grabs Jeremie Frimpong by the neck after Mings' red card - VAR take no action",
+   "link": "https://tribuna.com/en/blogs/caught-on-camera-nicolas-jackson-grabs-jeremie-frimpong-by-t/",
+   "published": "2026-12-30T21:52:15Z",
+   "image": "img/t-jackson-frimpong.webp",
+   "focus": "48% 35%",
+   "tags": [
+    "Jeremie Frimpong",
+    "Aston Villa",
+    "Premier League",
+    "VAR"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A hand to the neck",
+     "body": "Nicolas Jackson appeared to put his hand around Jeremie Frimpong's neck during a confrontation at Villa Park. Cameras caught the moment."
+    },
+    {
+     "kind": "text",
+     "heading": "How it started",
+     "body": "Tyrone Mings had just been sent off for his challenge on Alexis Mac Allister. Players from both teams gathered at the scene and tempers rose quickly."
+    },
+    {
+     "kind": "stat",
+     "value": "0",
+     "label": "cards for Jackson over the incident",
+     "note": "Neither the referee nor VAR stepped in"
+    },
+    {
+     "kind": "text",
+     "heading": "What it could have meant",
+     "body": "A second red card would have left Villa with nine men before half-time. Instead the striker stayed on, and Trey Nyoni pulled a goal back for Liverpool just before the break."
+    }
+   ]
+  },
+  {
+   "id": "t-nyoni-villa-goal",
+   "type": "blog",
+   "title": "Trey Nyoni scores debut Premier League goal after brilliant solo run as Liverpool pull one back to make it 2-1 vs Aston Villa",
+   "link": "https://tribuna.com/en/blogs/trey-nyoni-scores-debut-premier-league-goal-after-brilliant/",
+   "published": "2026-12-30T21:32:31Z",
+   "image": "img/ext-aldridge-nyoni.webp",
+   "focus": "36% 15%",
+   "tags": [
+    "Trey Nyoni",
+    "Aston Villa",
+    "Premier League",
+    "Florian Wirtz"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "45+8'",
+     "label": "Trey Nyoni, 2-1",
+     "note": "His first Premier League goal, deep into first-half stoppage time"
+    },
+    {
+     "kind": "text",
+     "heading": "All his own work",
+     "body": "Nyoni took the ball from Florian Wirtz around 25 yards out and drove at the box. Quick feet took him past two Villa defenders, and his low, hard shot beat Zion Suzuki at the near post."
+    },
+    {
+     "kind": "text",
+     "heading": "From trouble to a chance",
+     "body": "Liverpool were 2-0 down and struggling until Tyrone Mings was sent off in the 40th minute. Dominik Szoboszlai then hit the bar from a free-kick before Nyoni struck."
+    },
+    {
+     "kind": "versus",
+     "title": "At half-time",
+     "left": "Aston Villa",
+     "right": "Liverpool",
+     "rows": [
+      {
+       "label": "Goals",
+       "l": 2,
+       "r": 1,
+       "win": "l"
+      },
+      {
+       "label": "Players on the pitch",
+       "l": 10,
+       "r": 11,
+       "win": "r"
+      }
+     ],
+     "note": "Unai Emery's side went into the second half a man down."
+    }
+   ]
+  },
+  {
+   "id": "t-szoboszlai-crossbar",
+   "type": "blog",
+   "title": "Dominik Szoboszlai comes inches away from pulling one back for Liverpool with brilliant free-kick",
+   "link": "https://tribuna.com/en/blogs/szoboszlai-comes-inches-away-from-pulling-one-back-for-liver/",
+   "published": "2026-12-30T21:22:26Z",
+   "image": "img/ext-szoboszlai-guardian.webp",
+   "focus": "48% 30%",
+   "credit": "Dan Istitene/Getty Images",
+   "tags": [
+    "Dominik Szoboszlai",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Off the crossbar",
+     "body": "Dominik Szoboszlai came within inches of getting Liverpool back into the game at Villa Park. His free-kick cleared the Aston Villa wall and smacked against the bar."
+    },
+    {
+     "kind": "text",
+     "heading": "Where it came from",
+     "body": "The free-kick followed Tyrone Mings' foul on Alexis Mac Allister just outside the area, the challenge that got the defender sent off."
+    },
+    {
+     "kind": "text",
+     "heading": "Not quite enough dip",
+     "body": "The strike was hard and well placed, but the ball did not drop in time. It bounced away and Villa kept their 2-0 lead, for the moment."
+    }
+   ]
+  },
+  {
+   "id": "t-mings-red",
+   "type": "blog",
+   "title": "Aston Villa defender Tyrone Mings sees red for dangerous tackle on Mac Allister as Liverpool handed lifeline after going 2-0 down",
+   "link": "https://tribuna.com/en/blogs/aston-villa-defender-tyrone-mings-sees-red-for-dangerous-tac/",
+   "published": "2026-12-30T21:12:06Z",
+   "image": "img/t-mings-red.webp",
+   "focus": "34% 40%",
+   "tags": [
+    "Alexis Mac Allister",
+    "Aston Villa",
+    "VAR",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Villa down to ten",
+     "body": "Tyrone Mings was sent off before half-time for a high tackle on Alexis Mac Allister, just outside the penalty area. Aston Villa were leading 2-0."
+    },
+    {
+     "kind": "text",
+     "heading": "Yellow, then red",
+     "body": "The centre-back was only booked at first. After a VAR review the referee changed it to a red card, judging the challenge serious foul play with excessive force."
+    },
+    {
+     "kind": "stat",
+     "value": "3",
+     "label": "red cards in Mings' career",
+     "note": "This is his first in six years"
+    },
+    {
+     "kind": "text",
+     "heading": "A way back in",
+     "body": "Liverpool had looked in trouble after conceding twice. The sending-off gave Andoni Iraola's side an extra man for the rest of the match."
+    }
+   ]
+  },
+  {
    "id": "ext-gravenberch-13",
    "type": "external",
    "title": "Gravenberch out for 13 games: a 'day-to-day' injury becomes a major concern",
