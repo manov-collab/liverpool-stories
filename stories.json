@@ -103,6 +103,137 @@
    ]
   },
   {
+   "id": "t-villa-park-record",
+   "type": "blog",
+   "title": "Liverpool have impressive record against Aston Villa - but one recent trend could worry Andoni Iraola ahead of Premier League clash",
+   "link": "https://tribuna.com/en/blogs/liverpool-have-impressive-record-against-aston-villa-but-one/",
+   "published": "2026-12-30T17:23:42Z",
+   "image": "https://pictures.tribuna.com/image/19113083-d461-436a-9a02-adca997e0990?width=1080&quality=70",
+   "focus": "63% 25%",
+   "credit": "Premier League",
+   "tags": [
+    "Andoni Iraola",
+    "Aston Villa",
+    "Premier League",
+    "Stats"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "16",
+     "label": "Premier League wins at Villa Park",
+     "note": "Liverpool have not won as many at any other away ground"
+    },
+    {
+     "kind": "table",
+     "title": "Favourite league opponents",
+     "rows": [
+      {
+       "n": "",
+       "name": "League wins",
+       "club": "Most against any club",
+       "value": "96",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "League points",
+       "club": "Most against any club",
+       "value": "331",
+       "hl": true
+      }
+     ],
+     "note": "All league meetings with Villa, counting three points for a win throughout."
+    },
+    {
+     "kind": "stat",
+     "value": "9",
+     "label": "straight Premier League visits to Villa with at least two Liverpool goals",
+     "note": "And 11 of the last 12"
+    },
+    {
+     "kind": "text",
+     "heading": "The trend to break",
+     "body": "Goals have not been enough lately. Liverpool are without a win in their last three league trips to Villa Park, their longest such run there since a 10-game wait between 1984 and 1995."
+    },
+    {
+     "kind": "versus",
+     "title": "Before kick-off",
+     "left": "Liverpool",
+     "right": "Aston Villa",
+     "rows": [
+      {
+       "label": "Position",
+       "l": "5th",
+       "r": "6th",
+       "win": "l"
+      },
+      {
+       "label": "Points",
+       "l": 30,
+       "r": 28,
+       "win": "l"
+      },
+      {
+       "label": "Played",
+       "l": 17,
+       "r": 17
+      }
+     ],
+     "note": "Leeds are fourth on 30 points after beating Hull 5-0, with a game more played."
+    }
+   ]
+  },
+  {
+   "id": "t-alisson-villa",
+   "type": "news",
+   "title": "'We try to play what the game demands without losing our main strengths and our style of playing that Iraola wants': Alisson",
+   "link": "https://tribuna.com/en/news/2026-12-30-we-try-to-play-what-the-game-demands-without-losing-our-main-strengths-and-our-style-of-p/",
+   "published": "2026-12-30T17:03:22Z",
+   "image": "img/ext-alisson-renewal.webp",
+   "focus": "50% 20%",
+   "credit": "Timmy96 / Wikimedia Commons",
+   "tags": [
+    "Alisson Becker",
+    "Andoni Iraola",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "No fear at Villa Park",
+     "body": "Alisson Becker says Liverpool go to Aston Villa for all three points, and will not change their approach because of who is on the other side."
+    },
+    {
+     "kind": "quote",
+     "text": "We don't go to any place afraid to play.",
+     "by": "Alisson Becker"
+    },
+    {
+     "kind": "stat",
+     "value": "13",
+     "label": "Premier League games unbeaten for Aston Villa",
+     "note": "The run Liverpool have to end to win there"
+    },
+    {
+     "kind": "quote",
+     "text": "We trust in our qualities and respect a lot our opponents, mainly when we play away from home.",
+     "by": "Alisson Becker"
+    },
+    {
+     "kind": "text",
+     "heading": "Style first",
+     "body": "The goalkeeper wants Liverpool to read what each game asks of them while keeping to the football Andoni Iraola wants. Away from home, he adds, that takes a little extra."
+    },
+    {
+     "kind": "quote",
+     "text": "We will be preparing with the aim to win, as that's what Liverpool always do.",
+     "by": "Alisson Becker"
+    }
+   ]
+  },
+  {
    "id": "ext-villa-predicted-xi",
    "type": "external",
    "title": "Predicted XI at Villa Park: Kerkez banned, Tsimikas in",
