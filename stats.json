@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:39:17Z",
+ "updated": "2026-12-30T16:40:10Z",
  "source": "ESPN",
  "stories": [
   {
@@ -10,13 +10,6 @@
      "kind": "matches",
      "title": "Next matches",
      "rows": [
-      {
-       "date": "Sat 26 Dec",
-       "opp": "Hull",
-       "ha": "A",
-       "comp": "Premier League",
-       "time": "17:30"
-      },
       {
        "date": "Wed 30 Dec",
        "opp": "Aston Villa",
@@ -44,6 +37,13 @@
        "ha": "A",
        "comp": "FA Cup",
        "time": "17:15"
+      },
+      {
+       "date": "Wed 13 Jan",
+       "opp": "C Palace",
+       "ha": "H",
+       "comp": "League Cup",
+       "time": "20:00"
       }
      ],
      "note": "Kick-off times are UK time."
@@ -52,13 +52,6 @@
      "kind": "matches",
      "title": "After that",
      "rows": [
-      {
-       "date": "Wed 13 Jan",
-       "opp": "C Palace",
-       "ha": "H",
-       "comp": "League Cup",
-       "time": "20:00"
-      },
       {
        "date": "Sat 16 Jan",
        "opp": "C Palace",
@@ -86,17 +79,24 @@
        "ha": "H",
        "comp": "Champions League",
        "time": "20:00"
+      },
+      {
+       "date": "Sat 30 Jan",
+       "opp": "Everton",
+       "ha": "H",
+       "comp": "Premier League",
+       "time": "12:30"
       }
      ],
      "note": "Kick-off times are UK time."
     }
    ],
-   "summary": "Next: Hull (A), Sat 26 Dec",
+   "summary": "Next: Aston Villa (A), Wed 30 Dec",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-24T08:39:17Z"
+   "published": "2026-12-30T16:40:10Z"
   },
   {
    "id": "stats-results",
@@ -106,6 +106,14 @@
      "kind": "matches",
      "title": "Latest results",
      "rows": [
+      {
+       "date": "Sat 26 Dec",
+       "opp": "Hull",
+       "ha": "A",
+       "comp": "Premier League",
+       "score": "1–1",
+       "res": "D"
+      },
       {
        "date": "Sat 19 Dec",
        "opp": "Spurs",
@@ -137,14 +145,6 @@
        "comp": "Champions League",
        "score": "1–2",
        "res": "L"
-      },
-      {
-       "date": "Sat 5 Dec",
-       "opp": "Chelsea",
-       "ha": "A",
-       "comp": "Premier League",
-       "score": "0–3",
-       "res": "L"
       }
      ]
     },
@@ -152,6 +152,14 @@
      "kind": "matches",
      "title": "Before that",
      "rows": [
+      {
+       "date": "Sat 5 Dec",
+       "opp": "Chelsea",
+       "ha": "A",
+       "comp": "Premier League",
+       "score": "0–3",
+       "res": "L"
+      },
       {
        "date": "Wed 2 Dec",
        "opp": "Sunderland",
@@ -183,20 +191,12 @@
        "comp": "Premier League",
        "score": "4–0",
        "res": "W"
-      },
-      {
-       "date": "Sun 8 Nov",
-       "opp": "C Palace",
-       "ha": "A",
-       "comp": "Premier League",
-       "score": "3–1",
-       "res": "W"
       }
      ]
     },
     {
      "kind": "bars",
-     "title": "Season so far: 25 games, all competitions",
+     "title": "Season so far: 26 games, all competitions",
      "items": [
       {
        "label": "Won",
@@ -204,7 +204,7 @@
       },
       {
        "label": "Drawn",
-       "value": 5
+       "value": 6
       },
       {
        "label": "Lost",
@@ -213,12 +213,12 @@
      ]
     }
    ],
-   "summary": "Last: W 2–1 vs Spurs",
+   "summary": "Last: D 1–1 vs Hull",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-24T08:39:17Z"
+   "published": "2026-12-30T16:40:10Z"
   },
   {
    "id": "stats-table",
@@ -226,9 +226,9 @@
    "slides": [
     {
      "kind": "stat",
-     "value": "4",
+     "value": "5",
      "label": "Liverpool in the Premier League table",
-     "note": "29 points from 16 games, 8 behind Arsenal"
+     "note": "30 points from 17 games, 8 behind Arsenal"
     },
     {
      "kind": "standings",
@@ -243,81 +243,81 @@
        "n": 1,
        "team": "Arsenal",
        "v": [
-        "16",
+        "17",
         "+14",
-        "37"
+        "38"
        ],
        "hl": false,
        "z": 1,
-       "gf": "28"
+       "gf": "29"
       },
       {
        "n": 2,
        "team": "Man City",
        "v": [
-        "16",
-        "+11",
-        "31"
+        "18",
+        "+12",
+        "35"
        ],
        "hl": false,
        "z": 1,
-       "gf": "32"
+       "gf": "34"
       },
       {
        "n": 3,
        "team": "Brighton",
        "v": [
-        "16",
-        "+21",
+        "18",
+        "+25",
+        "34"
+       ],
+       "hl": false,
+       "z": 1,
+       "gf": "37"
+      },
+      {
+       "n": 4,
+       "team": "Leeds",
+       "v": [
+        "18",
+        "+13",
         "30"
        ],
        "hl": false,
        "z": 1,
-       "gf": "32"
-      },
-      {
-       "n": 4,
-       "team": "Liverpool",
-       "v": [
-        "16",
-        "+7",
-        "29"
-       ],
-       "hl": true,
-       "z": 1,
-       "gf": "23"
+       "gf": "27"
       },
       {
        "n": 5,
-       "team": "Leeds",
+       "team": "Liverpool",
        "v": [
-        "16",
-        "+10",
-        "27"
+        "17",
+        "+7",
+        "30"
        ],
-       "hl": false,
+       "hl": true,
        "z": 2,
-       "gf": "22"
+       "gf": "24"
       },
       {
        "n": 6,
-       "team": "Brentford",
+       "team": "Aston Villa",
        "v": [
-        "16",
-        "+12",
-        "25"
+        "17",
+        "+8",
+        "28"
        ],
        "hl": false,
        "z": 0,
-       "gf": "29"
+       "gf": "31"
       },
       {
        "n": 7,
-       "team": "Aston Villa",
+       "team": "Brentford",
        "v": [
-        "16",
-        "+6",
-        "25"
+        "17",
+        "+12",
+        "26"
        ],
        "hl": false,
        "z": 0,
@@ -325,39 +325,39 @@
       },
       {
        "n": 8,
+       "team": "Chelsea",
+       "v": [
+        "17",
+        "+3",
+        "26"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "33"
+      },
+      {
+       "n": 9,
        "team": "Newcastle",
        "v": [
-        "16",
-        "+4",
+        "17",
+        "+3",
         "25"
        ],
        "hl": false,
        "z": 0,
-       "gf": "25"
-      },
-      {
-       "n": 9,
-       "team": "Hull",
-       "v": [
-        "16",
-        "+6",
-        "24"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "22"
+       "gf": "26"
       },
       {
        "n": 10,
-       "team": "Chelsea",
+       "team": "Hull",
        "v": [
-        "16",
+        "18",
         "+1",
-        "23"
+        "25"
        ],
        "hl": false,
        "z": 0,
-       "gf": "30"
+       "gf": "23"
       }
      ],
      "legend": [
@@ -377,10 +377,22 @@
      "rows": [
       {
        "n": 11,
+       "team": "Spurs",
+       "v": [
+        "18",
+        "+1",
+        "24"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "19"
+      },
+      {
+       "n": 12,
        "team": "Bournemouth",
        "v": [
-        "16",
-        "0",
+        "17",
+        "-1",
         "23"
        ],
        "hl": false,
@@ -388,112 +400,100 @@
        "gf": "22"
       },
       {
-       "n": 12,
-       "team": "Spurs",
-       "v": [
-        "16",
-        "0",
-        "20"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "17"
-      },
-      {
        "n": 13,
-       "team": "Nottm Forest",
-       "v": [
-        "16",
-        "-4",
-        "18"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "17"
-      },
-      {
-       "n": 14,
        "team": "Everton",
        "v": [
-        "16",
-        "-5",
-        "18"
+        "18",
+        "-7",
+        "19"
        ],
        "hl": false,
        "z": 0,
        "gf": "18"
       },
       {
+       "n": 14,
+       "team": "Nottm Forest",
+       "v": [
+        "17",
+        "-6",
+        "18"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "17"
+      },
+      {
        "n": 15,
+       "team": "Sunderland",
+       "v": [
+        "17",
+        "-9",
+        "17"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "16"
+      },
+      {
+       "n": 16,
        "team": "Coventry",
        "v": [
-        "16",
-        "-17",
+        "17",
+        "-19",
         "16"
        ],
        "hl": false,
        "z": 0,
-       "gf": "17"
+       "gf": "18"
       },
       {
-       "n": 16,
-       "team": "Sunderland",
+       "n": 17,
+       "team": "Man Utd",
        "v": [
-        "16",
-        "-11",
+        "17",
+        "-12",
         "14"
        ],
        "hl": false,
        "z": 0,
-       "gf": "14"
-      },
-      {
-       "n": 17,
-       "team": "Fulham",
-       "v": [
-        "16",
-        "-8",
-        "13"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "15"
+       "gf": "23"
       },
       {
        "n": 18,
-       "team": "C Palace",
+       "team": "Fulham",
        "v": [
-        "16",
-        "-16",
-        "12"
+        "17",
+        "-12",
+        "13"
        ],
        "hl": false,
        "z": 3,
-       "gf": "22"
+       "gf": "15"
       },
       {
        "n": 19,
+       "team": "C Palace",
+       "v": [
+        "17",
+        "-16",
+        "13"
+       ],
+       "hl": false,
+       "z": 3,
+       "gf": "23"
+      },
+      {
+       "n": 20,
        "team": "Ipswich",
        "v": [
-        "16",
+        "17",
         "-17",
-        "12"
+        "13"
        ],
        "hl": false,
        "z": 3,
        "gf": "18"
-      },
-      {
-       "n": 20,
-       "team": "Man Utd",
-       "v": [
-        "16",
-        "-14",
-        "11"
-       ],
-       "hl": false,
-       "z": 3,
-       "gf": "21"
       }
      ],
      "legend": [
@@ -510,21 +510,21 @@
        "n": 1,
        "name": "Erling Haaland",
        "club": "Manchester City",
-       "value": 15,
+       "value": 16,
        "hl": false
       },
       {
        "n": 2,
        "name": "Dominic Calvert-Lewin",
        "club": "Leeds United",
-       "value": 9,
+       "value": 10,
        "hl": false
       },
       {
        "n": 2,
        "name": "Nicolas Jackson",
        "club": "Aston Villa",
-       "value": 9,
+       "value": 10,
        "hl": false
       },
       {
@@ -542,56 +542,56 @@
        "hl": false
       },
       {
-       "n": 6,
+       "n": 4,
+       "name": "João Pedro",
+       "club": "Chelsea",
+       "value": 8,
+       "hl": false
+      },
+      {
+       "n": 7,
        "name": "Thierno Barry",
        "club": "Everton",
        "value": 7,
        "hl": false
       },
       {
-       "n": 6,
+       "n": 7,
+       "name": "Kai Havertz",
+       "club": "Arsenal",
+       "value": 7,
+       "hl": false
+      },
+      {
+       "n": 7,
        "name": "Bruno Fernandes",
        "club": "Manchester United",
        "value": 7,
        "hl": false
       },
       {
-       "n": 6,
+       "n": 7,
        "name": "Alexander Isak",
        "club": "Liverpool",
        "value": 7,
        "hl": true
-      },
-      {
-       "n": 6,
-       "name": "Oliver McBurnie",
-       "club": "Hull City",
-       "value": 7,
-       "hl": false
-      },
-      {
-       "n": 10,
-       "name": "Morgan Rogers",
-       "club": "Chelsea",
-       "value": 6,
-       "hl": false
       }
      ]
     },
     {
      "kind": "table",
-     "title": "Liverpool's Premier League goals: 23",
+     "title": "Liverpool's Premier League goals: 24",
      "rows": [
       {
        "n": 1,
        "name": "Alexander Isak",
-       "club": "15 apps, 0 assists",
+       "club": "16 apps, 0 assists",
        "value": 7
       },
       {
        "n": 2,
        "name": "Florian Wirtz",
-       "club": "16 apps, 6 assists",
+       "club": "17 apps, 6 assists",
        "value": 3
       },
       {
@@ -603,43 +603,43 @@
       {
        "n": 2,
        "name": "Dominik Szoboszlai",
-       "club": "14 apps, 1 assist",
+       "club": "15 apps, 2 assists",
        "value": 3
       },
       {
        "n": 2,
        "name": "Víctor Muñoz",
-       "club": "15 apps, 1 assist",
+       "club": "16 apps, 1 assist",
        "value": 3
       },
       {
        "n": 6,
+       "name": "Alexis Mac Allister",
+       "club": "16 apps, 0 assists",
+       "value": 2
+      },
+      {
+       "n": 7,
        "name": "Bradley Barcola",
        "club": "13 apps, 5 assists",
        "value": 1
       },
       {
-       "n": 6,
+       "n": 7,
        "name": "Rio Ngumoha",
-       "club": "14 apps, 1 assist",
-       "value": 1
-      },
-      {
-       "n": 6,
-       "name": "Alexis Mac Allister",
-       "club": "15 apps, 0 assists",
+       "club": "15 apps, 1 assist",
        "value": 1
       }
      ],
      "note": "1 goal not credited to a current squad player: an own goal or a player who has left."
     }
    ],
-   "summary": "4th, 29 pts",
+   "summary": "5th, 30 pts",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-24T08:39:17Z"
+   "published": "2026-12-30T16:40:10Z"
   },
   {
    "id": "stats-ucl",
@@ -1273,7 +1273,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-24T08:39:17Z"
+   "published": "2026-12-30T16:40:10Z"
   },
   {
    "id": "stats-squad",
@@ -1297,7 +1297,7 @@
       },
       {
        "label": "Dominik Szoboszlai",
-       "value": 1
+       "value": 2
       },
       {
        "label": "Víctor Muñoz",
@@ -1313,7 +1313,7 @@
        "n": "1",
        "name": "Alisson Becker",
        "club": "Brazil, 34",
-       "value": 16
+       "value": 17
       },
       {
        "n": "25",
@@ -1349,7 +1349,7 @@
        "n": "2",
        "name": "Joe Gomez",
        "club": "England, 29",
-       "value": 7
+       "value": 8
       },
       {
        "n": "4",
@@ -1361,13 +1361,13 @@
        "n": "5",
        "name": "Jérémy Jacquet",
        "club": "France, 21",
-       "value": 16
+       "value": 17
       },
       {
        "n": "6",
        "name": "Milos Kerkez",
        "club": "Hungary, 23",
-       "value": 16
+       "value": 17
       },
       {
        "n": "12",
@@ -1379,13 +1379,13 @@
        "n": "15",
        "name": "Giovanni Leoni",
        "club": "Italy, 20",
-       "value": "–"
+       "value": 0
       },
       {
        "n": "21",
        "name": "Kostas Tsimikas",
        "club": "Greece, 30",
-       "value": 5
+       "value": 6
       }
      ]
     },
@@ -1397,7 +1397,7 @@
        "n": "30",
        "name": "Jeremie Frimpong",
        "club": "Netherlands, 26",
-       "value": 10
+       "value": 11
       },
       {
        "n": "33",
@@ -1439,19 +1439,19 @@
        "n": "7",
        "name": "Florian Wirtz",
        "club": "Germany, 23",
-       "value": 16
+       "value": 17
       },
       {
        "n": "8",
        "name": "Dominik Szoboszlai",
        "club": "Hungary, 26",
-       "value": 14
+       "value": 15
       },
       {
        "n": "10",
        "name": "Alexis Mac Allister",
        "club": "Argentina, 28",
-       "value": 15
+       "value": 16
       },
       {
        "n": "38",
@@ -1463,7 +1463,7 @@
        "n": "42",
        "name": "Trey Nyoni",
        "club": "England, 19",
-       "value": 14
+       "value": 15
       },
       {
        "n": "53",
@@ -1493,13 +1493,13 @@
        "n": "9",
        "name": "Alexander Isak",
        "club": "Sweden, 27",
-       "value": 15
+       "value": 16
       },
       {
        "n": "14",
        "name": "Federico Chiesa",
        "club": "Italy, 29",
-       "value": 1
+       "value": 2
       },
       {
        "n": "18",
@@ -1517,7 +1517,7 @@
        "n": "23",
        "name": "Víctor Muñoz",
        "club": "Spain, 23",
-       "value": 15
+       "value": 16
       },
       {
        "n": "29",
@@ -1529,7 +1529,7 @@
        "n": "67",
        "name": "Lewis Koumas",
        "club": "Wales, 21",
-       "value": 13
+       "value": 14
       }
      ]
     },
@@ -1541,13 +1541,19 @@
        "n": "73",
        "name": "Rio Ngumoha",
        "club": "England, 18",
-       "value": 14
+       "value": 15
       },
       {
        "n": "76",
        "name": "Jayden Danns",
        "club": "England, 20",
        "value": "–"
+      },
+      {
+       "n": "79",
+       "name": "Will Wright",
+       "club": "England, 18",
+       "value": 0
       },
       {
        "n": "82",
@@ -1558,12 +1564,12 @@
      ]
     }
    ],
-   "summary": "35 players, top scorer Isak (7)",
+   "summary": "36 players, top scorer Isak (7)",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-24T08:39:17Z"
+   "published": "2026-12-30T16:40:10Z"
   }
  ]
 }

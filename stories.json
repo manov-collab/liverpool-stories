@@ -4,6 +4,486 @@
  },
  "stories": [
   {
+   "id": "ext-villa-predicted-xi",
+   "type": "external",
+   "title": "Predicted XI at Villa Park: Kerkez banned, Tsimikas in",
+   "published": "2026-12-30T16:45:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-villa-predicted-xi.webp",
+   "focus": "49% 20%",
+   "credit": "IMAGO",
+   "tags": [
+    "Andoni Iraola",
+    "Aston Villa",
+    "Konstantinos Tsimikas",
+    "Virgil van Dijk"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Kerkez misses out",
+     "body": "Milos Kerkez is suspended after his fifth Premier League booking of the season, shown for diving late on at Hull. Replays suggested he was actually fouled, but the ban stands and Konstantinos Tsimikas is expected to start."
+    },
+    {
+     "kind": "text",
+     "heading": "Araujo is back",
+     "body": "Ronald Araujo has served his suspension and could return alongside Jeremy Jacquet. Virgil van Dijk is still a doubt with a knee problem after missing five games in all competitions."
+    },
+    {
+     "kind": "text",
+     "heading": "A squad full of fevers",
+     "body": "Bradley Barcola and Cody Gakpo missed Boxing Day with illness and a minor knock. Florian Wirtz was ill before Hull and only came off the bench, but could be back at No 10."
+    },
+    {
+     "kind": "quote",
+     "text": "I hope we can have more players than the ones we had.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "The predicted XI",
+     "body": "Alisson; Szoboszlai, Araujo, Jacquet, Tsimikas; Nyoni, Mac Allister; Munoz, Wirtz, Barcola; Isak. Alexander Isak keeps his place despite the big miss at Hull."
+    },
+    {
+     "kind": "text",
+     "heading": "Out and in doubt",
+     "body": "Out: Ekitike, Bradley, Endo, Gravenberch. Doubtful: Van Dijk, Barcola, Gakpo. Suspended: Kerkez. Kick-off at Villa Park is at 8.15pm UK time."
+    }
+   ]
+  },
+  {
+   "id": "ext-vvd-successors",
+   "type": "external",
+   "title": "Trabzonspor knock, and five names to follow Van Dijk",
+   "published": "2026-12-30T16:45:00Z",
+   "via": "Anfield Index",
+   "image": "img/t-vvd-romano-barcelona.webp",
+   "focus": "48% 26%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Virgil van Dijk",
+    "Nico Schlotterbeck",
+    "Giovanni Leoni",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A Turkish enquiry",
+     "body": "Sports Mole reports that Trabzonspor are interested in Virgil van Dijk. Nothing is agreed and the captain is under contract until June 2027, but at 35 his future is an open question again."
+    },
+    {
+     "kind": "text",
+     "heading": "Why plan now",
+     "body": "Andoni Iraola wants aggressive, quick centre-backs who can cover big spaces again and again. Recent knee problems are another reason to line up a successor before any decline shows."
+    },
+    {
+     "kind": "table",
+     "title": "Possible successors and reported prices",
+     "rows": [
+      {
+       "n": 1,
+       "name": "Luka Vuskovic",
+       "club": "Age 19",
+       "value": "£85m"
+      },
+      {
+       "n": 2,
+       "name": "Murillo",
+       "club": "Nottingham Forest",
+       "value": "£70–80m"
+      },
+      {
+       "n": 3,
+       "name": "Nico Schlotterbeck",
+       "club": "Borussia Dortmund",
+       "value": "£60m"
+      },
+      {
+       "n": 4,
+       "name": "Ismaelo Ganiou",
+       "club": "Lens",
+       "value": "£25–29m"
+      },
+      {
+       "n": 5,
+       "name": "Giovanni Leoni",
+       "club": "Liverpool",
+       "value": "in house",
+       "hl": true
+      }
+     ],
+     "note": "Prices as reported by Sports Mole"
+    },
+    {
+     "kind": "photo",
+     "image": "img/ext-vvd-successors.webp",
+     "focus": "52% 22%",
+     "heading": "The ready-made option",
+     "body": "Schlotterbeck, 27, is left-footed, steps in front of attackers and carries the ball forward. Dortmund would have no reason to drop the price."
+    },
+    {
+     "kind": "text",
+     "heading": "Leoni from within",
+     "body": "Giovanni Leoni, signed from Parma in 2025, is the in-house route: tall, alert to danger and calm on the ball. But a serious knee injury stalled him, and potential is not proof."
+    },
+    {
+     "kind": "text",
+     "heading": "Young and dear, or cheap and raw",
+     "body": "Vuskovic wins 67% of his aerial duels in the Premier League this season, yet £85m for a teenager is steep. Ganiou is the value pick, but would need time Liverpool may not have."
+    },
+    {
+     "kind": "text",
+     "heading": "The verdict",
+     "body": "Anfield Index calls Schlotterbeck the sensible answer and Murillo the exciting one. Whatever comes of Trabzonspor's interest, putting the decision off would only make it harder."
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-balogun",
+   "type": "external",
+   "title": "Balogun sale stalls, and Liverpool's road to Camara may open",
+   "published": "2026-12-30T16:45:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-camara-terms.webp",
+   "focus": "57% 30%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Monaco",
+    "Jayden Danns"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Monaco's plan A",
+     "body": "Monaco wanted to sell striker Folarin Balogun this winter and keep Lamine Camara until the summer. On Anfield Index's transfer show, Dave Davis said that plan is starting to wobble."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool were waiting for plan A to unravel.",
+     "by": "Dave Davis"
+    },
+    {
+     "kind": "text",
+     "heading": "Why Balogun is stuck",
+     "body": "Jorge Mendes is looking for a club, but Bayern would prefer a loan and Manchester United are reluctant to meet Monaco's price. Monaco also plan to recall a striker from Cercle Brugge only in the summer."
+    },
+    {
+     "kind": "stat",
+     "value": "17.5%",
+     "label": "of any Balogun fee goes to Arsenal",
+     "note": "Of the whole fee, not just Monaco's profit, says Davis"
+    },
+    {
+     "kind": "text",
+     "heading": "A Danns bargaining chip?",
+     "body": "Davis hears that sporting director Julian Ward favours a Monaco loan for Jayden Danns, and wonders whether that could help Liverpool in talks over Camara."
+    },
+    {
+     "kind": "quote",
+     "text": "You would be more surprised if Lamine Camara wasn't a Liverpool player by the start of next season.",
+     "by": "Dave Davis"
+    },
+    {
+     "kind": "embed",
+     "heading": "The transfer show",
+     "body": "Anfield Index on YouTube.",
+     "url": "https://www.youtube.com/watch?v=akt_PJVMhMI",
+     "label": "Watch on YouTube"
+    }
+   ]
+  },
+  {
+   "id": "t-alisson-equalisers",
+   "type": "news",
+   "title": "'What we cannot do is make the same mistake twice': Alisson on Liverpool's defensive problem",
+   "link": "https://tribuna.com/en/news/2026-12-30-what-we-cannot-do-is-make-the-same-mistake-twice-alisson-on-liverpools-defensive-problem/",
+   "published": "2026-12-30T16:33:40Z",
+   "image": "https://pictures.tribuna.com/image/6e427512-a0be-47fb-acff-c8d838b9d0fd?width=1080&quality=70",
+   "focus": "36% 22%",
+   "tags": [
+    "Alisson Becker",
+    "Alexis Mac Allister",
+    "Hull City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Leads keep slipping",
+     "body": "Liverpool keep letting opponents back into games, and Alisson Becker admits it has to stop. The goalkeeper says the squad have already talked it through."
+    },
+    {
+     "kind": "stat",
+     "value": "5 of 8",
+     "label": "recent games in which Liverpool conceded an equaliser",
+     "note": "All competitions"
+    },
+    {
+     "kind": "text",
+     "heading": "The latest example",
+     "body": "At Hull on Boxing Day, Alexis Mac Allister scored in the first half before John Egan levelled for a 1-1 draw."
+    },
+    {
+     "kind": "quote",
+     "text": "You try to train everything, you try to prepare for every situation, corners, set-pieces, long throws, short throws, how to react.",
+     "by": "Alisson Becker"
+    },
+    {
+     "kind": "text",
+     "heading": "Every goal is different",
+     "body": "Alisson says opponents push harder once Liverpool score, and no amount of training covers every scenario, especially when a team is a man down."
+    },
+    {
+     "kind": "quote",
+     "text": "What we cannot do is make the same mistake twice.",
+     "by": "Alisson Becker"
+    }
+   ]
+  },
+  {
+   "id": "t-danns-monaco",
+   "type": "news",
+   "title": "Jayden Danns attracts interest from Monaco and Marseille ahead of January window - reports",
+   "link": "https://tribuna.com/en/news/2026-12-30-jayden-danns-attracts-interest-from-monaco-and-marseille-ahead-of-january-window-reports/",
+   "published": "2026-12-30T16:14:01Z",
+   "image": "https://pictures.tribuna.com/image/b90b6897-db2d-4bb6-aea7-d80b9d293e78?width=1080&quality=70",
+   "focus": "53% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Jayden Danns",
+    "Monaco",
+    "Transfers",
+    "Jurgen Klopp"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Clubs circling",
+     "body": "Monaco, Marseille and clubs in the Red Bull group are watching Jayden Danns ahead of the January window."
+    },
+    {
+     "kind": "text",
+     "heading": "Klopp's tip",
+     "body": "The 20-year-old striker was reportedly recommended to the Red Bull group by Jurgen Klopp in the summer, and their interest has not faded since."
+    },
+    {
+     "kind": "text",
+     "heading": "A loan, not a sale",
+     "body": "According to Jack Lusby, Liverpool are unlikely to push for a permanent move. Danns himself would rather go on loan abroad than spend half a season in the Championship."
+    },
+    {
+     "kind": "text",
+     "heading": "Room up front",
+     "body": "With Djylian N'Guessan arriving, Danns could leave next month. A loan that brings regular first-team football looks the likeliest outcome."
+    }
+   ]
+  },
+  {
+   "id": "t-emery-favourites",
+   "type": "news",
+   "title": "'Liverpool are a favourite to win the trophy in the Premier League': Unai Emery",
+   "link": "https://tribuna.com/en/news/2026-12-30-liverpool-are-a-favourite-to-win-the-trophy-in-the-premier-league-unai-emery/",
+   "published": "2026-12-30T15:53:44Z",
+   "image": "https://pictures.tribuna.com/image/1f6cce37-b3f4-4793-8f4e-e8cdf5adda2a?width=1080&quality=70",
+   "focus": "44% 40%",
+   "tags": [
+    "Unai Emery",
+    "Aston Villa",
+    "Andoni Iraola",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Tonight at Villa Park",
+     "body": "Aston Villa host Liverpool at 8.15pm UK time after 13 league games unbeaten. Unai Emery still sees Andoni Iraola's side as title contenders, if they find consistency."
+    },
+    {
+     "kind": "versus",
+     "title": "Before kick-off",
+     "left": "Liverpool",
+     "right": "Aston Villa",
+     "rows": [
+      {
+       "label": "Position",
+       "l": 5,
+       "r": 6,
+       "win": "l"
+      },
+      {
+       "label": "Points",
+       "l": 30,
+       "r": 28,
+       "win": "l"
+      },
+      {
+       "label": "Goal difference",
+       "l": "+7",
+       "r": "+8",
+       "win": "r"
+      },
+      {
+       "label": "Goals scored",
+       "l": 24,
+       "r": 31,
+       "win": "r"
+      }
+     ],
+     "note": "Premier League, both after 17 games"
+    },
+    {
+     "kind": "quote",
+     "text": "They are a favourite to win the trophy in the Premier League.",
+     "by": "Unai Emery"
+    },
+    {
+     "kind": "text",
+     "heading": "A test for Villa too",
+     "body": "Emery says his side have played plenty of matches, but never from this high up the table. Tonight will show whether they can climb higher or stall again."
+    },
+    {
+     "kind": "quote",
+     "text": "You want to compete against the best and we believe we can beat them, especially at home with the form we are in.",
+     "by": "Unai Emery"
+    }
+   ]
+  },
+  {
+   "id": "t-mac-allister-united",
+   "type": "news",
+   "title": "Alexis Mac Allister: 'Liverpool fans might be happy, but I don't like seeing big clubs like Man United in a situation like this'",
+   "link": "https://tribuna.com/en/news/2026-12-30-alexis-mac-allister-liverpool-fans-might-be-happy-but-i-dont-like-seeing-big-clubs-like-m/",
+   "published": "2026-12-30T15:43:02Z",
+   "image": "https://pictures.tribuna.com/image/b30124df-fa81-4406-9315-23cae849f3e4?width=1080&quality=70",
+   "focus": "52% 40%",
+   "tags": [
+    "Alexis Mac Allister",
+    "Manchester United",
+    "Boca Juniors",
+    "Argentina"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Liverpool and Boca",
+     "body": "On DSports Radio, Alexis Mac Allister compared Liverpool with Boca Juniors: the same fight for every ball and the same deep bond between club and city."
+    },
+    {
+     "kind": "quote",
+     "text": "Manchester United is perhaps the 'River' of England.",
+     "by": "Alexis Mac Allister"
+    },
+    {
+     "kind": "text",
+     "heading": "No joy at United's slump",
+     "body": "United spent Christmas bottom of the table before climbing out of the drop zone. Mac Allister would rather see them near the top, not least with Argentines Mauricio Pochettino and Lisandro Martinez there."
+    },
+    {
+     "kind": "quote",
+     "text": "Liverpool fans might be happy, but I don't like seeing big clubs like Manchester United in a situation like this.",
+     "by": "Alexis Mac Allister"
+    },
+    {
+     "kind": "text",
+     "heading": "Next meeting",
+     "body": "Liverpool visit Old Trafford on 24 January."
+    }
+   ]
+  },
+  {
+   "id": "t-chiesa-roma",
+   "type": "news",
+   "title": "Roma make contact to explore Federico Chiesa loan move in January - reports",
+   "link": "https://tribuna.com/en/news/2026-12-30-roma-make-contact-to-explore-federico-chiesa-loan-move-in-january-reports/",
+   "published": "2026-12-30T15:23:30Z",
+   "image": "https://pictures.tribuna.com/image/3b8adcc7-e5d2-400d-baae-049dc71f0733?width=1080&quality=70",
+   "focus": "42% 20%",
+   "tags": [
+    "Federico Chiesa",
+    "Roma",
+    "Transfers",
+    "Serie A"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Roma make the first move",
+     "body": "Roma have contacted Liverpool about a January loan for Federico Chiesa, Corriere dello Sport reports. The winger is said to be keen on joining Gian Piero Gasperini's side."
+    },
+    {
+     "kind": "stat",
+     "value": "€6m",
+     "label": "Chiesa's annual salary",
+     "note": "Roma need Liverpool to cover part of it"
+    },
+    {
+     "kind": "stat",
+     "value": "1,202",
+     "label": "minutes played by Chiesa since the start of 2024/25",
+     "note": "Held back by injuries and limited trust from his coaches"
+    },
+    {
+     "kind": "text",
+     "heading": "Fitness data on the way",
+     "body": "His representatives have reassured Roma about his condition and are preparing to send his latest fitness figures. Whether Liverpool share his wages could decide the deal."
+    }
+   ]
+  },
+  {
+   "id": "t-wirtz-isak",
+   "type": "news",
+   "title": "Wirtz backs Isak amid goal drought: 'I love to play with him'",
+   "link": "https://tribuna.com/en/news/2026-12-30-wirtz-backs-isak-amid-goal-drought-i-love-to-play-with-him/",
+   "published": "2026-12-30T13:30:25Z",
+   "image": "https://pictures.tribuna.com/image/5b846a0e-9802-4d63-8c62-bf08e513eac3?width=1080&quality=70",
+   "focus": "42% 20%",
+   "tags": [
+    "Alexander Isak",
+    "Florian Wirtz",
+    "Andoni Iraola",
+    "Hull City"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Backing his No 9",
+     "body": "Alexander Isak's goals have dried up, and his miss at Hull proved costly. Florian Wirtz has no doubts about his strike partner."
+    },
+    {
+     "kind": "quote",
+     "text": "He's a good fit with me and I like to play with him on the pitch.",
+     "by": "Florian Wirtz"
+    },
+    {
+     "kind": "bars",
+     "title": "Goals this season, all competitions",
+     "items": [
+      {
+       "label": "Alexander Isak",
+       "value": 10
+      },
+      {
+       "label": "Florian Wirtz",
+       "value": 6
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Still the top scorer",
+     "body": "Despite the drought, Isak leads Liverpool's scoring charts, and the pair have 16 goals between them. Andoni Iraola says the club will keep working on his finishing."
+    },
+    {
+     "kind": "quote",
+     "text": "Sometimes it's myself, sometimes it's with the coaching staff, with the analysts, talking about the game and about certain situations that we can improve.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
    "id": "ext-saunders-trent",
    "type": "external",
    "title": "Saunders' one January signing: Trent Alexander-Arnold",
