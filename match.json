@@ -6,7 +6,7 @@
  "venue": "Villa Park",
  "kickoff": "2026-12-30T20:15:00Z",
  "until": "2027-01-01T10:00:00Z",
- "score": null,
+ "score": "2–5",
  "note": "Everything before kick-off, most important first.",
  "pre": [
   "md-villa-brief",
@@ -16,5 +16,12 @@
   "t-wirtz-isak",
   "stats-table"
  ],
- "post": []
+ "post": [
+  "md-villa-result",
+  "t-nyoni-villa-goal",
+  "ext-mings-var",
+  "ext-mac-allister-lazy-leg",
+  "t-jackson-frimpong"
+ ],
+ "notePost": "The comeback, most important first."
 }

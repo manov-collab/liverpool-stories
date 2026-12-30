@@ -4,6 +4,91 @@
  },
  "stories": [
   {
+   "id": "md-villa-result",
+   "type": "external",
+   "title": "Full time: Aston Villa 2⁠–⁠5 Liverpool. From two down to five",
+   "published": "2026-12-30T22:36:00Z",
+   "expires": "2027-01-01T10:00:00Z",
+   "via": "This Is Anfield, ESPN, TNT Sports",
+   "image": "",
+   "tags": [
+    "Matchday",
+    "Aston Villa",
+    "Trey Nyoni"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Two down in 26 minutes",
+     "body": "Pau Torres scored on 21 minutes and John McGinn added a penalty five minutes later. Liverpool had been second best until then."
+    },
+    {
+     "kind": "text",
+     "heading": "The turning point",
+     "body": "Tyrone Mings was sent off on 40 minutes for a challenge on Alexis Mac Allister. The referee first showed yellow, and a VAR review made it red. Villa played more than a half with ten."
+    },
+    {
+     "kind": "table",
+     "title": "Five in reply",
+     "rows": [
+      {
+       "n": "45+8'",
+       "name": "Trey Nyoni",
+       "club": "Solo run. His first Premier League goal",
+       "value": "2–1",
+       "hl": true
+      },
+      {
+       "n": "62'",
+       "name": "Alexis Mac Allister",
+       "club": "From Szoboszlai's cross",
+       "value": "2–2"
+      },
+      {
+       "n": "71'",
+       "name": "Federico Chiesa",
+       "club": "Two minutes after coming on",
+       "value": "2–3",
+       "hl": true
+      },
+      {
+       "n": "87'",
+       "name": "Lewis Koumas",
+       "club": "Tap-in from Wirtz's cross",
+       "value": "2–4"
+      },
+      {
+       "n": "89'",
+       "name": "Florian Wirtz",
+       "club": "Chip from Szoboszlai's pass",
+       "value": "2–5"
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "5",
+     "label": "different Liverpool scorers",
+     "note": "First Premier League goals for Nyoni and Koumas. Chiesa had not scored in the league for 459 days"
+    },
+    {
+     "kind": "text",
+     "heading": "The table",
+     "body": "Liverpool end 2026 on 33 points from 18 games and back in the top four. Villa had been unbeaten in 13 matches and finish the year eighth."
+    },
+    {
+     "kind": "text",
+     "heading": "The caveats",
+     "body": "Bradley Barcola went off injured before Chiesa replaced him. Alexander Isak did not score again. And the first 40 minutes, before the red card, belonged to Villa."
+    },
+    {
+     "kind": "text",
+     "heading": "Next",
+     "body": "Coventry City at Anfield on Saturday 2 January, 3pm UK time."
+    }
+   ]
+  },
+  {
    "id": "ext-mings-var",
    "type": "external",
    "title": "'Straight leg, serious foul play': how VAR turned Mings' yellow into a red",
