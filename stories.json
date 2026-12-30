@@ -4,6 +4,327 @@
  },
  "stories": [
   {
+   "id": "ext-mac-allister-booking",
+   "type": "external",
+   "title": "Booked for celebrating: Mac Allister's yellow after Chiesa's goal",
+   "published": "2026-12-30T23:04:00Z",
+   "via": "Empire of the Kop, Sky Sports",
+   "image": "img/ext-mac-allister-lazy-leg.webp",
+   "focus": "51% 20%",
+   "credit": "Shaun Botterill / Getty Images",
+   "tags": [
+    "Alexis Mac Allister",
+    "Federico Chiesa",
+    "Aston Villa",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A card amid the party",
+     "body": "Federico Chiesa had just put Liverpool 3-2 up at Villa Park when referee Andy Madley showed Alexis Mac Allister a yellow card. The midfielder could not believe it."
+    },
+    {
+     "kind": "text",
+     "heading": "The offence",
+     "body": "Sky Sports explained that he had kicked the ball into the stands right after the goal went in."
+    },
+    {
+     "kind": "text",
+     "heading": "Harsh, says one fan site",
+     "body": "Empire of the Kop called the booking ridiculous. Its view is that he was celebrating, and did not kick the ball in anger at an opponent or an official."
+    },
+    {
+     "kind": "stat",
+     "value": "10",
+     "label": "league bookings would bring another ban",
+     "note": "The limit applies up to matchday 32. He has already served a suspension for five"
+    },
+    {
+     "kind": "text",
+     "heading": "It has happened before",
+     "body": "Bradley Barcola was booked for kicking the ball away in the defeat to Chelsea earlier in December. It was the first of two yellows for him that day."
+    }
+   ]
+  },
+  {
+   "id": "ext-varela-30m",
+   "type": "external",
+   "title": "Opinion: Monza's Gustavo Varela would be worth €30m to Liverpool",
+   "published": "2026-12-30T23:04:00Z",
+   "via": "Anfield Watch, Salvatore Ferrante",
+   "image": "img/ext-varela-30m.webp",
+   "focus": "46% 25%",
+   "tags": [
+    "Gustavo Varela",
+    "Transfers",
+    "Alexander Isak",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The argument",
+     "body": "Anfield Watch thinks Liverpool should consider Monza striker Gustavo Varela in January. The 21-year-old Portuguese joined from Benfica in the summer."
+    },
+    {
+     "kind": "bars",
+     "title": "Varela's goals for Monza this season",
+     "items": [
+      {
+       "label": "Serie A",
+       "value": 13
+      },
+      {
+       "label": "Italian Cup",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "€30m+",
+     "label": "Fenerbahce's reported offer",
+     "note": "Monza would accept, but the player is refusing the move for now, says Salvatore Ferrante"
+    },
+    {
+     "kind": "embed",
+     "heading": "The report",
+     "body": "Salvatore Ferrante on the Fenerbahce bid, in Italian.",
+     "url": "https://x.com/Ferrante_Sal/status/2137949336860512527",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Not a Liverpool bid",
+     "body": "The report does not name Liverpool. It mentions interest from Spain, and the link to Anfield rests on earlier rumours."
+    },
+    {
+     "kind": "text",
+     "heading": "The case against",
+     "body": "Liverpool already have Alexander Isak and Hugo Ekitike, and the site itself sees a right-winger as the greater need. Varela would make sense if Isak left or Ekitike struggled after his injury."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-three-games",
+   "type": "news",
+   "title": "'We had three different games': Andoni Iraola on Liverpool's 5-2 comeback vs Aston Villa",
+   "link": "https://tribuna.com/en/news/2026-12-30-we-had-three-different-games-andoni-iraola-on-liverpools-52-comeback-vs-aston-villa/",
+   "published": "2026-12-30T22:59:52Z",
+   "image": "img/t-iraola-halfway.webp",
+   "focus": "50% 40%",
+   "credit": "Getty Images",
+   "tags": [
+    "Andoni Iraola",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Three matches in one",
+     "body": "Andoni Iraola saw his side go through three separate phases at Villa Park: an even start, a spell when Villa ran the game, and everything after the red card."
+    },
+    {
+     "kind": "quote",
+     "text": "To sum it up is difficult, we had three different games.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Villa on top",
+     "body": "He did not hide from the middle part. Pau Torres and John McGinn had put the hosts 2-0 up, and Iraola accepted that Villa were much the better team until Tyrone Mings was sent off."
+    },
+    {
+     "kind": "versus",
+     "title": "Before and after the red card",
+     "left": "Aston Villa",
+     "right": "Liverpool",
+     "rows": [
+      {
+       "label": "Goals before",
+       "l": 2,
+       "r": 0,
+       "win": "l"
+      },
+      {
+       "label": "Goals after",
+       "l": 0,
+       "r": 5,
+       "win": "r"
+      }
+     ],
+     "note": "Mings was dismissed in the 40th minute"
+    },
+    {
+     "kind": "quote",
+     "text": "Obviously against ten players but I give a lot of merit to the team, they have to score the five goals.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
+   "id": "t-nyoni-mentality",
+   "type": "news",
+   "title": "Trey Nyoni reflects on Liverpool's comeback: 'That is the mentality of this team'",
+   "link": "https://tribuna.com/en/news/2026-12-30-trey-nyoni-reflects-on-liverpools-comeback-that-is-the-mentality-of-this-team/",
+   "published": "2026-12-30T22:59:52Z",
+   "image": "img/ext-aldridge-nyoni.webp",
+   "focus": "36% 15%",
+   "tags": [
+    "Trey Nyoni",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The goal that started it",
+     "body": "Trey Nyoni gave Liverpool a way back at Villa Park with a solo run and finish just before the break. It was his first Premier League goal."
+    },
+    {
+     "kind": "quote",
+     "text": "When they had the red card, we had to stay calm. Playing against 10 men is never easy.",
+     "by": "Trey Nyoni"
+    },
+    {
+     "kind": "text",
+     "heading": "Against a low block",
+     "body": "He rated the performance above the one against Bournemouth, and said a side that sits deep forces you to be imaginative."
+    },
+    {
+     "kind": "quote",
+     "text": "We had to win this game and we started off slow, we need to improve. We concede silly goals.",
+     "by": "Trey Nyoni"
+    },
+    {
+     "kind": "quote",
+     "text": "We managed to comeback and that is the mentality of this team.",
+     "by": "Trey Nyoni"
+    }
+   ]
+  },
+  {
+   "id": "t-villa-ratings",
+   "type": "blog",
+   "title": "Wirtz - 10, Isak - 4: Liverpool player ratings in 5-2 comeback win over Aston Villa",
+   "link": "https://tribuna.com/en/blogs/wirtz-10-isak-4-liverpool-player-ratings-in-52-comeback-win/",
+   "published": "2026-12-30T22:50:43Z",
+   "image": "img/t-lucas-wirtz.webp",
+   "focus": "52% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Alexander Isak",
+    "Dominik Szoboszlai",
+    "Player ratings"
+   ],
+   "slides": [
+    {
+     "kind": "bars",
+     "title": "Tribuna's marks out of 10",
+     "items": [
+      {
+       "label": "Florian Wirtz",
+       "value": 10
+      },
+      {
+       "label": "Dominik Szoboszlai",
+       "value": 8
+      },
+      {
+       "label": "Alexis Mac Allister",
+       "value": 7
+      },
+      {
+       "label": "Alexander Isak",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Wirtz: 10",
+     "body": "The most influential attacker on the pitch. He worked hard without the ball, created chances all night, set up Nyoni and Koumas, then scored the fifth himself."
+    },
+    {
+     "kind": "text",
+     "heading": "Szoboszlai: 8",
+     "body": "A right-back on the team sheet, a playmaker in practice. He crossed for the equaliser, hit the bar from a free-kick and played key passes in the build-up to both late goals."
+    },
+    {
+     "kind": "text",
+     "heading": "Mac Allister: 7",
+     "body": "A game of two halves. He gave away the penalty for 2-0, then got in front of the defenders to make it 2-2."
+    },
+    {
+     "kind": "text",
+     "heading": "Isak: 4",
+     "body": "Another quiet night. Five Liverpool players scored, and the striker struggled to get involved in the moves."
+    },
+    {
+     "kind": "text",
+     "heading": "Off the bench",
+     "body": "Rio Ngumoha brought pace and set up Federico Chiesa, who scored with his first touch. Lewis Koumas also came on and scored."
+    }
+   ]
+  },
+  {
+   "id": "t-wirtz-koumas",
+   "type": "blog",
+   "title": "WATCH: Florian Wirtz assists Koumas for Liverpool's fourth goal before scoring fifth in comeback win over Aston Villa",
+   "link": "https://tribuna.com/en/blogs/watch-florian-wirtz-assists-koumas-for-liverpools-fourth-goa/",
+   "published": "2026-12-30T22:41:17Z",
+   "image": "img/ext-wirtz-pleased.webp",
+   "focus": "49% 22%",
+   "credit": "IMAGO",
+   "tags": [
+    "Florian Wirtz",
+    "Lewis Koumas",
+    "Dominik Szoboszlai",
+    "Aston Villa"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "87'",
+     "label": "Lewis Koumas, 4-2",
+     "note": "Ross Barkley lost the ball to Szoboszlai, Wirtz carried it forward and squared for a tap-in"
+    },
+    {
+     "kind": "stat",
+     "value": "89'",
+     "label": "Florian Wirtz, 5-2",
+     "note": "He controlled a lofted Szoboszlai pass, ran through and chipped Zion Suzuki"
+    },
+    {
+     "kind": "bars",
+     "title": "Wirtz's night at Villa Park",
+     "items": [
+      {
+       "label": "Assists",
+       "value": 2
+      },
+      {
+       "label": "Goals",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "It began with him too",
+     "body": "The other assist was for Trey Nyoni's goal in first-half stoppage time, the one that brought Liverpool back to 2-1."
+    },
+    {
+     "kind": "text",
+     "heading": "Into the top four",
+     "body": "Five goals after being 2-0 down took Liverpool up to fourth place, on 33 points."
+    }
+   ]
+  },
+  {
    "id": "md-villa-result",
    "type": "external",
    "title": "Full time: Aston Villa 2⁠–⁠5 Liverpool. From two down to five",
@@ -85,6 +406,89 @@
      "kind": "text",
      "heading": "Next",
      "body": "Coventry City at Anfield on Saturday 2 January, 3pm UK time."
+    }
+   ]
+  },
+  {
+   "id": "t-chiesa-villa-goal",
+   "type": "blog",
+   "title": "Federico Chiesa scores two minutes after coming on to put Liverpool 3-2 ahead against Aston Villa",
+   "link": "https://tribuna.com/en/blogs/federico-chiesa-scores-two-minutes-after-coming-on-to-put-li/",
+   "published": "2026-12-30T22:12:43Z",
+   "image": "img/t-chiesa-villa-goal.webp",
+   "focus": "71% 25%",
+   "credit": "Dan Istitene / Getty Images",
+   "tags": [
+    "Federico Chiesa",
+    "Rio Ngumoha",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "71'",
+     "label": "Federico Chiesa, 3-2",
+     "note": "His first touch, two minutes after coming on"
+    },
+    {
+     "kind": "text",
+     "heading": "The finish",
+     "body": "Rio Ngumoha's cross took a deflection and reached Chiesa in the area. He kept his eyes on the ball and volleyed it in with his right foot from close range."
+    },
+    {
+     "kind": "text",
+     "heading": "An unplanned chance",
+     "body": "Chiesa was only on the pitch because Bradley Barcola had gone off injured in the 69th minute."
+    },
+    {
+     "kind": "text",
+     "heading": "Turned around",
+     "body": "It was the third Liverpool goal without reply after Villa had led 2-0. The hosts had been down to ten men since the 40th minute."
+    },
+    {
+     "kind": "text",
+     "heading": "Awkward timing for a farewell",
+     "body": "The goal comes with Chiesa expected to look for a move in January. Roma have already asked about a loan."
+    }
+   ]
+  },
+  {
+   "id": "t-barcola-injury-villa",
+   "type": "news",
+   "title": "Bradley Barcola forced off with injury against Aston Villa",
+   "link": "https://tribuna.com/en/news/2026-12-30-bradley-barcola-forced-off-with-injury-against-aston-villa/",
+   "published": "2026-12-30T22:12:43Z",
+   "image": "img/ext-mcgeady-barcola.webp",
+   "focus": "34% 14%",
+   "credit": "IMAGO",
+   "tags": [
+    "Bradley Barcola",
+    "Injuries",
+    "Aston Villa",
+    "Federico Chiesa"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Down in the second half",
+     "body": "Bradley Barcola went to ground at Villa Park and could not carry on. A member of the medical staff had to help him off."
+    },
+    {
+     "kind": "stat",
+     "value": "69'",
+     "label": "Barcola replaced by Chiesa",
+     "note": "Joe Gomez came on for Kostas Tsimikas at the same time"
+    },
+    {
+     "kind": "text",
+     "heading": "What we do not know",
+     "body": "The nature of the injury had not been announced when the change was made. News was expected from Andoni Iraola after the match."
+    },
+    {
+     "kind": "text",
+     "heading": "What comes next",
+     "body": "Liverpool host Coventry City on Saturday 2 January, three days after the trip to Villa."
     }
    ]
   },
@@ -174,6 +578,45 @@
      "kind": "text",
      "heading": "Soft, but avoidable",
      "body": "Empire of the Kop felt Manzambi was already going down a split second before the contact. It still called the challenge careless, and an unnecessary risk for a player of Mac Allister's experience."
+    }
+   ]
+  },
+  {
+   "id": "t-mac-allister-equaliser",
+   "type": "blog",
+   "title": "Alexis Mac Allister fires Liverpool level at 2-2 vs Aston Villa after brilliant Szoboszlai assist",
+   "link": "https://tribuna.com/en/blogs/alexis-mac-allister-fires-liverpool-level-at-22-vs-aston-vil/",
+   "published": "2026-12-30T22:02:31Z",
+   "image": "https://pictures.tribuna.com/image/62453310-3866-451b-840e-8ab01e7aba51?width=1080&quality=70",
+   "focus": "44% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Alexis Mac Allister",
+    "Dominik Szoboszlai",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "62'",
+     "label": "Alexis Mac Allister, 2-2",
+     "note": "A right-footed finish from close range"
+    },
+    {
+     "kind": "text",
+     "heading": "The cross",
+     "body": "Dominik Szoboszlai put a superb ball into the area. Mac Allister got there before Matty Cash and Taylor Harwood-Bellis, who could only watch."
+    },
+    {
+     "kind": "text",
+     "heading": "A short wait",
+     "body": "VAR took a brief look at a possible offside. The goal stood."
+    },
+    {
+     "kind": "text",
+     "heading": "Making amends",
+     "body": "Mac Allister had conceded the penalty for Villa's second goal in the first half. His equaliser left Liverpool about 30 minutes to find a winner against ten men."
     }
    ]
   },

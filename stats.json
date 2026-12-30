@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:02:25Z",
+ "updated": "2026-12-30T23:02:24Z",
  "source": "ESPN",
  "stories": [
   {
@@ -10,13 +10,6 @@
      "kind": "matches",
      "title": "Next matches",
      "rows": [
-      {
-       "date": "Wed 30 Dec",
-       "opp": "Aston Villa",
-       "ha": "A",
-       "comp": "Premier League",
-       "time": "20:15"
-      },
       {
        "date": "Sat 2 Jan",
        "opp": "Coventry",
@@ -44,6 +37,13 @@
        "ha": "H",
        "comp": "League Cup",
        "time": "20:00"
+      },
+      {
+       "date": "Sat 16 Jan",
+       "opp": "C Palace",
+       "ha": "H",
+       "comp": "Premier League",
+       "time": "15:00"
       }
      ],
      "note": "Kick-off times are UK time."
@@ -52,13 +52,6 @@
      "kind": "matches",
      "title": "After that",
      "rows": [
-      {
-       "date": "Sat 16 Jan",
-       "opp": "C Palace",
-       "ha": "H",
-       "comp": "Premier League",
-       "time": "15:00"
-      },
       {
        "date": "Tue 19 Jan",
        "opp": "Inter Milan",
@@ -86,17 +79,24 @@
        "ha": "H",
        "comp": "Premier League",
        "time": "12:30"
+      },
+      {
+       "date": "Wed 3 Feb",
+       "opp": "C Palace",
+       "ha": "A",
+       "comp": "League Cup",
+       "time": "20:00"
       }
      ],
      "note": "Kick-off times are UK time."
     }
    ],
-   "summary": "Next: Aston Villa (A), Wed 30 Dec",
+   "summary": "Next: Coventry (H), Sat 2 Jan",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T22:02:25Z"
+   "published": "2026-12-30T23:02:24Z"
   },
   {
    "id": "stats-results",
@@ -106,6 +106,14 @@
      "kind": "matches",
      "title": "Latest results",
      "rows": [
+      {
+       "date": "Wed 30 Dec",
+       "opp": "Aston Villa",
+       "ha": "A",
+       "comp": "Premier League",
+       "score": "5–2",
+       "res": "W"
+      },
       {
        "date": "Sat 26 Dec",
        "opp": "Hull",
@@ -137,14 +145,6 @@
        "comp": "Premier League",
        "score": "0–0",
        "res": "D"
-      },
-      {
-       "date": "Wed 9 Dec",
-       "opp": "FC Porto",
-       "ha": "H",
-       "comp": "Champions League",
-       "score": "1–2",
-       "res": "L"
       }
      ]
     },
@@ -152,6 +152,14 @@
      "kind": "matches",
      "title": "Before that",
      "rows": [
+      {
+       "date": "Wed 9 Dec",
+       "opp": "FC Porto",
+       "ha": "H",
+       "comp": "Champions League",
+       "score": "1–2",
+       "res": "L"
+      },
       {
        "date": "Sat 5 Dec",
        "opp": "Chelsea",
@@ -183,24 +191,16 @@
        "comp": "Champions League",
        "score": "3–0",
        "res": "W"
-      },
-      {
-       "date": "Sun 22 Nov",
-       "opp": "Man Utd",
-       "ha": "H",
-       "comp": "Premier League",
-       "score": "4–0",
-       "res": "W"
       }
      ]
     },
     {
      "kind": "bars",
-     "title": "Season so far: 26 games, all competitions",
+     "title": "Season so far: 27 games, all competitions",
      "items": [
       {
        "label": "Won",
-       "value": 15
+       "value": 16
       },
       {
        "label": "Drawn",
@@ -213,12 +213,12 @@
      ]
     }
    ],
-   "summary": "Last: D 1–1 vs Hull",
+   "summary": "Last: W 5–2 vs Aston Villa",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T22:02:25Z"
+   "published": "2026-12-30T23:02:24Z"
   },
   {
    "id": "stats-table",
@@ -226,9 +226,9 @@
    "slides": [
     {
      "kind": "stat",
-     "value": "5",
+     "value": "4",
      "label": "Liverpool in the Premier League table",
-     "note": "30 points from 17 games, 11 behind Arsenal"
+     "note": "33 points from 18 games, 8 behind Arsenal"
     },
     {
      "kind": "standings",
@@ -277,6 +277,18 @@
       },
       {
        "n": 4,
+       "team": "Liverpool",
+       "v": [
+        "18",
+        "+10",
+        "33"
+       ],
+       "hl": true,
+       "z": 1,
+       "gf": "29"
+      },
+      {
+       "n": 5,
        "team": "Leeds",
        "v": [
         "18",
@@ -284,20 +296,8 @@
         "30"
        ],
        "hl": false,
-       "z": 1,
-       "gf": "27"
-      },
-      {
-       "n": 5,
-       "team": "Liverpool",
-       "v": [
-        "17",
-        "+7",
-        "30"
-       ],
-       "hl": true,
        "z": 2,
-       "gf": "24"
+       "gf": "27"
       },
       {
        "n": 6,
@@ -313,23 +313,23 @@
       },
       {
        "n": 7,
-       "team": "Aston Villa",
+       "team": "Chelsea",
        "v": [
-        "17",
-        "+8",
-        "28"
+        "18",
+        "+7",
+        "29"
        ],
        "hl": false,
        "z": 0,
-       "gf": "31"
+       "gf": "37"
       },
       {
        "n": 8,
-       "team": "Chelsea",
+       "team": "Aston Villa",
        "v": [
-        "17",
-        "+3",
-        "26"
+        "18",
+        "+5",
+        "28"
        ],
        "hl": false,
        "z": 0,
@@ -473,18 +473,6 @@
       },
       {
        "n": 19,
-       "team": "Ipswich",
-       "v": [
-        "17",
-        "-17",
-        "13"
-       ],
-       "hl": false,
-       "z": 3,
-       "gf": "18"
-      },
-      {
-       "n": 20,
        "team": "C Palace",
        "v": [
         "18",
@@ -494,6 +482,18 @@
        "hl": false,
        "z": 3,
        "gf": "23"
+      },
+      {
+       "n": 20,
+       "team": "Ipswich",
+       "v": [
+        "18",
+        "-21",
+        "13"
+       ],
+       "hl": false,
+       "z": 3,
+       "gf": "18"
       }
      ],
      "legend": [
@@ -580,7 +580,7 @@
     },
     {
      "kind": "table",
-     "title": "Liverpool's Premier League goals: 24",
+     "title": "Liverpool's Premier League goals: 29",
      "rows": [
       {
        "n": 1,
@@ -631,15 +631,15 @@
        "value": 1
       }
      ],
-     "note": "1 goal not credited to a current squad player: an own goal or a player who has left."
+     "note": "6 goals not credited to a current squad player: an own goal or a player who has left."
     }
    ],
-   "summary": "5th, 30 pts",
+   "summary": "4th, 33 pts",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T22:02:25Z"
+   "published": "2026-12-30T23:02:24Z"
   },
   {
    "id": "stats-ucl",
@@ -1273,7 +1273,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T22:02:25Z"
+   "published": "2026-12-30T23:02:24Z"
   },
   {
    "id": "stats-squad",
@@ -1569,7 +1569,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T22:02:25Z"
+   "published": "2026-12-30T23:02:24Z"
   }
  ]
 }
