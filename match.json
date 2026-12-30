@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-30-aston-villa",
+ "home": "Aston Villa",
+ "away": "Liverpool",
+ "competition": "Premier League",
+ "venue": "Villa Park",
+ "kickoff": "2026-12-30T20:15:00Z",
+ "until": "2027-01-01T10:00:00Z",
+ "score": null,
+ "note": "Everything before kick-off, most important first.",
+ "pre": [
+  "md-villa-brief",
+  "ext-villa-predicted-xi",
+  "t-emery-favourites",
+  "t-alisson-equalisers",
+  "t-wirtz-isak",
+  "stats-table"
+ ],
+ "post": []
+}

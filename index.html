@@ -53,6 +53,25 @@ button{font:inherit;color:inherit;cursor:pointer}
   </header>
 
 <style>
+.match{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;text-align:left;border:0;border-radius:16px;padding:16px 18px;color:var(--chalk);background:linear-gradient(120deg,var(--kop),#7a0b1a 70%);box-shadow:0 0 0 1px rgba(255,255,255,.08) inset}
+.match[hidden]{display:none}
+.match:hover{filter:brightness(1.08)}
+.match .ml{display:flex;flex-direction:column;gap:3px;min-width:0}
+.match .mk{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.match .mt{font-family:var(--display);font-weight:800;font-size:clamp(26px,7.4vw,38px);line-height:1;text-transform:uppercase;overflow-wrap:anywhere}
+.match .mt em{font-style:normal;color:var(--gold);padding:0 .12em}
+.match .mn{font-size:14px;color:rgba(255,255,255,.85);line-height:1.3}
+.match .mr{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right}
+.match .mr b{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.match .mr span{font-size:12px;color:rgba(255,255,255,.8);white-space:nowrap}
+.match.live .mk::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:1px}
+</style>
+  <button class="match" id="match" type="button" hidden>
+    <span class="ml"><span class="mk" id="mk"></span><span class="mt" id="mt"></span><span class="mn" id="mn"></span></span>
+    <span class="mr"><b id="mb"></b><span id="ms"></span></span>
+  </button>
+
+<style>
 .rings{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:thin}
 .ring{flex:0 0 auto;background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:6px;width:78px}
 .ring i{font-style:normal;width:68px;height:68px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,var(--kop),var(--gold),var(--teal),var(--kop));display:block}
@@ -281,6 +300,7 @@ const ago = iso => {
 
 /* ---------- data ---------- */
 let feedStories = [], addedStories = [], stories = [], loaded = false, statsStories = [], statsUpdated = '';
+let match = null;
 let seen = new Set();
 try { seen = new Set(JSON.parse(localStorage.getItem('lfc-stories-seen') || '[]')); } catch {}
 const saveSeen = () => { try { localStorage.setItem('lfc-stories-seen', JSON.stringify([...seen])); } catch {} };
@@ -306,7 +326,8 @@ function normalizeAdded(d) {
   };
 }
 function merge() {
-  stories = [...addedStories, ...feedStories].sort((a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0));
+  const now = Date.now();
+  stories = [...addedStories, ...feedStories].filter(s => !(Date.parse(s.expires) < now)).sort((a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0));
   renderHome();
 }
 
@@ -324,7 +345,39 @@ function photo(img, box, url, focus) {
   img.onerror = () => box.classList.remove('photo');
   box.classList.remove('photo'); img.src = u;
 }
+/* ---------- matchday ----------
+   match.json describes the next or the latest match. Before kick-off the card opens the `pre` queue,
+   once `score` is filled it opens `post`. The order in those lists is editorial: most important first. */
+function matchQueue() {
+  if (!match) return [];
+  const ids = match.score && Array.isArray(match.post) && match.post.length ? match.post : (match.pre || []);
+  const all = [...feedStories, ...statsStories];
+  return ids.map(id => all.find(s => s.id === id)).filter(Boolean);
+}
+function renderMatch() {
+  const box = $('match'), now = Date.now(), ko = match ? Date.parse(match.kickoff) : NaN;
+  if (!match || !ko || now > (Date.parse(match.until) || ko + 36 * 3600e3) || now < ko - 48 * 3600e3) { box.hidden = true; return; }
+  const q = matchQueue(); if (!q.length) { box.hidden = true; return; }
+  box.hidden = false;
+  const mt = $('mt'); mt.textContent = '';
+  if (match.score) mt.append(match.home + ' ', el('em', '', match.score), ' ' + match.away); else mt.append(match.home + ' v ' + match.away);
+  const at = new Date(ko).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }), mins = Math.round((ko - now) / 60000);
+  box.classList.toggle('live', !match.score && mins <= 0);
+  if (match.score) { $('mk').textContent = 'Full time · ' + match.competition; $('mb').textContent = 'FT'; $('ms').textContent = match.venue || ''; }
+  else if (mins > 0) {
+    $('mk').textContent = (mins < 24 * 60 ? 'Matchday' : 'Next match') + ' · ' + match.competition;
+    $('mb').textContent = mins >= 24 * 60 ? Math.floor(mins / 1440) + 'd ' + Math.floor(mins % 1440 / 60) + 'h' : mins >= 60 ? Math.floor(mins / 60) + 'h ' + String(mins % 60).padStart(2, '0') + 'm' : mins + ' min';
+    $('ms').textContent = 'to kick-off, ' + at;
+  } else { $('mk').textContent = 'Under way · ' + match.competition; $('mb').textContent = at; $('ms').textContent = 'kick-off, your time'; }
+  const unseen = q.filter(s => !seen.has(s.id) && s.type !== 'stats').length;
+  const note = match.score ? match.notePost : match.note;
+  $('mn').textContent = (note ? note + ' ' : '') + q.length + (q.length === 1 ? ' story' : ' stories') + (unseen ? ', ' + unseen + ' new' : '');
+  box.onclick = () => { const first = q.findIndex(s => !seen.has(s.id)); open('Matchday', q, first < 0 ? 0 : first); };
+}
+setInterval(() => { if (match && !$('player').classList.contains('on')) renderMatch(); }, 30000);
+
 function renderHome() {
+  renderMatch();
   const rings = $('rings'); rings.textContent = '';
   for (const t of topics()) {
     const q = queueFor(t); if (!q.length) continue;
@@ -620,6 +673,8 @@ fetch('stories.json').then(r => r.json()).then(d => {
   loaded = true;
   merge();
 }).catch(() => { $('status').textContent = 'The feed file did not load. Reload the page to try again.'; });
+/* match.json is optional too: without it there is no matchday card */
+fetch('match.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { if (d && d.kickoff) { match = d; renderHome(); } }).catch(() => {});
 /* stats are optional: if stats.json is missing the home page simply has no Stats block */
 fetch('stats.json').then(r => r.ok ? r.json() : null).then(d => {
   if (!d || !Array.isArray(d.stories)) return;

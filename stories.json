@@ -4,6 +4,105 @@
  },
  "stories": [
   {
+   "id": "md-villa-brief",
+   "type": "external",
+   "title": "Tonight: Aston Villa v Liverpool. What you need before kick-off",
+   "published": "2026-12-30T17:55:00Z",
+   "expires": "2026-12-30T22:30:00Z",
+   "via": "This Is Anfield, Flashscore, Sports Mole",
+   "image": "",
+   "tags": [
+    "Matchday",
+    "Aston Villa",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "table",
+     "title": "The essentials",
+     "rows": [
+      {
+       "n": "",
+       "name": "Kick-off",
+       "club": "Wednesday 30 December",
+       "value": "8.15pm UK",
+       "hl": true
+      },
+      {
+       "n": "",
+       "name": "Venue",
+       "club": "Birmingham",
+       "value": "Villa Park"
+      },
+      {
+       "n": "",
+       "name": "Referee",
+       "club": "VAR: Matt Donohue",
+       "value": "Andy Madley"
+      },
+      {
+       "n": "",
+       "name": "Last meeting",
+       "club": "15 May 2026, Villa Park",
+       "value": "4–2 Villa"
+      }
+     ],
+     "note": "Liverpool's last league game of 2026."
+    },
+    {
+     "kind": "versus",
+     "title": "Fifth against sixth",
+     "left": "Liverpool",
+     "right": "Aston Villa",
+     "rows": [
+      {
+       "label": "Position",
+       "l": "5th",
+       "r": "6th",
+       "win": "l"
+      },
+      {
+       "label": "Points",
+       "l": 30,
+       "r": 28
+      },
+      {
+       "label": "Goals scored",
+       "l": 24,
+       "r": 31
+      },
+      {
+       "label": "Goal difference",
+       "l": "+7",
+       "r": "+8"
+      }
+     ],
+     "note": "Both have played 17. Leeds are fourth, also on 30, with a game more."
+    },
+    {
+     "kind": "text",
+     "heading": "What is at stake",
+     "body": "Any points take Liverpool above Leeds and into the top four. Lose, and Villa go past them. Arsenal lead the table on 38."
+    },
+    {
+     "kind": "text",
+     "heading": "Who is missing",
+     "body": "Milos Kerkez is suspended after a fifth booking, so Konstantinos Tsimikas should start. Ekitike, Bradley, Endo and Gravenberch are out. Van Dijk, Barcola and Gakpo are doubts, and illness has been going through the squad. Ronald Araujo is back from his ban."
+    },
+    {
+     "kind": "text",
+     "heading": "The hosts",
+     "body": "Villa have won three in a row without conceding, the last a 2-0 against Leeds on Boxing Day. At home they are less sure: three wins in nine league games. Joao Gomes is suspended, Onana and Goretzka are injured. Nicolas Jackson has 10 league goals."
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "defeats in Liverpool's last 60 top-flight games played in December",
+     "note": "42 wins and 16 draws. They drew 1-1 at Hull on Boxing Day"
+    }
+   ]
+  },
+  {
    "id": "ext-villa-predicted-xi",
    "type": "external",
    "title": "Predicted XI at Villa Park: Kerkez banned, Tsimikas in",
