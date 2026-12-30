@@ -4,6 +4,353 @@
  },
  "stories": [
   {
+   "id": "ext-munoz-ill",
+   "type": "external",
+   "title": "Munoz waited at the hotel, then missed Villa with a temperature",
+   "published": "2026-12-30T20:09:00Z",
+   "via": "DaveOCKOP, CaughtOffside",
+   "image": "img/ext-munoz-ill.webp",
+   "focus": "55% 20%",
+   "tags": [
+    "Victor Munoz",
+    "Andoni Iraola",
+    "Aston Villa",
+    "Injuries"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The latest to fall ill",
+     "body": "Victor Munoz was left out of the squad at Villa Park through illness. He played at Hull on Boxing Day, but a bug has been going round the Liverpool dressing room."
+    },
+    {
+     "kind": "quote",
+     "text": "We’ve been waiting for him and he had a temperature just before travelling, so we decided that it didn’t make sense.",
+     "by": "Andoni Iraola, to Sky Sports"
+    },
+    {
+     "kind": "text",
+     "heading": "A late call",
+     "body": "Munoz made the journey separately, by car. Liverpool gave him until the last moment to recover before ruling him out."
+    },
+    {
+     "kind": "quote",
+     "text": "I think we are in a situation where we can fight for the game, definitely.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "3",
+     "label": "goal involvements against Bournemouth this month",
+     "note": "Two goals and an assist in the League Cup"
+    },
+    {
+     "kind": "embed",
+     "heading": "James Pearce on X",
+     "body": "The Athletic reporter on Munoz missing out, before kick-off.",
+     "url": "https://x.com/JamesPearceLFC/status/2138353142517424430",
+     "label": "Open on X"
+    }
+   ]
+  },
+  {
+   "id": "ext-young-adult-tickets",
+   "type": "external",
+   "title": "Liverpool pause some Young Adult ticket discounts over misuse",
+   "published": "2026-12-30T20:09:00Z",
+   "via": "Liverpool FC, Liverpool Echo",
+   "image": "img/ext-young-adult-tickets.webp",
+   "focus": "45% 50%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Anfield",
+    "Fans",
+    "Tickets"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "What has changed",
+     "body": "Liverpool have suspended Young Adult prices in the Additional Members Sale, on the Ticket Exchange and for late cup tickets at Anfield. The club calls it temporary."
+    },
+    {
+     "kind": "stat",
+     "value": "60%",
+     "label": "of Young Adult tickets misused, at most",
+     "note": "The club says up to this share went to people outside the 17–24 age range or were being touted"
+    },
+    {
+     "kind": "versus",
+     "title": "Main Stand example, 2026/27",
+     "left": "Adult",
+     "right": "Young adult",
+     "rows": [
+      {
+       "label": "Price",
+       "l": "£62.75",
+       "r": "£31.50",
+       "win": "r"
+      }
+     ],
+     "note": "An example quoted by the Liverpool Echo."
+    },
+    {
+     "kind": "text",
+     "heading": "What stays the same",
+     "body": "Young Adult season tickets, the dedicated section, Members Sale tickets and Auto Cup Scheme registrations are not affected."
+    },
+    {
+     "kind": "quote",
+     "text": "Not a blanket solution that discriminates against the legitimate.",
+     "by": "Spirit of Shankly, on how abuse should be handled"
+    },
+    {
+     "kind": "text",
+     "heading": "What happens next",
+     "body": "The club wants stronger identity checks and hopes to have them ready before the season ends. Spirit of Shankly say they were not consulted and have asked for a meeting."
+    }
+   ]
+  },
+  {
+   "id": "ext-wright-promotion",
+   "type": "external",
+   "title": "Opinion: Will Wright is about to outgrow the Under-21s",
+   "published": "2026-12-30T20:09:00Z",
+   "via": "Anfield Watch",
+   "image": "img/t-eight-points-better.webp",
+   "focus": "40% 22%",
+   "tags": [
+    "Will Wright",
+    "Djylian N'Guessan",
+    "Academy",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "10",
+     "label": "goals in six UEFA Youth League games",
+     "note": "Will Wright has two assists there as well"
+    },
+    {
+     "kind": "text",
+     "heading": "Prolific at home too",
+     "body": "The striker also has seven goals and two assists in Premier League 2. Andoni Iraola has already been naming him on the first-team bench."
+    },
+    {
+     "kind": "text",
+     "heading": "A new rival for minutes",
+     "body": "Djylian N'Guessan is due to join next month and start with the Under-21s, according to The Athletic. He will need games, and Wright is the one playing them."
+    },
+    {
+     "kind": "text",
+     "heading": "First team or loan?",
+     "body": "Anfield Watch expects a step up to senior football within weeks. A loan with regular minutes looks more likely than a big role under Iraola."
+    }
+   ]
+  },
+  {
+   "id": "ext-aghehowa-link",
+   "type": "external",
+   "title": "Report: Liverpool among the admirers of Porto's Samu Aghehowa",
+   "published": "2026-12-30T20:09:00Z",
+   "via": "TEAMtalk, Anfield Watch",
+   "image": "img/t-iraola-halfway.webp",
+   "focus": "50% 25%",
+   "tags": [
+    "Samu Aghehowa",
+    "Transfers",
+    "Porto",
+    "Alexander Isak"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Another striker linked",
+     "body": "TEAMtalk reports that Liverpool and Manchester City both admire Porto forward Samu Aghehowa. Chelsea tried to sign him in 2024 and are still watching."
+    },
+    {
+     "kind": "stat",
+     "value": "€100m",
+     "label": "release clause in his contract",
+     "note": "His deal runs until 2029"
+    },
+    {
+     "kind": "text",
+     "heading": "Porto dig in",
+     "body": "The Portuguese club want to keep him and are keen to agree new terms, partly to guard against a mid-season bid."
+    },
+    {
+     "kind": "text",
+     "heading": "Does he fit?",
+     "body": "Anfield Watch is not convinced. Aghehowa is a pure No 9, and Liverpool already have Alexander Isak, with Hugo Ekitike working his way back from injury."
+    }
+   ]
+  },
+  {
+   "id": "ext-endo-january",
+   "type": "external",
+   "title": "Endo at 'rock bottom': who could make room for Camara in January",
+   "published": "2026-12-30T20:09:00Z",
+   "via": "Liverpool Echo, Anfield Index",
+   "image": "img/ext-endo-january.webp",
+   "focus": "60% 20%",
+   "credit": "IMAGO",
+   "tags": [
+    "Wataru Endo",
+    "Lamine Camara",
+    "Federico Chiesa",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Two exits to watch",
+     "body": "Liverpool are still following Monaco midfielder Lamine Camara. Departures could shape what they do, and Federico Chiesa and Wataru Endo are the names in the frame."
+    },
+    {
+     "kind": "quote",
+     "text": "I think I’m at rock bottom right now.",
+     "by": "Wataru Endo"
+    },
+    {
+     "kind": "text",
+     "heading": "Endo wants to respond",
+     "body": "He has barely featured under Andoni Iraola. Liverpool would not block a suitable move, but his contract runs to summer 2027 and he may stay until the season ends."
+    },
+    {
+     "kind": "quote",
+     "text": "I think this will be a year where I need to show people that Endo can still do it.",
+     "by": "Wataru Endo"
+    },
+    {
+     "kind": "stat",
+     "value": "21",
+     "label": "players used in the league before the Villa game",
+     "note": "The joint fewest in the division, with Leeds and Nottingham Forest"
+    },
+    {
+     "kind": "text",
+     "heading": "No promise of signings",
+     "body": "Liverpool are preparing for January without guaranteeing arrivals. Talks with Alexis Mac Allister over a new deal are said to be moving the right way."
+    }
+   ]
+  },
+  {
+   "id": "t-villa-bench-fans",
+   "type": "blog",
+   "title": "'This is horrendous': Liverpool fans react to worrying squad situation ahead of Aston Villa clash",
+   "link": "https://tribuna.com/en/blogs/this-is-horrendous-liverpool-fans-react-to-worrying-squad-si/",
+   "published": "2026-12-30T19:52:27Z",
+   "image": "img/t-villa-bench-fans.webp",
+   "focus": "46% 25%",
+   "tags": [
+    "Andoni Iraola",
+    "Fan reactions",
+    "Aston Villa",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The bench is the story",
+     "body": "Injuries, illness and a suspension left Andoni Iraola short at Villa Park. When the team sheet came out, many Liverpool fans looked straight past the XI to the substitutes."
+    },
+    {
+     "kind": "quote",
+     "text": "That bench is just horrendous!! Injuries and illness I get but my word that is scary.",
+     "by": "Coventry_Bee, on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Few options in attack",
+     "body": "Rio Ngumoha, Lewis Koumas, Federico Chiesa and Will Wright were the forwards in reserve. Cody Gakpo and Victor Munoz were both unavailable."
+    },
+    {
+     "kind": "quote",
+     "text": "Lack of depth is detrimental, any positive result will be a bonus",
+     "by": "liverheart, on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Eyes on January",
+     "body": "A common conclusion: Liverpool need signings when the window opens. Some fans pointed at sporting director Julian Ward, others at Michael Edwards."
+    },
+    {
+     "kind": "quote",
+     "text": "As soon as we get a couple of injuries or absentees we look so vulnerable.",
+     "by": "DannLFCTR, on X"
+    }
+   ]
+  },
+  {
+   "id": "t-villa-xi",
+   "type": "news",
+   "title": "Liverpool starting XI vs Aston Villa revealed",
+   "link": "https://tribuna.com/en/news/2026-12-30-liverpool-starting-xi-vs-aston-villa-revealed/",
+   "published": "2026-12-30T19:13:09Z",
+   "image": "img/t-villa-xi.webp",
+   "focus": "8% 20%",
+   "credit": "Carl Recine / Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Bradley Barcola",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The XI at Villa Park",
+     "body": "Alisson; Frimpong, Araujo, Jacquet, Tsimikas; Mac Allister, Nyoni; Szoboszlai, Wirtz, Barcola; Isak."
+    },
+    {
+     "kind": "stat",
+     "value": "4",
+     "label": "changes from the draw at Hull",
+     "note": "Araujo, Tsimikas, Wirtz and Barcola come in"
+    },
+    {
+     "kind": "text",
+     "heading": "Who is still missing",
+     "body": "Virgil van Dijk, Cody Gakpo and Ryan Gravenberch are not in the squad. Milos Kerkez is suspended, so Konstantinos Tsimikas starts at left-back."
+    },
+    {
+     "kind": "text",
+     "heading": "On the bench",
+     "body": "Mamardashvili, Gomez, Chiesa, Leoni, Chambers, McConnell, Koumas, Ngumoha, Wright."
+    },
+    {
+     "kind": "versus",
+     "title": "Before kick-off",
+     "left": "Liverpool",
+     "right": "Aston Villa",
+     "rows": [
+      {
+       "label": "Position",
+       "l": "5th",
+       "r": "6th",
+       "win": "l"
+      },
+      {
+       "label": "Points",
+       "l": 30,
+       "r": 28,
+       "win": "l"
+      }
+     ],
+     "note": "A win for either side could put them in the top four."
+    },
+    {
+     "kind": "embed",
+     "heading": "The team sheet",
+     "body": "Posted by Liverpool on X.",
+     "url": "https://x.com/LFC/status/2138349426087276854",
+     "label": "Open on X"
+    }
+   ]
+  },
+  {
    "id": "md-villa-brief",
    "type": "external",
    "title": "Tonight: Aston Villa v Liverpool. What you need before kick-off",
