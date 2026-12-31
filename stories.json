@@ -4,6 +4,270 @@
  },
  "stories": [
   {
+   "id": "ext-barcola-landing",
+   "type": "external",
+   "title": "Barcola landed on his right leg and needed help off: the worry behind the 5-2",
+   "published": "2026-12-31T11:03:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-barcola-landing.webp",
+   "focus": "50% 22%",
+   "credit": "IMAGO",
+   "tags": [
+    "Bradley Barcola",
+    "Injuries",
+    "Aston Villa"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "How it happened",
+     "body": "Bradley Barcola came down awkwardly on his right leg midway through the second half at Villa Park. He stayed on the ground and the medical staff were with him quickly."
+    },
+    {
+     "kind": "text",
+     "heading": "Unable to walk freely",
+     "body": "Anfield Index reports that he needed support to leave the pitch and was not walking properly as he went down the tunnel."
+    },
+    {
+     "kind": "text",
+     "heading": "Why it hurts",
+     "body": "Barcola was the only natural winger in the starting XI. Rio Ngumoha had been left on the bench to rest."
+    },
+    {
+     "kind": "bars",
+     "title": "Barcola in the league this season",
+     "items": [
+      {
+       "label": "Games",
+       "value": 14
+      },
+      {
+       "label": "Assists",
+       "value": 5
+      },
+      {
+       "label": "Goals",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "What we do not know",
+     "body": "The report gives no diagnosis and no return date. Coventry City come to Anfield on Saturday 2 January."
+    }
+   ]
+  },
+  {
+   "id": "ext-chiesa-first-touch",
+   "type": "external",
+   "title": "'I think it's the first time I've done it': Chiesa on scoring with his first touch",
+   "published": "2026-12-31T11:03:00Z",
+   "via": "Liverpool Echo, LFC TV",
+   "image": "img/ext-chiesa-first-touch.webp",
+   "focus": "55% 35%",
+   "tags": [
+    "Federico Chiesa",
+    "Aston Villa",
+    "Andoni Iraola"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A career first",
+     "body": "Federico Chiesa came on at Villa Park and put Liverpool 3-2 up with his first touch. He told LFC TV he could not remember doing that before."
+    },
+    {
+     "kind": "quote",
+     "text": "I always try to do my best and the best came immediately, scoring with my first touch. It feels great.",
+     "by": "Federico Chiesa, LFC TV"
+    },
+    {
+     "kind": "text",
+     "heading": "Straight from training",
+     "body": "The goal was a rehearsed habit. Chiesa says Andoni Iraola always asks his wingers to be at the second post for tap-ins."
+    },
+    {
+     "kind": "quote",
+     "text": "I was there and have done my job and I'm happy.",
+     "by": "Federico Chiesa, LFC TV"
+    },
+    {
+     "kind": "text",
+     "heading": "His song again",
+     "body": "The away end sang his chant after the goal. Chiesa said it was really nice to hear and brought back great memories."
+    },
+    {
+     "kind": "quote",
+     "text": "We also have top youngsters who are showing they have a bright future at Liverpool.",
+     "by": "Federico Chiesa, LFC TV"
+    }
+   ]
+  },
+  {
+   "id": "ext-gomez-madrid",
+   "type": "external",
+   "title": "Report: Joe Gomez offered to Real Madrid, and Mourinho said no",
+   "published": "2026-12-31T11:03:00Z",
+   "via": "Anfield Watch, Ekrem Konur",
+   "image": "img/ext-gomez-madrid.webp",
+   "focus": "50% 20%",
+   "tags": [
+    "Joe Gomez",
+    "Transfers",
+    "Real Madrid"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The offer",
+     "body": "Joe Gomez's representatives put him forward to Real Madrid as a free transfer for next season, journalist Ekrem Konur reports."
+    },
+    {
+     "kind": "text",
+     "heading": "The answer",
+     "body": "Madrid turned it down. According to Konur, Jose Mourinho decided against the move for tactical reasons."
+    },
+    {
+     "kind": "embed",
+     "heading": "Konur's report",
+     "body": "The original post on X.",
+     "url": "https://x.com/ekremkonur/status/2138222204693221701",
+     "label": "Open on X"
+    },
+    {
+     "kind": "stat",
+     "value": "2027",
+     "label": "Gomez's contract runs out in June",
+     "note": "Konur says talks over a new deal have stalled"
+    },
+    {
+     "kind": "text",
+     "heading": "Longest at Anfield",
+     "body": "Nobody in the current squad has been at Liverpool longer. Anfield Watch points to his injuries and his wages, and expects him to leave."
+    }
+   ]
+  },
+  {
+   "id": "ext-zaire-emery",
+   "type": "external",
+   "title": "Report: Liverpool among the admirers of PSG's Warren Zaire-Emery",
+   "published": "2026-12-31T11:03:00Z",
+   "via": "TEAMtalk, Anfield Watch",
+   "image": "img/ext-zaire-emery.webp",
+   "focus": "57% 25%",
+   "tags": [
+    "Warren Zaire-Emery",
+    "Transfers",
+    "PSG",
+    "Lamine Camara"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A new name in midfield",
+     "body": "TEAMtalk reports that Liverpool are keeping an eye on Warren Zaire-Emery, 20, alongside Monaco's Lamine Camara. Arsenal and Chelsea are watching him too."
+    },
+    {
+     "kind": "stat",
+     "value": "200+",
+     "label": "appearances for PSG",
+     "note": "He made his debut in 2022, aged 16"
+    },
+    {
+     "kind": "text",
+     "heading": "The opening",
+     "body": "Luis Enrique has used him at full-back and in defence in nearly half of his games over the past 18 months. English clubs are said to be offering a fixed role in midfield."
+    },
+    {
+     "kind": "stat",
+     "value": "2029",
+     "label": "his contract at PSG",
+     "note": "The club also hold an option to extend"
+    },
+    {
+     "kind": "text",
+     "heading": "PSG are calm",
+     "body": "The French champions want to improve his deal and are confident of settling it in 2027. The report does not mention a bid from Liverpool."
+    },
+    {
+     "kind": "text",
+     "heading": "Why Liverpool would look",
+     "body": "Anfield Watch sees midfield as the problem area, with 19-year-old Trey Nyoni already a key man. It would put Zaire-Emery at the top of the list."
+    }
+   ]
+  },
+  {
+   "id": "t-wirtz-hazard",
+   "type": "blog",
+   "title": "Florian Wirtz surpasses Eden Hazard in impressive creative metric after 50 Premier League appearances - only two have managed more",
+   "link": "https://tribuna.com/en/blogs/florian-wirtz-surpasses-eden-hazard-in-impressive-creative-m/",
+   "published": "2026-12-31T10:40:15Z",
+   "image": "img/1000483919.webp",
+   "focus": "50% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Premier League",
+    "Eden Hazard",
+    "Kevin De Bruyne"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "105",
+     "label": "open-play chances created",
+     "note": "Florian Wirtz in his first 50 Premier League games. Set pieces are not counted"
+    },
+    {
+     "kind": "bars",
+     "title": "Open-play chances after 50 games",
+     "items": [
+      {
+       "label": "Mesut Ozil",
+       "value": 124
+      },
+      {
+       "label": "Florian Wirtz",
+       "value": 105
+      },
+      {
+       "label": "Kevin De Bruyne",
+       "value": 105
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Who is ahead",
+     "body": "Only Ozil and David Silva created more over the same stretch. Eden Hazard, in his first 50 games for Chelsea, created fewer."
+    },
+    {
+     "kind": "bars",
+     "title": "Game number 50, at Villa Park",
+     "items": [
+      {
+       "label": "Chances created",
+       "value": 4
+      },
+      {
+       "label": "Assists",
+       "value": 2
+      },
+      {
+       "label": "Goals",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "An answer to the doubts",
+     "body": "Wirtz has been criticised since his big move from Bayer Leverkusen. The numbers put him in the company of the league's best playmakers."
+    }
+   ]
+  },
+  {
    "id": "ext-comeback-record",
    "type": "external",
    "title": "No team had done this away from home: Liverpool's Villa comeback is a Premier League first",
