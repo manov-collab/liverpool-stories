@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:02:24Z",
+ "updated": "2026-12-31T10:11:34Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T23:02:24Z"
+   "published": "2026-12-31T10:11:34Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T23:02:24Z"
+   "published": "2026-12-31T10:11:34Z"
   },
   {
    "id": "stats-table",
@@ -515,6 +515,13 @@
       },
       {
        "n": 2,
+       "name": "Harvey Barnes",
+       "club": "Newcastle United",
+       "value": 10,
+       "hl": false
+      },
+      {
+       "n": 2,
        "name": "Dominic Calvert-Lewin",
        "club": "Leeds United",
        "value": 10,
@@ -528,53 +535,46 @@
        "hl": false
       },
       {
-       "n": 4,
-       "name": "Harvey Barnes",
-       "club": "Newcastle United",
+       "n": 5,
+       "name": "João Pedro",
+       "club": "Chelsea",
+       "value": 9,
+       "hl": false
+      },
+      {
+       "n": 6,
+       "name": "Bruno Fernandes",
+       "club": "Manchester United",
        "value": 8,
        "hl": false
       },
       {
-       "n": 4,
+       "n": 6,
        "name": "Alysson",
        "club": "Aston Villa",
        "value": 8,
        "hl": false
       },
       {
-       "n": 4,
-       "name": "João Pedro",
+       "n": 8,
+       "name": "Morgan Rogers",
        "club": "Chelsea",
-       "value": 8,
+       "value": 7,
        "hl": false
       },
       {
-       "n": 7,
+       "n": 8,
        "name": "Thierno Barry",
        "club": "Everton",
        "value": 7,
        "hl": false
       },
       {
-       "n": 7,
+       "n": 8,
        "name": "Kai Havertz",
        "club": "Arsenal",
        "value": 7,
        "hl": false
-      },
-      {
-       "n": 7,
-       "name": "Bruno Fernandes",
-       "club": "Manchester United",
-       "value": 7,
-       "hl": false
-      },
-      {
-       "n": 7,
-       "name": "Alexander Isak",
-       "club": "Liverpool",
-       "value": 7,
-       "hl": true
       }
      ]
     },
@@ -585,53 +585,65 @@
       {
        "n": 1,
        "name": "Alexander Isak",
-       "club": "16 apps, 0 assists",
+       "club": "17 apps, 0 assists",
        "value": 7
       },
       {
        "n": 2,
        "name": "Florian Wirtz",
-       "club": "17 apps, 6 assists",
+       "club": "18 apps, 8 assists",
+       "value": 4
+      },
+      {
+       "n": 3,
+       "name": "Dominik Szoboszlai",
+       "club": "16 apps, 4 assists",
        "value": 3
       },
       {
-       "n": 2,
+       "n": 3,
        "name": "Cody Gakpo",
        "club": "10 apps, 3 assists",
        "value": 3
       },
       {
-       "n": 2,
-       "name": "Dominik Szoboszlai",
-       "club": "15 apps, 2 assists",
-       "value": 3
-      },
-      {
-       "n": 2,
+       "n": 3,
        "name": "Víctor Muñoz",
        "club": "16 apps, 1 assist",
        "value": 3
       },
       {
-       "n": 6,
+       "n": 3,
        "name": "Alexis Mac Allister",
-       "club": "16 apps, 0 assists",
-       "value": 2
+       "club": "17 apps, 0 assists",
+       "value": 3
       },
       {
        "n": 7,
        "name": "Bradley Barcola",
-       "club": "13 apps, 5 assists",
+       "club": "14 apps, 5 assists",
        "value": 1
       },
       {
        "n": 7,
        "name": "Rio Ngumoha",
-       "club": "15 apps, 1 assist",
+       "club": "16 apps, 1 assist",
+       "value": 1
+      },
+      {
+       "n": 7,
+       "name": "Trey Nyoni",
+       "club": "16 apps, 0 assists",
+       "value": 1
+      },
+      {
+       "n": 7,
+       "name": "Federico Chiesa",
+       "club": "3 apps, 0 assists",
        "value": 1
       }
      ],
-     "note": "6 goals not credited to a current squad player: an own goal or a player who has left."
+     "note": "1 goal not credited to a current squad player: an own goal or a player who has left."
     }
    ],
    "summary": "4th, 33 pts",
@@ -639,7 +651,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T23:02:24Z"
+   "published": "2026-12-31T10:11:34Z"
   },
   {
    "id": "stats-ucl",
@@ -1273,7 +1285,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T23:02:24Z"
+   "published": "2026-12-31T10:11:34Z"
   },
   {
    "id": "stats-squad",
@@ -1285,19 +1297,19 @@
      "items": [
       {
        "label": "Florian Wirtz",
-       "value": 6
+       "value": 8
       },
       {
        "label": "Bradley Barcola",
        "value": 5
       },
       {
-       "label": "Cody Gakpo",
-       "value": 3
+       "label": "Dominik Szoboszlai",
+       "value": 4
       },
       {
-       "label": "Dominik Szoboszlai",
-       "value": 2
+       "label": "Cody Gakpo",
+       "value": 3
       },
       {
        "label": "Víctor Muñoz",
@@ -1313,7 +1325,7 @@
        "n": "1",
        "name": "Alisson Becker",
        "club": "Brazil, 34",
-       "value": 17
+       "value": 18
       },
       {
        "n": "25",
@@ -1349,7 +1361,7 @@
        "n": "2",
        "name": "Joe Gomez",
        "club": "England, 29",
-       "value": 8
+       "value": 9
       },
       {
        "n": "4",
@@ -1361,7 +1373,7 @@
        "n": "5",
        "name": "Jérémy Jacquet",
        "club": "France, 21",
-       "value": 17
+       "value": 18
       },
       {
        "n": "6",
@@ -1379,13 +1391,13 @@
        "n": "15",
        "name": "Giovanni Leoni",
        "club": "Italy, 20",
-       "value": 0
+       "value": 1
       },
       {
        "n": "21",
        "name": "Kostas Tsimikas",
        "club": "Greece, 30",
-       "value": 6
+       "value": 7
       }
      ]
     },
@@ -1397,13 +1409,13 @@
        "n": "30",
        "name": "Jeremie Frimpong",
        "club": "Netherlands, 26",
-       "value": 11
+       "value": 12
       },
       {
        "n": "33",
        "name": "Ronald Araujo",
        "club": "Uruguay, 27",
-       "value": 16
+       "value": 17
       },
       {
        "n": "44",
@@ -1439,19 +1451,19 @@
        "n": "7",
        "name": "Florian Wirtz",
        "club": "Germany, 23",
-       "value": 17
+       "value": 18
       },
       {
        "n": "8",
        "name": "Dominik Szoboszlai",
        "club": "Hungary, 26",
-       "value": 15
+       "value": 16
       },
       {
        "n": "10",
        "name": "Alexis Mac Allister",
        "club": "Argentina, 28",
-       "value": 16
+       "value": 17
       },
       {
        "n": "38",
@@ -1463,7 +1475,7 @@
        "n": "42",
        "name": "Trey Nyoni",
        "club": "England, 19",
-       "value": 15
+       "value": 16
       },
       {
        "n": "53",
@@ -1493,13 +1505,13 @@
        "n": "9",
        "name": "Alexander Isak",
        "club": "Sweden, 27",
-       "value": 16
+       "value": 17
       },
       {
        "n": "14",
        "name": "Federico Chiesa",
        "club": "Italy, 29",
-       "value": 2
+       "value": 3
       },
       {
        "n": "18",
@@ -1523,13 +1535,13 @@
        "n": "29",
        "name": "Bradley Barcola",
        "club": "France, 24",
-       "value": 13
+       "value": 14
       },
       {
        "n": "67",
        "name": "Lewis Koumas",
        "club": "Wales, 21",
-       "value": 14
+       "value": 15
       }
      ]
     },
@@ -1541,7 +1553,7 @@
        "n": "73",
        "name": "Rio Ngumoha",
        "club": "England, 18",
-       "value": 15
+       "value": 16
       },
       {
        "n": "76",
@@ -1569,7 +1581,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-30T23:02:24Z"
+   "published": "2026-12-31T10:11:34Z"
   }
  ]
 }

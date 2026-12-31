@@ -4,6 +4,816 @@
  },
  "stories": [
   {
+   "id": "ext-comeback-record",
+   "type": "external",
+   "title": "No team had done this away from home: Liverpool's Villa comeback is a Premier League first",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Sky Sports, Opta",
+   "image": "img/ext-comeback-record.webp",
+   "focus": "56% 20%",
+   "tags": [
+    "Liverpool records",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A first in league history",
+     "body": "Teams have come back from two down before. Until Villa Park, none had been two behind away from home in the Premier League and still won by three."
+    },
+    {
+     "kind": "versus",
+     "title": "One night, two scorelines",
+     "left": "Aston Villa",
+     "right": "Liverpool",
+     "rows": [
+      {
+       "label": "After 26 minutes",
+       "l": 2,
+       "r": 0,
+       "win": "l"
+      },
+      {
+       "label": "Full time",
+       "l": 2,
+       "r": 5,
+       "win": "r"
+      }
+     ],
+     "note": "Villa had ten men from the 40th minute"
+    },
+    {
+     "kind": "embed",
+     "heading": "Opta on the record",
+     "body": "The statistic, posted after full time.",
+     "url": "https://x.com/OptaJoe/status/2138399716992024794",
+     "label": "Open on X"
+    },
+    {
+     "kind": "stat",
+     "value": "13",
+     "label": "games unbeaten for Villa before this",
+     "note": "Liverpool ended the run"
+    }
+   ]
+  },
+  {
+   "id": "ext-iraola-second-post",
+   "type": "external",
+   "title": "'The smell for the second balls': why Iraola sent on Chiesa",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-chiesa-italy.webp",
+   "focus": "52% 26%",
+   "credit": "IMAGO",
+   "tags": [
+    "Federico Chiesa",
+    "Andoni Iraola",
+    "Aston Villa"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A plan, not a punt",
+     "body": "Federico Chiesa's goal at Villa Park came from the spot his manager had asked him to attack. Andoni Iraola explained the thinking after the game."
+    },
+    {
+     "kind": "text",
+     "heading": "What was missing",
+     "body": "Liverpool were creating plenty from wide areas, but nobody was arriving at the far post. Chiesa has played as a No 9, so he was told to be that man."
+    },
+    {
+     "kind": "quote",
+     "text": "He has the smell for the second balls, the second-post situations.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "71'",
+     "label": "Chiesa makes it 3-2",
+     "note": "Two minutes after coming on, with his first touch"
+    },
+    {
+     "kind": "quote",
+     "text": "He's honest and he scores the goal and, honestly, I am very happy for him.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
+   "id": "ext-koumas-mentality",
+   "type": "external",
+   "title": "'Whoever won went fourth': Lewis Koumas on his goal and the win at Villa",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-koumas-mentality.webp",
+   "focus": "64% 10%",
+   "tags": [
+    "Lewis Koumas",
+    "Aston Villa",
+    "Trey Nyoni"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "87'",
+     "label": "Lewis Koumas makes it 4-2",
+     "note": "His first Premier League goal, from Florian Wirtz's pass"
+    },
+    {
+     "kind": "text",
+     "heading": "One job",
+     "body": "Koumas came off the bench with a simple idea: when you come on, you try to score. He felt the game was hard at first, and that Trey Nyoni's goal began the recovery."
+    },
+    {
+     "kind": "quote",
+     "text": "It's an important win. I think whoever won went fourth.",
+     "by": "Lewis Koumas"
+    },
+    {
+     "kind": "text",
+     "heading": "Nyoni's warning",
+     "body": "Nyoni, who scored the first of the five, wants Liverpool to keep this form going without becoming complacent or sloppy."
+    },
+    {
+     "kind": "text",
+     "heading": "What comes next",
+     "body": "Coventry City visit Anfield on Saturday 2 January."
+    }
+   ]
+  },
+  {
+   "id": "ext-frimpong-dortmund",
+   "type": "external",
+   "title": "Report: Dortmund consider a January loan for Jeremie Frimpong",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Watch, Bild",
+   "image": "img/t-jackson-frimpong.webp",
+   "focus": "48% 35%",
+   "tags": [
+    "Jeremie Frimpong",
+    "Transfers",
+    "Borussia Dortmund",
+    "Conor Bradley"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A way back to Germany",
+     "body": "Borussia Dortmund are looking at Jeremie Frimpong for January, Bild report. The idea is a loan until the end of the season."
+    },
+    {
+     "kind": "text",
+     "heading": "One of several",
+     "body": "Frimpong is only one of the names on Dortmund's list, and it is not known whether Liverpool would let him leave."
+    },
+    {
+     "kind": "text",
+     "heading": "Where he stands",
+     "body": "Liverpool paid a club-record fee for a right-back when they signed him. Anfield Watch now sees him as a rotation option, with Ronald Araujo often used there."
+    },
+    {
+     "kind": "text",
+     "heading": "The Bradley question",
+     "body": "Conor Bradley has been out for a long time. Anfield Watch argues that losing Frimpong only makes sense if Liverpool are sure of Bradley's fitness."
+    }
+   ]
+  },
+  {
+   "id": "ext-bremer-enquiry",
+   "type": "external",
+   "title": "Report: Liverpool asked about Juventus defender Gleison Bremer",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Watch, TuttoJuve",
+   "image": "img/t-vvd-romano-barcelona.webp",
+   "focus": "48% 26%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Gleison Bremer",
+    "Transfers",
+    "Virgil van Dijk",
+    "Juventus"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "An unexpected name",
+     "body": "Liverpool have enquired about Juventus centre-back Gleison Bremer, according to TuttoJuve. The Brazilian was linked with them years ago, when he played for Torino."
+    },
+    {
+     "kind": "text",
+     "heading": "Juventus say no",
+     "body": "The same report says Juventus were more open to a sale a few weeks ago. They have since changed their mind and see him as central to their project."
+    },
+    {
+     "kind": "text",
+     "heading": "Why Liverpool would ask",
+     "body": "Virgil van Dijk, Joe Gomez and loanee Ronald Araujo could all be gone by the summer. That would leave Jeremy Jacquet and Giovanni Leoni, both short of experience."
+    },
+    {
+     "kind": "text",
+     "heading": "The risk",
+     "body": "A serious knee injury in 2024 cost Bremer around a year, and he has had other problems since."
+    },
+    {
+     "kind": "text",
+     "heading": "Not this winter",
+     "body": "Anfield Watch rules out a January deal but thinks the summer could be different if the price is right."
+    }
+   ]
+  },
+  {
+   "id": "ext-carreras-january",
+   "type": "external",
+   "title": "Romano: Real Madrid will not let Alvaro Carreras go in January",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Watch, Sport, Fabrizio Romano",
+   "image": "https://pictures.tribuna.com/image/e14c023d-5f1d-446a-b51f-916fc87fbaaf?width=1080&quality=70",
+   "focus": "48% 25%",
+   "tags": [
+    "Alvaro Carreras",
+    "Transfers",
+    "Real Madrid",
+    "Milos Kerkez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Liverpool asked",
+     "body": "Spanish newspaper Sport reports that Liverpool checked on Alvaro Carreras. The left-back has lost his place at Real Madrid since Marc Cucurella arrived in the summer."
+    },
+    {
+     "kind": "text",
+     "heading": "The answer for now",
+     "body": "Fabrizio Romano says Madrid do not want to lose him in mid-season. Offers may be considered in the summer."
+    },
+    {
+     "kind": "embed",
+     "heading": "Romano's update",
+     "body": "Carreras is one of the topics on his YouTube channel.",
+     "url": "https://www.youtube.com/watch?v=XpLPrsY3XyY",
+     "label": "Watch on YouTube"
+    },
+    {
+     "kind": "text",
+     "heading": "Why waiting could suit",
+     "body": "Liverpool already have two senior left-backs, Milos Kerkez and Kostas Tsimikas. Tsimikas is out of contract in the summer, which would open up a place."
+    },
+    {
+     "kind": "text",
+     "heading": "Same story in Barcelona",
+     "body": "Anfield Watch also expects Alejandro Balde, another left-back linked with Liverpool, to finish the season where he is."
+    }
+   ]
+  },
+  {
+   "id": "ext-tsimikas-fiorentina",
+   "type": "external",
+   "title": "Report: Fiorentina check on Kostas Tsimikas",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Watch, Matteo Moretto",
+   "image": "https://pictures.tribuna.com/image/43279dab-62a2-4792-84a8-95bcb7b11f3f?width=1080&quality=70",
+   "focus": "59% 25%",
+   "tags": [
+    "Kostas Tsimikas",
+    "Transfers",
+    "Fiorentina",
+    "Serie A"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Interest from Florence",
+     "body": "Fiorentina have recently asked about Kostas Tsimikas's situation, according to transfer reporter Matteo Moretto."
+    },
+    {
+     "kind": "text",
+     "heading": "He knows the league",
+     "body": "The Greek left-back, 30, spent last season on loan at Roma. Moretto says he plays little under Andoni Iraola and could leave again in January."
+    },
+    {
+     "kind": "stat",
+     "value": "2027",
+     "label": "the year his contract ends",
+     "note": "It runs out in June, so this window is Liverpool's last real chance of a fee"
+    },
+    {
+     "kind": "text",
+     "heading": "Cover needed",
+     "body": "Anfield Watch would let him go to make room for a new left-back. Alejandro Balde and Archie Brown have been linked, though that talk has cooled."
+    }
+   ]
+  },
+  {
+   "id": "ext-danns-camara-swap",
+   "type": "external",
+   "title": "Opinion: Danns to Monaco could help Liverpool get Camara",
+   "published": "2026-12-31T10:14:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-camara-expert.webp",
+   "focus": "52% 22%",
+   "credit": "Jan Kruger/Getty Images",
+   "tags": [
+    "Jayden Danns",
+    "Lamine Camara",
+    "Transfers",
+    "Monaco"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Two interests, one deal?",
+     "body": "Monaco are watching Jayden Danns, and Liverpool have long been linked with Monaco's Lamine Camara. Anfield Watch wonders whether the two could be combined, with cash on top."
+    },
+    {
+     "kind": "embed",
+     "heading": "The Danns report",
+     "body": "Simon Jones of the Daily Mail on Monaco and Marseille.",
+     "url": "https://x.com/SimonJones_DM/status/2137221773691388333",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "Why Danns might go",
+     "body": "Injuries have held the 20-year-old back since his debut under Jurgen Klopp. Lewis Koumas has become Alexander Isak's back-up in the meantime."
+    },
+    {
+     "kind": "text",
+     "heading": "Why Camara",
+     "body": "The author believes Liverpool have lacked a true No 6 since Fabinho left in 2023."
+    },
+    {
+     "kind": "text",
+     "heading": "Only an idea",
+     "body": "There is no report of talks about a swap. Danns himself is said to be considering a loan."
+    }
+   ]
+  },
+  {
+   "id": "t-chiesa-professionalism",
+   "type": "news",
+   "title": "Federico Chiesa on lack of Liverpool minutes: 'The professionalism has to be there'",
+   "link": "https://tribuna.com/en/news/2026-12-31-federico-chiesa-on-lack-of-liverpool-minutes-the-professionalism-has-to-be-there/",
+   "published": "2026-12-31T10:11:12Z",
+   "image": "img/t-chiesa-professionalism.webp",
+   "focus": "27% 35%",
+   "tags": [
+    "Federico Chiesa",
+    "Andoni Iraola",
+    "Aston Villa"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "10",
+     "label": "minutes under Iraola before Villa Park",
+     "note": "Then a goal with his first touch, to make it 3-2"
+    },
+    {
+     "kind": "text",
+     "heading": "Ready when called",
+     "body": "Federico Chiesa has barely featured this season, and a January exit has been on the cards. After scoring at Villa he explained to LFCTV why he has not let his standards drop."
+    },
+    {
+     "kind": "quote",
+     "text": "I play for an amazing club that has a huge fan base, and so the professionalism has to be there.",
+     "by": "Federico Chiesa, LFCTV"
+    },
+    {
+     "kind": "text",
+     "heading": "Training for the others",
+     "body": "Chiesa says he works harder when he is left out, and not only for himself. He feels his teammates deserve someone who keeps pushing them during the week."
+    },
+    {
+     "kind": "quote",
+     "text": "And at the end of the day, it paid me back.",
+     "by": "Federico Chiesa, LFCTV"
+    }
+   ]
+  },
+  {
+   "id": "t-carragher-mings",
+   "type": "news",
+   "title": "'Nyoni was fantastic but you can argue that man of the match for Liverpool was Tyrone Mings': Jamie Carragher",
+   "link": "https://tribuna.com/en/news/2026-12-31-nyoni-was-fantastic-but-you-can-argue-that-man-of-the-match-for-liverpool-was-tyrone-ming/",
+   "published": "2026-12-31T09:41:33Z",
+   "image": "img/t-carragher-second-half.webp",
+   "focus": "53% 35%",
+   "credit": "PA",
+   "tags": [
+    "Jamie Carragher",
+    "Andoni Iraola",
+    "Aston Villa",
+    "Trey Nyoni"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Not convinced by 5-2",
+     "body": "Jamie Carragher enjoyed the comeback at Villa Park, but the way Liverpool got there still worries him. He gave Tyrone Mings, sent off at 2-0, much of the credit."
+    },
+    {
+     "kind": "quote",
+     "text": "Nyoni was fantastic but you can argue that man of the match for Liverpool was Tyrone Mings.",
+     "by": "Jamie Carragher"
+    },
+    {
+     "kind": "text",
+     "heading": "The first half",
+     "body": "He expects the coaching staff and players to look back at the opening period and call it unacceptable, however happy the supporters are."
+    },
+    {
+     "kind": "quote",
+     "text": "That was on the cards for another Chelsea away. It was end to end and that is on the manager for his style.",
+     "by": "Jamie Carragher"
+    },
+    {
+     "kind": "text",
+     "heading": "The game he means",
+     "body": "Liverpool lost 3-0 at Chelsea on 5 December. Carragher warns that plenty of difficult away trips are still to come."
+    },
+    {
+     "kind": "quote",
+     "text": "At some stage, they will need more control. Second half, it was still end to end. It is too frantic and too mad.",
+     "by": "Jamie Carragher"
+    }
+   ]
+  },
+  {
+   "id": "t-wirtz-chances",
+   "type": "news",
+   "title": "Wirtz is creating 3.3 open-play chances per 90 minutes in the Premier League. Only De Bruyne has recorded a higher rate in a single season",
+   "link": "https://tribuna.com/en/news/2026-12-31-wirtz-is-creating-33-openplay-chances-per-90-minutes-in-the-premier-league-only-de-bruyne/",
+   "published": "2026-12-31T09:21:00Z",
+   "image": "img/t-wirtz-chances.webp",
+   "focus": "62% 20%",
+   "tags": [
+    "Florian Wirtz",
+    "Premier League",
+    "Kevin De Bruyne"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "3.3",
+     "label": "open-play chances created per 90 minutes",
+     "note": "Florian Wirtz in the Premier League this season"
+    },
+    {
+     "kind": "bars",
+     "title": "Best single-season rates, per 90",
+     "items": [
+      {
+       "label": "De Bruyne 2019/20",
+       "value": 3.4
+      },
+      {
+       "label": "De Bruyne 2023/24",
+       "value": 3.4
+      },
+      {
+       "label": "Wirtz 2026/27",
+       "value": 3.3
+      }
+     ]
+    },
+    {
+     "kind": "embed",
+     "heading": "The numbers from Opta",
+     "body": "Records for this statistic go back to 2003/04.",
+     "url": "https://x.com/OptaJoe/status/2138411100584763886",
+     "label": "Open on X"
+    },
+    {
+     "kind": "bars",
+     "title": "Wirtz's league season",
+     "items": [
+      {
+       "label": "Assists",
+       "value": 8
+      },
+      {
+       "label": "Goals",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Level at the top",
+     "body": "His eight assists put him joint first in the league with Aston Villa's Johan Manzambi."
+    },
+    {
+     "kind": "grid",
+     "title": "What De Bruyne did in those seasons",
+     "cols": [
+      {
+       "h": "2019/20",
+       "s": "Man City"
+      },
+      {
+       "h": "2023/24",
+       "s": "Man City"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Games",
+       "v": [
+        "35",
+        "18"
+       ]
+      },
+      {
+       "label": "Goals",
+       "v": [
+        "13",
+        "4"
+       ]
+      },
+      {
+       "label": "Assists",
+       "v": [
+        "20",
+        "10"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t-araujo-villa-stats",
+   "type": "blog",
+   "title": "Ronald Araujo shines as Liverpool's defensive warrior in Aston Villa win - 5 key stats prove his heroics at Villa Park",
+   "link": "https://tribuna.com/en/blogs/ronald-araujo-shines-as-liverpools-defensive-warrior-in-asto/",
+   "published": "2026-12-31T08:30:39Z",
+   "image": "img/ext-neville-carragher-tots.webp",
+   "focus": "49% 22%",
+   "credit": "Getty Images",
+   "tags": [
+    "Ronald Araujo",
+    "Aston Villa",
+    "Nicolas Jackson"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "17",
+     "label": "defensive contributions at Villa Park",
+     "note": "Ronald Araujo's total in the 5-2 win"
+    },
+    {
+     "kind": "bars",
+     "title": "How he got there",
+     "items": [
+      {
+       "label": "Clearances",
+       "value": 9
+      },
+      {
+       "label": "Interceptions",
+       "value": 5
+      },
+      {
+       "label": "Tackles",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "10/12",
+     "label": "duels won",
+     "note": "Villa's attackers rarely got the better of him"
+    },
+    {
+     "kind": "text",
+     "heading": "Jackson kept quiet",
+     "body": "Nicolas Jackson, one of the league's leading scorers with 10 goals, did not add to his tally. Villa did not score again after going 2-0 up."
+    },
+    {
+     "kind": "text",
+     "heading": "In Van Dijk's place",
+     "body": "With Virgil van Dijk not in the XI, the 27-year-old loanee led the back line. Tribuna's author sees a permanent move from Barcelona in 2027 as a matter of time."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-chiesa-bench",
+   "type": "news",
+   "title": "'The most difficult part of our job is saying to some players that I don't put you here': Andoni Iraola on Federico Chiesa",
+   "link": "https://tribuna.com/en/news/2026-12-31-the-most-difficult-part-of-our-job-is-saying-to-some-players-that-i-dont-put-you-here-and/",
+   "published": "2026-12-31T08:21:12Z",
+   "image": "img/1000484035.webp",
+   "focus": "35% 25%",
+   "credit": "AFP",
+   "tags": [
+    "Andoni Iraola",
+    "Federico Chiesa",
+    "Lewis Koumas"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A goal shared with the manager",
+     "body": "Federico Chiesa celebrated with the manager who had given him 10 minutes before this game. Afterwards Andoni Iraola talked about what it is like to leave players out."
+    },
+    {
+     "kind": "quote",
+     "text": "The most difficult part of our job is saying to some players that I don't put you here.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "No sulking",
+     "body": "Iraola says those left out have been very good with the staff and the team. He was pleased for Chiesa, and for Lewis Koumas, who had also been playing less."
+    },
+    {
+     "kind": "text",
+     "heading": "A bench that delivered",
+     "body": "Chiesa and Koumas both scored after coming on. Joe Gomez was praised too, for his energy and for his defending against a fresh Alysson."
+    },
+    {
+     "kind": "quote",
+     "text": "I'm happy with the substitutes.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
+   "id": "t-tsimikas-out",
+   "type": "news",
+   "title": "Iraola no longer counts on Tsimikas",
+   "link": "https://tribuna.com/en/news/2026-12-31-iraola-no-longer-counts-on-tsimikas/",
+   "published": "2026-12-31T08:21:12Z",
+   "image": "https://pictures.tribuna.com/image/43279dab-62a2-4792-84a8-95bcb7b11f3f?width=1080&quality=70",
+   "focus": "59% 25%",
+   "tags": [
+    "Kostas Tsimikas",
+    "Andoni Iraola",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Out of the plans",
+     "body": "Kostas Tsimikas no longer figures in Andoni Iraola's thinking, according to Italian reporter Nicolo Schira."
+    },
+    {
+     "kind": "bars",
+     "title": "His season so far",
+     "items": [
+      {
+       "label": "Appearances",
+       "value": 14
+      },
+      {
+       "label": "Assists",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "129",
+     "label": "games for Liverpool",
+     "note": "21 assists and no goals since joining from Olympiacos in August 2020 for €13m"
+    },
+    {
+     "kind": "text",
+     "heading": "Back from Rome",
+     "body": "The 30-year-old left-back spent last season on loan at Roma, with 25 games and one assist, and returned to Liverpool in the summer."
+    },
+    {
+     "kind": "stat",
+     "value": "€3.5m",
+     "label": "Transfermarkt's valuation",
+     "note": "A fraction of what Liverpool paid for him"
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-panic",
+   "type": "news",
+   "title": "Andoni Iraola identifies Liverpool's key weakness after Villa win: 'We cannot start to panic'",
+   "link": "https://tribuna.com/en/news/2026-12-31-andoni-iraola-identifies-liverpools-key-weakness-after-villa-win-we-cannot-start-to-panic/",
+   "published": "2026-12-31T08:10:58Z",
+   "image": "https://pictures.tribuna.com/image/acce2d30-0bc9-4c33-8c48-6f73e09fe7fd?width=1080&quality=70",
+   "focus": "51% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Andoni Iraola",
+    "Aston Villa",
+    "Hull City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The problem he sees",
+     "body": "Liverpool scored five at Villa Park, yet Andoni Iraola came away talking about the minutes after the first goal they conceded."
+    },
+    {
+     "kind": "quote",
+     "text": "I think when we concede a goal we cannot start to panic.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Twice in a row",
+     "body": "At Hull, he says, his team controlled the game, conceded after a throw-in and allowed another chance within a minute. At Villa the first goal was quickly followed by a penalty."
+    },
+    {
+     "kind": "quote",
+     "text": "Sometimes you are going to concede one goal, and you have to keep the composure.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "4th",
+     "label": "Liverpool's place after 18 games",
+     "note": "33 points. Iraola says the position changes every three days and matters less than consistency"
+    }
+   ]
+  },
+  {
+   "id": "t-isak-eight",
+   "type": "news",
+   "title": "Isak has gone eight consecutive games without a goal or assist for Liverpool. It's his longest such streak at the club",
+   "link": "https://tribuna.com/en/news/2026-12-31-isak-has-gone-eight-consecutive-games-without-a-goal-or-assist-for-liverpool-its-his-long/",
+   "published": "2026-12-31T07:30:53Z",
+   "image": "https://pictures.tribuna.com/image/b9e1d4d1-7774-4872-a14b-cac0ae26aa9c?width=1080&quality=70",
+   "focus": "52% 20%",
+   "credit": "Getty Images",
+   "tags": [
+    "Alexander Isak",
+    "Aston Villa",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "8",
+     "label": "games without a goal or an assist",
+     "note": "Alexander Isak's longest such run at Liverpool"
+    },
+    {
+     "kind": "bars",
+     "title": "His longest droughts at Liverpool, games",
+     "items": [
+      {
+       "label": "Now",
+       "value": 8
+      },
+      {
+       "label": "Previous longest",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "kind": "grid",
+     "title": "The drought in numbers",
+     "cols": [
+      {
+       "h": "Minutes"
+      },
+      {
+       "h": "Shots"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Whole run",
+       "v": [
+        "601",
+        "24"
+       ]
+      },
+      {
+       "label": "At Villa",
+       "v": [
+        "85",
+        "4"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The last goals",
+     "body": "Isak last scored on 25 November, twice in the 3-0 Champions League win at Club Brugge. The run began four days later in the 1-1 draw with Everton."
+    },
+    {
+     "kind": "text",
+     "heading": "Still first in the league list",
+     "body": "Even so, his seven Premier League goals are more than any other Liverpool player has this season."
+    }
+   ]
+  },
+  {
    "id": "ext-mac-allister-booking",
    "type": "external",
    "title": "Booked for celebrating: Mac Allister's yellow after Chiesa's goal",
