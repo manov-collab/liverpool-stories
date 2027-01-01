@@ -4,6 +4,111 @@
  },
  "stories": [
   {
+   "id": "ext-camara-prefers-liverpool",
+   "type": "external",
+   "title": "Report: Lamine Camara wants Liverpool, not Chelsea",
+   "published": "2027-01-01T21:03:00Z",
+   "via": "Nice-Matin, Anfield Watch",
+   "image": "img/ext-camara-romano.webp",
+   "focus": "52% 18%",
+   "credit": "Getty Images",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Monaco",
+    "Chelsea"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The player's choice",
+     "body": "Nice-Matin reports that Lamine Camara is expected to leave Monaco this month. Liverpool and Chelsea are both keen, and the midfielder is said to prefer Liverpool."
+    },
+    {
+     "kind": "text",
+     "heading": "A turnaround since summer",
+     "body": "Chelsea came close to signing the Senegal international on deadline day at the end of the last window. Anfield Watch now sees Liverpool as clear leaders in the race."
+    },
+    {
+     "kind": "bars",
+     "title": "Camara's price, £m",
+     "items": [
+      {
+       "label": "Chelsea's near-deal, September",
+       "value": 47
+      },
+      {
+       "label": "Monaco's reported price now",
+       "value": 60
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Why Monaco may sell",
+     "body": "The French club need to bring in money before the season ends, and Camara would fetch a large fee. Coach Filipe Luis, though, has said the plan is to keep him."
+    },
+    {
+     "kind": "text",
+     "heading": "What is still missing",
+     "body": "The report is about what the player wants. It does not mention a bid from Liverpool or an agreement between the clubs."
+    }
+   ]
+  },
+  {
+   "id": "t-carragher-isak",
+   "type": "news",
+   "title": "Carragher warns Isak over Liverpool future as Ekitike return approaches",
+   "link": "https://tribuna.com/en/news/2027-01-01-carragher-warns-isak-over-liverpool-future-as-ekitike-return-approaches/",
+   "published": "2027-01-01T20:37:56Z",
+   "image": "https://pictures.tribuna.com/image/b9e1d4d1-7774-4872-a14b-cac0ae26aa9c?width=1080&quality=70",
+   "focus": "52% 20%",
+   "credit": "Getty Images",
+   "tags": [
+    "Alexander Isak",
+    "Jamie Carragher",
+    "Hugo Ekitike"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A warning in print",
+     "body": "Jamie Carragher has used his Telegraph column to put Alexander Isak on notice. When the goals stop, he argues, the striker does not give Liverpool enough in the rest of his game."
+    },
+    {
+     "kind": "stat",
+     "value": "8",
+     "label": "Premier League games in a row without a goal",
+     "note": "Isak's last league goal came before the Manchester United match on 22 November"
+    },
+    {
+     "kind": "bars",
+     "title": "Isak's goals this season",
+     "items": [
+      {
+       "label": "Premier League",
+       "value": 7
+      },
+      {
+       "label": "Champions League",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "£125m",
+     "label": "what Liverpool paid Newcastle in 2025",
+     "note": "He has struggled to keep up the form that earned him that move"
+    },
+    {
+     "kind": "text",
+     "heading": "Ekitike is coming back",
+     "body": "Hugo Ekitike is working his way back from an Achilles injury. Carragher expects his return to bring real competition up front, and sees it as Isak's cue to make himself indispensable."
+    }
+   ]
+  },
+  {
    "id": "ext-elliott-hull",
    "type": "external",
    "title": "Report: Hull open talks with Liverpool over a loan for Harvey Elliott",
