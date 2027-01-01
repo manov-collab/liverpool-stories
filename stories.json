@@ -4,6 +4,450 @@
  },
  "stories": [
   {
+   "id": "ext-vvd-three-more",
+   "type": "external",
+   "title": "Report: Van Dijk set to miss three more games with knee injury",
+   "published": "2027-01-01T18:17:00Z",
+   "image": "img/ext-ramon-vvd.webp",
+   "focus": "50% 20%",
+   "credit": "IMAGO",
+   "tags": [
+    "Virgil van Dijk",
+    "Injuries",
+    "Coventry City"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A longer wait",
+     "body": "Virgil van Dijk will miss Liverpool's next three matches because of his knee injury, The Times reports."
+    },
+    {
+     "kind": "stat",
+     "value": "6",
+     "label": "games already missed",
+     "note": "Three more would make it nine"
+    },
+    {
+     "kind": "table",
+     "title": "Liverpool's next four",
+     "rows": [
+      {
+       "n": "2 Jan",
+       "name": "Coventry",
+       "club": "Premier League, home",
+       "value": "15:00"
+      },
+      {
+       "n": "5 Jan",
+       "name": "Sunderland",
+       "club": "Premier League, away",
+       "value": "20:15"
+      },
+      {
+       "n": "9 Jan",
+       "name": "Nottm Forest",
+       "club": "FA Cup, away",
+       "value": "17:15"
+      },
+      {
+       "n": "13 Jan",
+       "name": "C Palace",
+       "club": "League Cup, home",
+       "value": "20:00"
+      }
+     ],
+     "note": "Kick-off times are UK time."
+    },
+    {
+     "kind": "text",
+     "heading": "Who covers",
+     "body": "Ronald Araujo and Jeremy Jacquet are the predicted pair against Coventry. Giovanni Leoni is back too, after his first minutes since a serious knee injury."
+    }
+   ]
+  },
+  {
+   "id": "ext-leoni-message",
+   "type": "external",
+   "title": "'Thank you for bringing me home': Leoni's message to Liverpool fans",
+   "published": "2027-01-01T18:17:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-leoni-message.webp",
+   "focus": "52% 28%",
+   "credit": "IMAGO",
+   "tags": [
+    "Giovanni Leoni",
+    "Aston Villa",
+    "Injuries"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The long wait ends",
+     "body": "Giovanni Leoni replaced Ronald Araujo in the closing seconds at Villa Park. It was his first senior appearance since he tore a cruciate ligament on his Liverpool debut in September 2025."
+    },
+    {
+     "kind": "quote",
+     "text": "The last few months have been some of the hardest of my career.",
+     "by": "Giovanni Leoni"
+    },
+    {
+     "kind": "quote",
+     "text": "Looking back, I realise that if this setback had to happen here, it was because I needed to understand what it means to never walk alone.",
+     "by": "Giovanni Leoni"
+    },
+    {
+     "kind": "text",
+     "heading": "Thanks all round",
+     "body": "The 20-year-old thanked his teammates, the staff and above all the fans, whose messages he says carried him through the worst moments."
+    },
+    {
+     "kind": "stat",
+     "value": "3",
+     "label": "games for the Under-21s on the way back",
+     "note": "He rejoined first-team training last month"
+    },
+    {
+     "kind": "quote",
+     "text": "Today more than ever I am grateful to be part of this club. Thank you for bringing me home.",
+     "by": "Giovanni Leoni"
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-filipe-luis",
+   "type": "external",
+   "title": "Filipe Luis on Lamine Camara: 'We're counting on him', but no guarantees",
+   "published": "2027-01-01T18:17:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-camara-terms.webp",
+   "focus": "57% 30%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Monaco"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Monaco's line",
+     "body": "The January window is open and Lamine Camara is still on Liverpool's list. Monaco coach Filipe Luis wants to keep the midfielder until the end of the season."
+    },
+    {
+     "kind": "quote",
+     "text": "Our plan is for him to stay with us this season.",
+     "by": "Filipe Luis, Monaco coach"
+    },
+    {
+     "kind": "quote",
+     "text": "When the transfer window opens, nothing is certain. Anything can happen, so I’m not sure.",
+     "by": "Filipe Luis, Monaco coach"
+    },
+    {
+     "kind": "stat",
+     "value": "€50m",
+     "label": "Monaco reportedly need from sales",
+     "note": "To satisfy French financial rules. They are said to value Camara at close to £60m"
+    },
+    {
+     "kind": "bars",
+     "title": "Camara for Monaco this season",
+     "items": [
+      {
+       "label": "Games",
+       "value": 21
+      },
+      {
+       "label": "Goals",
+       "value": 2
+      },
+      {
+       "label": "Assists",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Push now or wait",
+     "body": "Liverpool have reportedly held talks over the 22-year-old, who has 52 caps for Senegal. Waiting until summer could mean a different price or more rivals."
+    }
+   ]
+  },
+  {
+   "id": "ext-koumas-unbelievable",
+   "type": "external",
+   "title": "'Go on and get a goal': Koumas reveals what Iraola tells him every time",
+   "published": "2027-01-01T18:17:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-koumas-unbelievable.webp",
+   "focus": "55% 22%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lewis Koumas",
+    "Andoni Iraola",
+    "Aston Villa"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A simple instruction",
+     "body": "Lewis Koumas came off the bench at Villa Park and scored his first Premier League goal. He says the message from Andoni Iraola never changes."
+    },
+    {
+     "kind": "quote",
+     "text": "Go on and get a goal – that’s what he says every time.",
+     "by": "Lewis Koumas"
+    },
+    {
+     "kind": "text",
+     "heading": "Harder than it looks",
+     "body": "Florian Wirtz cut the ball back and Koumas finished from close range. He thinks such chances are the hardest for a forward, because there is so much time to choose a spot."
+    },
+    {
+     "kind": "quote",
+     "text": "It’s something I’ve been working towards since I made my debut and it’s just a great feeling.",
+     "by": "Lewis Koumas"
+    },
+    {
+     "kind": "quote",
+     "text": "It’s what it’s all about and doing it at the club you love so much is an extra nice touch.",
+     "by": "Lewis Koumas"
+    }
+   ]
+  },
+  {
+   "id": "t-vvd-work-in-progress",
+   "type": "news",
+   "title": "Van Dijk admits Liverpool are still a work in progress ahead of Coventry clash",
+   "link": "https://tribuna.com/en/news/2027-01-01-van-dijk-admits-liverpool-are-still-a-work-in-progress-ahead-of-coventry-clash/",
+   "published": "2027-01-01T17:48:11Z",
+   "image": "img/ext-vvd-milan.webp",
+   "focus": "53% 25%",
+   "tags": [
+    "Virgil van Dijk",
+    "Coventry City",
+    "Anfield"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Better, but not there yet",
+     "body": "Virgil van Dijk sees progress at Liverpool, but says the team must be more consistent to reach the level of a top side. The captain was writing in the matchday programme for Coventry City's visit."
+    },
+    {
+     "kind": "text",
+     "heading": "Home comforts missing",
+     "body": "He is disappointed with the form at Anfield this season and wants the wins there to start adding up. He also asked supporters to help the team make a strong start to 2027."
+    },
+    {
+     "kind": "table",
+     "title": "Last five at Anfield",
+     "rows": [
+      {
+       "n": "19 Dec",
+       "name": "Spurs",
+       "club": "Premier League",
+       "value": "2–1"
+      },
+      {
+       "n": "16 Dec",
+       "name": "Bournemouth",
+       "club": "League Cup",
+       "value": "4–2"
+      },
+      {
+       "n": "12 Dec",
+       "name": "Leeds",
+       "club": "Premier League",
+       "value": "0–0"
+      },
+      {
+       "n": "9 Dec",
+       "name": "FC Porto",
+       "club": "Champions League",
+       "value": "1–2"
+      },
+      {
+       "n": "2 Dec",
+       "name": "Sunderland",
+       "club": "Premier League",
+       "value": "2–1"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The Hull lesson",
+     "body": "Liverpool made enough chances to beat Hull comfortably, Van Dijk feels, and paid for not taking them in a 1-1 draw. The talent is there, he says, but consistency still needs hard work."
+    }
+   ]
+  },
+  {
+   "id": "t-coventry-team-news",
+   "type": "blog",
+   "title": "Liverpool vs Coventry: Team news and predicted lineups",
+   "link": "https://tribuna.com/en/blogs/liverpool-vs-coventry-team-news-and-predicted-linepus/",
+   "published": "2027-01-01T17:18:02Z",
+   "image": "img/1000484004.webp",
+   "focus": "46% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Coventry City",
+    "Andoni Iraola",
+    "Bradley Barcola",
+    "Milos Kerkez"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "3pm",
+     "label": "Saturday 2 January, Anfield",
+     "note": "UK time. Liverpool's first game of 2027"
+    },
+    {
+     "kind": "versus",
+     "title": "The league so far",
+     "left": "Liverpool",
+     "right": "Coventry",
+     "rows": [
+      {
+       "label": "Position",
+       "l": "4th",
+       "r": "17th",
+       "win": "l"
+      },
+      {
+       "label": "Points",
+       "l": "33",
+       "r": "16",
+       "win": "l"
+      },
+      {
+       "label": "Goals scored",
+       "l": "29",
+       "r": "19",
+       "win": "l"
+      },
+      {
+       "label": "Goal difference",
+       "l": "+10",
+       "r": "-21",
+       "win": "l"
+      }
+     ],
+     "note": "After 18 games each"
+    },
+    {
+     "kind": "text",
+     "heading": "Barcola had cramp",
+     "body": "Bradley Barcola should be available. His early exit at Villa Park has been put down to cramp, not an injury."
+    },
+    {
+     "kind": "text",
+     "heading": "Kerkez back, Van Dijk not",
+     "body": "Milos Kerkez has served his ban and is expected to return, although he has been ill recently. Andoni Iraola says it will be \"very difficult\" for Virgil van Dijk, who is not yet in full training after a knee problem."
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool's predicted XI",
+     "body": "Alisson; Szoboszlai, Araujo, Jacquet, Kerkez; Mac Allister, Nyoni; Frimpong, Wirtz, Ngumoha; Isak."
+    },
+    {
+     "kind": "text",
+     "heading": "The visitors",
+     "body": "Coventry lost 3-1 to Brentford and have not won in five. Predicted XI: Rushworth; Amanda, Pinnock, Thomas; Van Ewijk, Torp, Hamer, Dasilva; Rudoni, Sakamoto; Thomas-Asante."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-leoni",
+   "type": "news",
+   "title": "Andoni Iraola pleased for 'very important' Giovanni Leoni: 'Very happy we could give him first minutes'",
+   "link": "https://tribuna.com/en/news/2027-01-01-andoni-iraola-pleased-for-very-important-giovanni-leoni-very-happy-we-could-give-him-firs/",
+   "published": "2027-01-01T15:58:10Z",
+   "image": "img/1000484153.webp",
+   "focus": "71% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Giovanni Leoni",
+    "Andoni Iraola",
+    "Injuries"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Back at last",
+     "body": "Giovanni Leoni is playing for Liverpool again. Andoni Iraola expects the Italian centre-back to matter in the long term, but wants him back to his best form first."
+    },
+    {
+     "kind": "quote",
+     "text": "He’s a player who is very important, and there is a personal part where everyone was so happy for him because he’s a lovely kid.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "quote",
+     "text": "He has been working a lot on his recovery, and it hasn’t been an easy recovery because it was a massive injury.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "No rush",
+     "body": "Iraola praised how professionally Leoni handled every stage of his recovery. The aim now is to get him closer to the shape his teammates are in."
+    },
+    {
+     "kind": "quote",
+     "text": "He has to arrive closer to where his teammates are, but the more he can play, the better for him.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-chiesa-january",
+   "type": "news",
+   "title": "'Fede wants to play': Andoni Iraola all but confirms Federico Chiesa plan for January",
+   "link": "https://tribuna.com/en/news/2027-01-01-fede-wants-to-play-andoni-iraola-all-but-confirms-federico-chiesa-plan-for-january/",
+   "published": "2027-01-01T14:10:13Z",
+   "image": "img/t-chiesa-ghost.webp",
+   "focus": "45% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Federico Chiesa",
+    "Andoni Iraola",
+    "Transfers",
+    "Serie A"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The door is open",
+     "body": "Asked about Federico Chiesa's January, Andoni Iraola did not try to close the subject. Players without minutes normally want to leave in this window, he said, whatever the club."
+    },
+    {
+     "kind": "quote",
+     "text": "I think Fede wants to play like every player.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "3",
+     "label": "appearances for Chiesa this season",
+     "note": "His first goal came at Aston Villa on Wednesday"
+    },
+    {
+     "kind": "quote",
+     "text": "I have no complaints with any of them in terms of they have been top professionals, everyone of them.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Italy is waiting",
+     "body": "Roma, Fiorentina, Lazio and Como have all been mentioned as clubs interested in the 29-year-old."
+    }
+   ]
+  },
+  {
    "id": "ext-barcola-landing",
    "type": "external",
    "title": "Barcola landed on his right leg and needed help off: the worry behind the 5-2",

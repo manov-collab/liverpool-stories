@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:11:34Z",
+ "updated": "2027-01-01T18:14:03Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-31T10:11:34Z"
+   "published": "2027-01-01T18:14:03Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-31T10:11:34Z"
+   "published": "2027-01-01T18:14:03Z"
   },
   {
    "id": "stats-table",
@@ -651,7 +651,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-31T10:11:34Z"
+   "published": "2027-01-01T18:14:03Z"
   },
   {
    "id": "stats-ucl",
@@ -1285,7 +1285,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-31T10:11:34Z"
+   "published": "2027-01-01T18:14:03Z"
   },
   {
    "id": "stats-squad",
@@ -1564,7 +1564,7 @@
       {
        "n": "79",
        "name": "Will Wright",
-       "club": "England, 18",
+       "club": "England, 19",
        "value": 0
       },
       {
@@ -1572,16 +1572,22 @@
        "name": "Joshua Lambie",
        "club": "England, 19",
        "value": "–"
+      },
+      {
+       "n": "",
+       "name": "Djylian N'Guessan",
+       "club": "France, 18",
+       "value": "–"
       }
      ]
     }
    ],
-   "summary": "36 players, top scorer Isak (7)",
+   "summary": "37 players, top scorer Isak (7)",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2026-12-31T10:11:34Z"
+   "published": "2027-01-01T18:14:03Z"
   }
  ]
 }
