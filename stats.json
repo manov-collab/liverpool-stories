@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:14:03Z",
+ "updated": "2027-01-01T22:02:37Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-01T18:14:03Z"
+   "published": "2027-01-01T22:02:37Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-01T18:14:03Z"
+   "published": "2027-01-01T22:02:37Z"
   },
   {
    "id": "stats-table",
@@ -226,7 +226,7 @@
    "slides": [
     {
      "kind": "stat",
-     "value": "4",
+     "value": "5",
      "label": "Liverpool in the Premier League table",
      "note": "33 points from 18 games, 8 behind Arsenal"
     },
@@ -277,6 +277,18 @@
       },
       {
        "n": 4,
+       "team": "Leeds",
+       "v": [
+        "19",
+        "+15",
+        "33"
+       ],
+       "hl": false,
+       "z": 1,
+       "gf": "30"
+      },
+      {
+       "n": 5,
        "team": "Liverpool",
        "v": [
         "18",
@@ -284,20 +296,8 @@
         "33"
        ],
        "hl": true,
-       "z": 1,
-       "gf": "29"
-      },
-      {
-       "n": 5,
-       "team": "Leeds",
-       "v": [
-        "18",
-        "+13",
-        "30"
-       ],
-       "hl": false,
        "z": 2,
-       "gf": "27"
+       "gf": "29"
       },
       {
        "n": 6,
@@ -415,13 +415,13 @@
        "n": 14,
        "team": "Everton",
        "v": [
-        "18",
-        "-7",
+        "19",
+        "-9",
         "19"
        ],
        "hl": false,
        "z": 0,
-       "gf": "18"
+       "gf": "19"
       },
       {
        "n": 15,
@@ -646,12 +646,12 @@
      "note": "1 goal not credited to a current squad player: an own goal or a player who has left."
     }
    ],
-   "summary": "4th, 33 pts",
+   "summary": "5th, 33 pts",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-01T18:14:03Z"
+   "published": "2027-01-01T22:02:37Z"
   },
   {
    "id": "stats-ucl",
@@ -1285,7 +1285,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-01T18:14:03Z"
+   "published": "2027-01-01T22:02:37Z"
   },
   {
    "id": "stats-squad",
@@ -1587,7 +1587,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-01T18:14:03Z"
+   "published": "2027-01-01T22:02:37Z"
   }
  ]
 }

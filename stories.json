@@ -4,6 +4,49 @@
  },
  "stories": [
   {
+   "id": "t-alisson-contract-progress",
+   "type": "news",
+   "title": "Liverpool make progress in talks over new Alisson contract",
+   "link": "https://tribuna.com/en/news/2027-01-01-liverpool-make-progress-in-talks-over-new-alisson-contract/",
+   "published": "2027-01-01T21:26:12Z",
+   "image": "img/ext-alisson-renewal.webp",
+   "focus": "50% 20%",
+   "credit": "Timmy96 / Wikimedia Commons",
+   "tags": [
+    "Alisson Becker",
+    "Contracts",
+    "Fabrizio Romano"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Talks are moving",
+     "body": "Liverpool and Alisson Becker are getting closer to a new contract, Fabrizio Romano reports. He expects it to be signed in early 2027."
+    },
+    {
+     "kind": "quote",
+     "text": "My will is to stay.",
+     "by": "Alisson Becker, speaking earlier"
+    },
+    {
+     "kind": "text",
+     "heading": "Both sides are keen",
+     "body": "The goalkeeper wants to remain at Anfield. The club and the coaching staff, for their part, are happy with how he has been playing."
+    },
+    {
+     "kind": "stat",
+     "value": "18",
+     "label": "Premier League appearances for Alisson this season",
+     "note": "He is 34 and still the first choice"
+    },
+    {
+     "kind": "text",
+     "heading": "Why the timing matters",
+     "body": "His current deal runs out in June 2027. Since 1 January he has been free to agree a pre-contract with a club outside England, so a quick signature would end that risk."
+    }
+   ]
+  },
+  {
    "id": "ext-camara-prefers-liverpool",
    "type": "external",
    "title": "Report: Lamine Camara wants Liverpool, not Chelsea",
