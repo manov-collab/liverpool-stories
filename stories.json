@@ -4,6 +4,349 @@
  },
  "stories": [
   {
+   "id": "ext-elliott-hull",
+   "type": "external",
+   "title": "Report: Hull open talks with Liverpool over a loan for Harvey Elliott",
+   "published": "2027-01-01T20:15:00Z",
+   "via": "Hull Live, Liverpool Echo",
+   "image": "img/ext-elliott-hull.webp",
+   "focus": "49% 20%",
+   "credit": "Manuel Queimadelos / Quality Sport Images / Getty Images",
+   "tags": [
+    "Harvey Elliott",
+    "Transfers",
+    "Hull City",
+    "Valencia"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "First contact",
+     "body": "Hull City have held preliminary talks with Liverpool about Harvey Elliott, Hull Live reports. The idea is a loan until the end of the season, with an option to buy in the summer."
+    },
+    {
+     "kind": "bars",
+     "title": "Elliott at Valencia, appearances",
+     "items": [
+      {
+       "label": "La Liga",
+       "value": 7
+      },
+      {
+       "label": "Copa del Rey",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Ready to come home",
+     "body": "Elliott, 23, has slipped down the order at Valencia. He is understood to want a return to England and to see Hull as a chance to restart his career."
+    },
+    {
+     "kind": "stat",
+     "value": "99",
+     "label": "Premier League appearances",
+     "note": "One more would bring up his century"
+    },
+    {
+     "kind": "bars",
+     "title": "His busiest league seasons at Liverpool",
+     "items": [
+      {
+       "label": "2022/23",
+       "value": 32
+      },
+      {
+       "label": "2023/24",
+       "value": 34
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Why Hull need him",
+     "body": "Oli McBurnie is injured and loanee Robinio Vaz is unavailable, so Sergej Jakirovic is short in attack. A deal for Elliott would put a move for another former Liverpool player, Brentford's Fabio Carvalho, on hold."
+    }
+   ]
+  },
+  {
+   "id": "ext-six-free-to-talk",
+   "type": "external",
+   "title": "Six Liverpool players can now agree a move abroad for free",
+   "published": "2027-01-01T20:15:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-six-free-to-talk.webp",
+   "focus": "51% 25%",
+   "tags": [
+    "Virgil van Dijk",
+    "Alisson Becker",
+    "Contracts",
+    "Joe Gomez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "What changed today",
+     "body": "From 1 January, players in the last six months of their contracts can discuss and sign pre-contracts with clubs outside England. Liverpool have six of them, and their consent is not needed."
+    },
+    {
+     "kind": "table",
+     "title": "Out of contract in the summer",
+     "rows": [
+      {
+       "n": 4,
+       "name": "Virgil van Dijk",
+       "club": "Defender, 35",
+       "value": 14,
+       "hl": true
+      },
+      {
+       "n": 1,
+       "name": "Alisson Becker",
+       "club": "Goalkeeper, 34",
+       "value": 18,
+       "hl": true
+      },
+      {
+       "n": 2,
+       "name": "Joe Gomez",
+       "club": "Defender, 29",
+       "value": 9
+      },
+      {
+       "n": 21,
+       "name": "Kostas Tsimikas",
+       "club": "Defender, 30",
+       "value": 7
+      },
+      {
+       "n": 3,
+       "name": "Wataru Endo",
+       "club": "Midfielder, 33",
+       "value": 0
+      },
+      {
+       "n": 95,
+       "name": "Harvey Davies",
+       "club": "Goalkeeper, 23",
+       "value": "–"
+      }
+     ],
+     "note": "Right-hand column: Premier League appearances this season."
+    },
+    {
+     "kind": "text",
+     "heading": "The big two",
+     "body": "Van Dijk and Alisson are still first choices and among the best in their positions. Age is the argument against new deals; the difficulty of replacing them is the argument for."
+    },
+    {
+     "kind": "text",
+     "heading": "The Gomez question",
+     "body": "Joe Gomez has been at the club longest. His injury record counts against him, but he is experienced, versatile and homegrown. It is unclear whether Liverpool will offer a renewal."
+    },
+    {
+     "kind": "text",
+     "heading": "It has happened before",
+     "body": "In January 2025 Van Dijk, Mohamed Salah and Trent Alexander-Arnold were all in this position. None signed elsewhere at that stage, though Alexander-Arnold later left for Real Madrid."
+    }
+   ]
+  },
+  {
+   "id": "ext-chiesa-soule",
+   "type": "external",
+   "title": "Opinion: Chiesa's Roma move could open the door to Matias Soule",
+   "published": "2027-01-01T20:15:00Z",
+   "via": "Anfield Watch, Corriere dello Sport",
+   "image": "img/ext-chiesa-italy.webp",
+   "focus": "52% 26%",
+   "credit": "IMAGO",
+   "tags": [
+    "Federico Chiesa",
+    "Matias Soule",
+    "Roma",
+    "Transfers"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Waiting for the call",
+     "body": "Corriere dello Sport describes Federico Chiesa as glued to his phone, waiting for news from his agents. The paper says he is keen to go and that Roma want him for their title challenge."
+    },
+    {
+     "kind": "stat",
+     "value": "4",
+     "label": "transfer windows in a row with Chiesa exit talk",
+     "note": "None of those moves happened"
+    },
+    {
+     "kind": "text",
+     "heading": "The idea",
+     "body": "Anfield Watch's Alex Caple suggests using the deal to go after Roma's Matias Soule. Not a straight swap, which he rules out, but Chiesa plus money."
+    },
+    {
+     "kind": "text",
+     "heading": "Why Soule",
+     "body": "The Argentine creates from the right, an area where Caple thinks Liverpool badly lack invention. He rates Soule among the best in that role this season."
+    },
+    {
+     "kind": "text",
+     "heading": "Only a theory",
+     "body": "There is no report of Liverpool making an offer for Soule. This is one writer’s suggestion, built on Roma’s interest in Chiesa."
+    }
+   ]
+  },
+  {
+   "id": "ext-leoni-or-ramon",
+   "type": "external",
+   "title": "Opinion: Does Leoni's return end the hunt for a centre-back?",
+   "published": "2027-01-01T20:15:00Z",
+   "via": "Anfield Watch",
+   "image": "img/ext-leoni-minutes.webp",
+   "focus": "42% 14%",
+   "tags": [
+    "Giovanni Leoni",
+    "Jacobo Ramon",
+    "Transfers",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "One writer, two answers",
+     "body": "Anfield Watch's Zak Anderton published two pieces on New Year's Day. One says Liverpool may now drop their January centre-back plans. The other names the centre-back they should sign first."
+    },
+    {
+     "kind": "text",
+     "heading": "The case for waiting",
+     "body": "Giovanni Leoni is back after his long injury and has looked good for the Under-21s. That could let Liverpool leave the position until the summer and spend on other areas."
+    },
+    {
+     "kind": "stat",
+     "value": "€35m",
+     "label": "roughly what Liverpool paid for Leoni",
+     "note": "He was 18 when he signed"
+    },
+    {
+     "kind": "text",
+     "heading": "The case for buying",
+     "body": "Virgil van Dijk is set to miss three more games and Joe Gomez has a long injury history. Como's Jacobo Ramon, strong in the air, is said to have been on Liverpool's list since the summer."
+    },
+    {
+     "kind": "text",
+     "heading": "Where they agree",
+     "body": "Even in the piece backing Ramon, midfield is the top priority. Leoni is not expected to start straight away, but he should have a real part to play in the second half of the season."
+    }
+   ]
+  },
+  {
+   "id": "t-ngumoha-nyoni-more",
+   "type": "news",
+   "title": "Ngumoha backs Liverpool teammate Nyoni to achieve even more",
+   "link": "https://tribuna.com/en/news/2027-01-01-ngumoha-backs-liverpool-teammate-nyoni-to-achieve-even-more/",
+   "published": "2027-01-01T19:48:51Z",
+   "image": "https://pictures.tribuna.com/image/3453d452-3926-4b3a-9c6e-066580df2fef?width=1080&quality=70",
+   "focus": "50% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Trey Nyoni",
+    "Academy"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "No surprise to him",
+     "body": "Trey Nyoni is starting to get credit for his work, and Rio Ngumoha says the talent was always there. He told the club website that training showed it long ago."
+    },
+    {
+     "kind": "quote",
+     "text": "To be fair, I’ve always seen this from Trey. I think everyone has actually seen it from Trey.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "quote",
+     "text": "I think Trey is so mentally strong, and I think he’s confident in his ability. He knows how good he is.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "versus",
+     "title": "Level in the league",
+     "left": "Ngumoha",
+     "right": "Nyoni",
+     "rows": [
+      {
+       "label": "Age",
+       "l": 18,
+       "r": 19,
+       "win": "none"
+      },
+      {
+       "label": "PL apps",
+       "l": 16,
+       "r": 16,
+       "win": "none"
+      },
+      {
+       "label": "PL goals",
+       "l": 1,
+       "r": 1,
+       "win": "none"
+      }
+     ],
+     "note": "Premier League, this season"
+    },
+    {
+     "kind": "text",
+     "heading": "The same outlook",
+     "body": "Ngumoha sees a shared mentality: confidence, energy and no fear of expressing themselves. Teammates and coaches respect that, he says, and Nyoni still has much more to give."
+    }
+   ]
+  },
+  {
+   "id": "t-ngumoha-trophy",
+   "type": "news",
+   "title": "Rio Ngumoha sets trophy target after breakthrough year at Liverpool",
+   "link": "https://tribuna.com/en/news/2027-01-01-rio-ngumoha-sets-trophy-target-after-breakthrough-year-at-liverpool/",
+   "published": "2027-01-01T19:17:10Z",
+   "image": "https://pictures.tribuna.com/image/263d93e6-9e3f-4db6-a5f5-78e2c3a4fddd?width=1080&quality=70",
+   "focus": "50% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Rio Ngumoha",
+    "Premier League",
+    "Anfield"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A year of change",
+     "body": "At the start of 2026 Rio Ngumoha had yet to start a Premier League game. He ended it as an established member of the squad and a senior England international."
+    },
+    {
+     "kind": "quote",
+     "text": "The last year has been a great year for me. And 2027, bigger and better things.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "stat",
+     "value": "50+",
+     "label": "appearances for Liverpool",
+     "note": "Ngumoha is 18"
+    },
+    {
+     "kind": "quote",
+     "text": "To win a trophy with Liverpool, I think that’s the big one.",
+     "by": "Rio Ngumoha"
+    },
+    {
+     "kind": "text",
+     "heading": "What it will take",
+     "body": "He wants to celebrate silverware with the Anfield crowd and sees plenty to play for. With the top six so close, he says, Liverpool need consistency."
+    }
+   ]
+  },
+  {
    "id": "ext-vvd-three-more",
    "type": "external",
    "title": "Report: Van Dijk set to miss three more games with knee injury",
