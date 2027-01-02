@@ -4,6 +4,131 @@
  },
  "stories": [
   {
+   "id": "t-vvd-bench-coventry",
+   "type": "news",
+   "title": "Caught on camera: Virgil van Dijk joins Liverpool's substitutes to watch Coventry clash",
+   "link": "https://tribuna.com/en/blogs/caught-on-camera-virgil-van-dijk-joins-liverpools-substitute/",
+   "published": "2027-01-02T16:01:03Z",
+   "image": "img/ext-training-hull.webp",
+   "focus": "47% 35%",
+   "credit": "Getty Images",
+   "tags": [
+    "Virgil van Dijk",
+    "Injuries",
+    "Coventry City"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "In a coat, not in the squad",
+     "body": "Virgil van Dijk cannot play against Coventry City, but he is still close to the team. TV cameras picked out the captain sitting among Liverpool's substitutes at Anfield."
+    },
+    {
+     "kind": "stat",
+     "value": "7",
+     "label": "games in a row missed with the knee injury",
+     "note": "The run began after the 3-0 defeat at Chelsea on 5 December"
+    },
+    {
+     "kind": "quote",
+     "text": "Right now, Virgil hasn't trained with us properly. He is on the grass, but we are not pushing him at all.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "No date for his return",
+     "body": "The 35-year-old is back working on the pitch, though not in full training with the group. Andoni Iraola says it comes down to how the defender feels."
+    },
+    {
+     "kind": "quote",
+     "text": "Virgil knows his body better than anyone. It is a matter of his feelings.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
+   "id": "t-isak-rushworth-save",
+   "type": "news",
+   "title": "Alexander Isak denied early opener by brilliant Carl Rushworth save after powerful header from close range",
+   "link": "https://tribuna.com/en/blogs/alexander-isak-denied-early-opener-by-brilliant-carl-rushwor/",
+   "published": "2027-01-02T15:40:19Z",
+   "image": "https://pictures.tribuna.com/image/b9e1d4d1-7774-4872-a14b-cac0ae26aa9c?width=1080&quality=70",
+   "focus": "52% 20%",
+   "credit": "Getty Images",
+   "tags": [
+    "Alexander Isak",
+    "Coventry City",
+    "Milos Kerkez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Inches from ending the wait",
+     "body": "Alexander Isak nearly gave Liverpool an early lead against Coventry City. Milos Kerkez sent in a dangerous cross, and the striker got in front of his marker to head powerfully at goal from close range."
+    },
+    {
+     "kind": "text",
+     "heading": "Rushworth gets across",
+     "body": "Coventry goalkeeper Carl Rushworth reacted in time. He threw himself across his goal and pushed the ball behind for a corner."
+    },
+    {
+     "kind": "stat",
+     "value": "8",
+     "label": "games without a goal for Isak before Coventry",
+     "note": "He has no assists in that run either"
+    },
+    {
+     "kind": "stat",
+     "value": "7",
+     "label": "league goals for Isak this season before Coventry",
+     "note": "Still more than any other Liverpool player"
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-nyoni-benched",
+   "type": "news",
+   "title": "'You cannot always put the same starting XI': Iraola explains why Nyoni was benched for Coventry clash",
+   "link": "https://tribuna.com/en/news/2027-01-02-you-cannot-always-put-the-same-starting-xi-iraola-explains-why-nyoni-was-benched-for-cove/",
+   "published": "2027-01-02T15:18:57Z",
+   "image": "https://pictures.tribuna.com/image/6a108d0a-3fbe-4986-9e08-07bb970d2b95?width=1080&quality=70",
+   "focus": "49% 30%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Trey Nyoni",
+    "Andoni Iraola",
+    "Coventry City",
+    "Milos Kerkez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A goal, then the bench",
+     "body": "Trey Nyoni scored in the 5-2 comeback at Aston Villa. Three days later he began the Coventry City game as a substitute, and Andoni Iraola explained why."
+    },
+    {
+     "kind": "quote",
+     "text": "He's playing very well, but you cannot always put the same starting XI. We have to be sensible, and also we have options from the bench.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "More players to choose from",
+     "body": "Iraola says the return of several players was part of the thinking. Milos Kerkez and Victor Munoz were the last two to go down with the illness in the squad."
+    },
+    {
+     "kind": "quote",
+     "text": "They are ready. Milos is going to start, Victor is going to be available for the second half.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Who started in midfield",
+     "body": "Alexis Mac Allister, Dominik Szoboszlai and Florian Wirtz. Kerkez came in at left-back and Rio Ngumoha on the wing."
+    }
+   ]
+  },
+  {
    "id": "t-iraola-programme-dominance",
    "type": "news",
    "title": "'We have the quality to make more of our dominance': Iraola's message before Coventry",
