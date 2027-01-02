@@ -4,6 +4,452 @@
  },
  "stories": [
   {
+   "id": "ext-morrison-hospital",
+   "type": "external",
+   "title": "Kieran Morrison out of hospital after heart palpitations on loan",
+   "published": "2027-01-02T12:53:00Z",
+   "via": "Liverpool.com, Liverpool Echo",
+   "image": "img/ext-morrison-hospital.webp",
+   "focus": "44% 25%",
+   "credit": "George Wood / Getty Images",
+   "tags": [
+    "Kieran Morrison",
+    "Sheffield Wednesday",
+    "Loans",
+    "Academy"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Taken off, then tested",
+     "body": "Liverpool winger Kieran Morrison went to hospital on Friday after feeling dizzy and having palpitations during a game for Sheffield Wednesday. He has since been discharged."
+    },
+    {
+     "kind": "stat",
+     "value": "74'",
+     "label": "The minute he came off",
+     "note": "He was holding his chest. Wednesday drew 1-1 at home with Huddersfield Town in League One"
+    },
+    {
+     "kind": "quote",
+     "text": "He was just getting some palpitations and high heart rate, a little bit light-headed.",
+     "by": "Dave Challinor, Sheffield Wednesday manager"
+    },
+    {
+     "kind": "text",
+     "heading": "A heavy run of games",
+     "body": "Challinor said Morrison seemed fine in the dressing room. He pointed out that the 20-year-old had just played four matches in a row, which he had not done before this season."
+    },
+    {
+     "kind": "text",
+     "heading": "What happens next",
+     "body": "Medical staff from both clubs will monitor him over the coming days, and more checks are expected. Liverpool are said to be very happy with how Wednesday handled it."
+    },
+    {
+     "kind": "stat",
+     "value": "22",
+     "label": "appearances for Wednesday this season",
+     "note": "He set up two goals in the 5-0 win over Mansfield Town in midweek"
+    }
+   ]
+  },
+  {
+   "id": "ext-gakpo-chance-coventry",
+   "type": "external",
+   "title": "Gakpo has 'a chance': who is ill and who is back for Coventry",
+   "published": "2027-01-02T12:53:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-gakpo-stayed.webp",
+   "focus": "52% 30%",
+   "tags": [
+    "Cody Gakpo",
+    "Andoni Iraola",
+    "Coventry City",
+    "Injuries"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A bug in the squad",
+     "body": "Illness has gone round the Liverpool dressing room just as Coventry City come to Anfield. Cody Gakpo, Victor Munoz and Milos Kerkez have all been affected or need checking."
+    },
+    {
+     "kind": "quote",
+     "text": "I think Cody also has a chance, but I cannot assure you right now.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "bars",
+     "title": "Gakpo before Christmas, all competitions",
+     "items": [
+      {
+       "label": "Games",
+       "value": 16
+      },
+      {
+       "label": "Assists",
+       "value": 6
+      },
+      {
+       "label": "Goals",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Kerkez would have missed Villa anyway",
+     "body": "The left-back was banned for the trip to Villa Park, but he was also at home with a temperature. His suspension is now over."
+    },
+    {
+     "kind": "quote",
+     "text": "We’ve had a lot of players ill these [last few] weeks.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Gravenberch needs longer",
+     "body": "Ryan Gravenberch has not played since the end of October because of a heel problem. He was training in boots by 23 December, but that does not mean he is ready."
+    }
+   ]
+  },
+  {
+   "id": "ext-camara-summer-condition",
+   "type": "external",
+   "title": "Report: Monaco would agree a Camara deal now, for a summer move",
+   "published": "2027-01-02T12:53:00Z",
+   "via": "Empire of the Kop",
+   "image": "img/ext-camara-terms.webp",
+   "focus": "57% 30%",
+   "credit": "IMAGO",
+   "tags": [
+    "Lamine Camara",
+    "Transfers",
+    "Monaco"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Agree now, move later",
+     "body": "Monaco want to settle Lamine Camara's transfer this winter but keep him until the summer, journalist Sebastien Vidal reports. The player himself wants to join Liverpool in January."
+    },
+    {
+     "kind": "stat",
+     "value": "€70m",
+     "label": "roughly Monaco's valuation",
+     "note": "About £58m. Talks between the clubs are said to be continuing"
+    },
+    {
+     "kind": "text",
+     "heading": "Terms with the player's side",
+     "body": "Vidal says Liverpool have a preliminary agreement with Camara's representatives. He adds that Andoni Iraola particularly likes the midfielder's profile."
+    },
+    {
+     "kind": "embed",
+     "heading": "Vidal's report",
+     "body": "The original post on X.",
+     "url": "https://x.com/SebEcrivainFoot/status/2138981706799497342",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "A decision within days",
+     "body": "Liverpool are expected to decide soon whether to make an official offer for a January transfer. No bid has been reported so far."
+    }
+   ]
+  },
+  {
+   "id": "ext-minteh-psg",
+   "type": "external",
+   "title": "Report: PSG ask about Yankuba Minteh, and Liverpool are still keen",
+   "published": "2027-01-02T12:53:00Z",
+   "via": "Anfield Index",
+   "image": "img/ext-minteh-psg.webp",
+   "focus": "41% 20%",
+   "credit": "IMAGO",
+   "tags": [
+    "Yankuba Minteh",
+    "Transfers",
+    "Brighton",
+    "PSG"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A new rival",
+     "body": "Paris Saint-Germain have made enquiries about Brighton winger Yankuba Minteh, journalist Foday Manneh reports. Liverpool are said to keep a very strong interest in the 22-year-old."
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "Liverpool approaches late last summer",
+     "note": "Neither led to a deal"
+    },
+    {
+     "kind": "text",
+     "heading": "Few minutes at Brighton",
+     "body": "Minteh came back from injury in October but has been used sparingly since. He has yet to start a Premier League match this season."
+    },
+    {
+     "kind": "text",
+     "heading": "Why PSG are looking",
+     "body": "Injuries have left the French champions short of attackers. Minteh is one of several options for them, not the first choice."
+    },
+    {
+     "kind": "embed",
+     "heading": "Manneh's report",
+     "body": "The original post on X.",
+     "url": "https://x.com/foday_manneh_/status/2139130342091194721",
+     "label": "Open on X"
+    },
+    {
+     "kind": "text",
+     "heading": "What is missing",
+     "body": "There is no word of a bid from either club, or of Brighton being ready to sell in January."
+    }
+   ]
+  },
+  {
+   "id": "ext-elliott-hope-to-stay",
+   "type": "external",
+   "title": "'I hope to stay': Elliott's words and the reports tell different stories",
+   "published": "2027-01-02T12:53:00Z",
+   "via": "Anfield Index, talkSPORT, Empire of the Kop",
+   "image": "img/ext-elliott-sell.webp",
+   "focus": "57% 15%",
+   "credit": "Naomi Baker / Getty Images",
+   "tags": [
+    "Harvey Elliott",
+    "Transfers",
+    "Valencia",
+    "Hull City"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "I think we’ll see what happens next week, but I hope to stay.",
+     "by": "Harvey Elliott, on Monday"
+    },
+    {
+     "kind": "text",
+     "heading": "The reports say otherwise",
+     "body": "Fabrizio Romano expects Harvey Elliott to leave Valencia this month and says the midfielder wants his loan ended. Hull City have been in touch with his camp and with Liverpool."
+    },
+    {
+     "kind": "embed",
+     "heading": "Romano's update",
+     "body": "The original post on X.",
+     "url": "https://x.com/FabrizioRomano/status/2139128820196106413",
+     "label": "Open on X"
+    },
+    {
+     "kind": "stat",
+     "value": "15",
+     "label": "La Liga minutes since 24 October",
+     "note": "He has not started a league game. His two goals came in the Copa del Rey"
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool's condition",
+     "body": "The loan has no break clause, so all sides must agree to end it. Liverpool are open to that if another club can offer regular football, and Elliott will have a big say in where he goes."
+    },
+    {
+     "kind": "bars",
+     "title": "Elliott for Liverpool since 2019",
+     "items": [
+      {
+       "label": "Appearances",
+       "value": 149
+      },
+      {
+       "label": "Goals",
+       "value": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t-barcola-ekitike",
+   "type": "news",
+   "title": "'He’s taking his time': Bradley Barcola lifts lid on Hugo Ekitike recovery",
+   "link": "https://tribuna.com/en/news/2027-01-02-hes-taking-his-time-bradley-barcola-lifts-lid-on-hugo-ekitike-recovery/",
+   "published": "2027-01-02T12:01:23Z",
+   "image": "img/t-ekitike-fans.webp",
+   "focus": "52% 20%",
+   "tags": [
+    "Hugo Ekitike",
+    "Bradley Barcola",
+    "Injuries",
+    "Jeremy Jacquet"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "News from a friend",
+     "body": "Bradley Barcola has given an update on fellow France international Hugo Ekitike in Liverpool's matchday programme. The striker is doing well but is in no rush."
+    },
+    {
+     "kind": "quote",
+     "text": "It’s a complicated injury. I think more than anything he wants to get back on the pitch, but he’s taking his time.",
+     "by": "Bradley Barcola"
+    },
+    {
+     "kind": "text",
+     "heading": "Advice from the French group",
+     "body": "Barcola and Jeremy Jacquet have both told him to be patient, so that he returns in the best possible condition."
+    },
+    {
+     "kind": "quote",
+     "text": "So no, honestly he’s chill, he’s taking his time and we know he’s going to come back.",
+     "by": "Bradley Barcola"
+    },
+    {
+     "kind": "stat",
+     "value": "April",
+     "label": "Out since",
+     "note": "He hurt his Achilles in the Champions League against his former club PSG"
+    },
+    {
+     "kind": "text",
+     "heading": "Help for Isak",
+     "body": "Ekitike is expected back early this year. That would strengthen the attack and ease the load on Alexander Isak, who has been out of form."
+    }
+   ]
+  },
+  {
+   "id": "t-elliott-five-clubs",
+   "type": "news",
+   "title": "5 more Premier League clubs consider Harvey Elliott move after Hull City contact — reports",
+   "link": "https://tribuna.com/en/news/2027-01-02-5-more-premier-league-clubs-consider-harvey-elliott-move-after-hull-city-contact-reports/",
+   "published": "2027-01-02T10:59:01Z",
+   "image": "img/ext-elliott-hull.webp",
+   "focus": "49% 20%",
+   "credit": "Manuel Queimadelos / Quality Sport Images / Getty Images",
+   "tags": [
+    "Harvey Elliott",
+    "Transfers",
+    "Hull City",
+    "Valencia"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The queue grows",
+     "body": "Hull City are not alone. Five more Premier League clubs are reported to be considering a move for Harvey Elliott, who is on loan at Valencia."
+    },
+    {
+     "kind": "stat",
+     "value": "5",
+     "label": "more Premier League clubs",
+     "note": "On top of Hull, who have already made contact"
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool will help",
+     "body": "Liverpool are ready to make the move easier if the new club is likely to play him regularly."
+    },
+    {
+     "kind": "stat",
+     "value": "10",
+     "label": "appearances for Valencia",
+     "note": "Most of them came off the bench"
+    }
+   ]
+  },
+  {
+   "id": "t-frimpong-dortmund-snag",
+   "type": "news",
+   "title": "Jeremie Frimpong: Borussia Dortmund hit double snag in rightback search - reports",
+   "link": "https://tribuna.com/en/news/2027-01-02-jeremie-frimpong-borussia-dortmund-hit-double-snag-in-rightback-search-reports/",
+   "published": "2027-01-02T10:59:01Z",
+   "image": "img/t-jackson-frimpong.webp",
+   "focus": "48% 35%",
+   "tags": [
+    "Jeremie Frimpong",
+    "Transfers",
+    "Borussia Dortmund"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The move is stalling",
+     "body": "Borussia Dortmund's hopes of signing Jeremie Frimpong this winter are fading. Neither Liverpool nor the player is giving any sign that he will leave soon."
+    },
+    {
+     "kind": "quote",
+     "text": "I am not aware that Liverpool is looking to sell.",
+     "by": "Ben Jacobs, to talkSPORT"
+    },
+    {
+     "kind": "stat",
+     "value": "1",
+     "label": "full league match this season",
+     "note": "Frimpong is often a substitute, but reportedly wants to prove himself at Liverpool"
+    },
+    {
+     "kind": "text",
+     "heading": "The second snag",
+     "body": "Another target may be going too. RB Salzburg are said to be close to a deal with Zaglebie Lubin for Marcel Regula, with only the player's approval missing."
+    },
+    {
+     "kind": "text",
+     "heading": "No rush in Dortmund",
+     "body": "Sergino Dest of PSV and Fiorentina's Dodo have also been mentioned. Dortmund do not feel forced to buy this winter and will act only if the right chance comes up."
+    }
+   ]
+  },
+  {
+   "id": "t-koumas-nyoni",
+   "type": "news",
+   "title": "'I saw it the second he walked through the door': Lewis Koumas not surprised by Trey Nyoni rise",
+   "link": "https://tribuna.com/en/news/2027-01-02-i-saw-it-the-second-he-walked-through-the-door-lewis-koumas-not-surprised-by-trey-nyoni-r/",
+   "published": "2027-01-02T10:59:01Z",
+   "image": "img/ext-spurs-midfield.webp",
+   "focus": "50% 10%",
+   "tags": [
+    "Trey Nyoni",
+    "Lewis Koumas",
+    "Academy"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Spotted on day one",
+     "body": "Trey Nyoni joined Liverpool's academy from Leicester in 2023. Lewis Koumas says his talent was obvious from the start."
+    },
+    {
+     "kind": "quote",
+     "text": "Everyone’s seeing how good he is now but I saw it the second he walked through the door at the academy.",
+     "by": "Lewis Koumas, to the Liverpool Echo"
+    },
+    {
+     "kind": "bars",
+     "title": "Nyoni this season",
+     "items": [
+      {
+       "label": "Appearances",
+       "value": 24
+      },
+      {
+       "label": "Goals",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Side by side",
+     "body": "They won the Carabao Cup together under Jurgen Klopp and made their debuts on the same day, against Southampton. At Villa Park, both scored their first Premier League goal."
+    },
+    {
+     "kind": "quote",
+     "text": "Off the pitch, it’s just two mates who have come up with the academy. It’s unbelievable for us both – we need to enjoy the moment.",
+     "by": "Lewis Koumas"
+    }
+   ]
+  },
+  {
    "id": "t-alisson-contract-progress",
    "type": "news",
    "title": "Liverpool make progress in talks over new Alisson contract",
