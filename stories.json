@@ -4,6 +4,425 @@
  },
  "stories": [
   {
+   "id": "ext-jacquet-weeks",
+   "type": "external",
+   "title": "Jacquet 'will be out for some weeks', and February looks likely",
+   "published": "2027-01-02T19:47:00Z",
+   "via": "The Independent",
+   "image": "img/ext-jacquet-weeks.webp",
+   "focus": "45% 15%",
+   "credit": "Getty Images",
+   "tags": [
+    "Jeremy Jacquet",
+    "Injuries",
+    "Andoni Iraola",
+    "Virgil van Dijk"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Now there is a timescale",
+     "body": "Jeremy Jacquet pulled up while chasing Coventry substitute Ellis Simms and had to be helped off. Scans are still to come, but Liverpool do not expect him back until February."
+    },
+    {
+     "kind": "quote",
+     "text": "He put his hand on his hamstring and went limping to the byline. I think he will be out for some weeks.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "grid",
+     "title": "Liverpool's centre-backs",
+     "cols": [
+      {
+       "h": "Status",
+       "s": ""
+      }
+     ],
+     "rows": [
+      {
+       "label": "Araujo",
+       "v": [
+        "Ready"
+       ]
+      },
+      {
+       "label": "Gomez",
+       "v": [
+        "Ready"
+       ]
+      },
+      {
+       "label": "Leoni",
+       "v": [
+        "Short of games"
+       ]
+      },
+      {
+       "label": "Van Dijk",
+       "v": [
+        "Knee"
+       ]
+      },
+      {
+       "label": "Jacquet",
+       "v": [
+        "Hamstring"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "What he could miss",
+     "body": "January brings both Inter Milan and Manchester United away. The League Cup semi-final with Crystal Palace is at risk too, with the first leg on 13 January and the second on 3 February."
+    },
+    {
+     "kind": "quote",
+     "text": "Jeremy has been key in our season defensively. Definitely, we will miss him during this important period but we have to adapt.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Some better news",
+     "body": "Iraola says Virgil van Dijk is not far from a return, and that Joe Gomez is in very good shape. First up is Sunderland away on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "ext-lynch-coventry",
+   "type": "external",
+   "title": "'Brave subs': David Lynch's five takeaways from the Coventry comeback",
+   "published": "2027-01-02T19:47:00Z",
+   "via": "Anfield Index",
+   "author": "Chloe Williams",
+   "image": "img/ext-lynch-coventry.webp",
+   "focus": "24% 45%",
+   "credit": "IMAGO",
+   "tags": [
+    "Andoni Iraola",
+    "Coventry City",
+    "Trey Nyoni",
+    "Dominik Szoboszlai"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "1. The full-backs are a problem",
+     "body": "Journalist David Lynch saw little from Jeremie Frimpong and Milos Kerkez against a deep defence. Both were taken off. With no threat from full-back, he says, opponents can simply crowd out the wingers."
+    },
+    {
+     "kind": "text",
+     "heading": "2. Iraola needs signings",
+     "body": "Lynch wants the club to back the manager in January: another wide forward, and a midfielder to share the load with Trey Nyoni."
+    },
+    {
+     "kind": "quote",
+     "text": "I think he's fighting with his hands tied behind his back at times.",
+     "by": "David Lynch on Iraola"
+    },
+    {
+     "kind": "versus",
+     "title": "3. It was not luck",
+     "left": "Liverpool",
+     "right": "Coventry",
+     "rows": [
+      {
+       "label": "Goals",
+       "l": 2,
+       "r": 1,
+       "win": "l"
+      },
+      {
+       "label": "Expected goals",
+       "l": 2.76,
+       "r": 0.51,
+       "win": "l"
+      }
+     ],
+     "note": "Liverpool had 30 shots, 10 of them on target. Lynch says every change made them more dangerous."
+    },
+    {
+     "kind": "bars",
+     "title": "4. Nyoni and Wirtz: line-breaking passes",
+     "items": [
+      {
+       "label": "Florian Wirtz",
+       "value": 18
+      },
+      {
+       "label": "Trey Nyoni",
+       "value": 16
+      }
+     ]
+    },
+    {
+     "kind": "stat",
+     "value": "7",
+     "label": "chances created by Szoboszlai",
+     "note": "5. Lynch thinks right-back suits him perfectly, but moving him there would leave a gap in midfield"
+    }
+   ]
+  },
+  {
+   "id": "ext-wirtz-nine-assists",
+   "type": "external",
+   "title": "Nine assists in 19 games: Wirtz now leads the Premier League",
+   "published": "2027-01-02T19:47:00Z",
+   "image": "img/1000483919.webp",
+   "focus": "50% 30%",
+   "credit": "Getty Images",
+   "tags": [
+    "Florian Wirtz",
+    "Premier League",
+    "Football stats"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "9",
+     "label": "Premier League assists for Florian Wirtz",
+     "note": "More than any other player after 19 rounds"
+    },
+    {
+     "kind": "text",
+     "heading": "The latest one",
+     "body": "Wirtz exchanged passes with Trey Nyoni and set him up for the equaliser against Coventry City. Liverpool went on to win 2-1."
+    },
+    {
+     "kind": "versus",
+     "title": "Wirtz in the Premier League",
+     "left": "This season",
+     "right": "2025/26",
+     "rows": [
+      {
+       "label": "Assists",
+       "l": 9,
+       "r": 3,
+       "win": "l"
+      },
+      {
+       "label": "Goals",
+       "l": 4,
+       "r": 5,
+       "win": "r"
+      },
+      {
+       "label": "Goals + assists",
+       "l": 13,
+       "r": 8,
+       "win": "l"
+      }
+     ],
+     "note": "This season's numbers are at the halfway point."
+    },
+    {
+     "kind": "stat",
+     "value": "3x",
+     "label": "last season's assist total",
+     "note": "And there are still 19 rounds to play"
+    }
+   ]
+  },
+  {
+   "id": "ext-iraola-first-half",
+   "type": "external",
+   "title": "Iraola unhappy with another slow start, even as the run reaches six",
+   "published": "2027-01-02T19:47:00Z",
+   "image": "img/ext-iraola-first-half.webp",
+   "focus": "50% 25%",
+   "tags": [
+    "Andoni Iraola",
+    "Coventry City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The same story twice",
+     "body": "Andoni Iraola said the Coventry game went the way of the last one. Liverpool were not good enough or insistent enough before the break, then much better after it."
+    },
+    {
+     "kind": "text",
+     "heading": "Where it went wrong",
+     "body": "In his view the team thought mostly about attacking in the first half and did not take the defensive work seriously enough. In the Premier League, he warned, anything can happen when you allow that."
+    },
+    {
+     "kind": "bars",
+     "title": "Since the defeat by Porto",
+     "items": [
+      {
+       "label": "Won",
+       "value": 4
+      },
+      {
+       "label": "Drawn",
+       "value": 2
+      },
+      {
+       "label": "Lost",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Late, but sweet",
+     "body": "Iraola would like to settle games long before the final minute. Still, he admitted that winning one this way is a pleasant feeling."
+    },
+    {
+     "kind": "stat",
+     "value": "3rd",
+     "label": "Liverpool in the table",
+     "note": "36 points from 19 games. Manchester City are one point behind and have a game in hand."
+    }
+   ]
+  },
+  {
+   "id": "t-mac-allister-szoboszlai",
+   "type": "news",
+   "title": "Alexis Mac Allister scores all four Premier League goals this season from Szoboszlai assists - most between any duo in 2026/27",
+   "link": "https://tribuna.com/en/news/2027-01-02-mac-allister-scores-all-four-premier-league-goals-this-season-from-szoboszlai-assists-mos/",
+   "published": "2027-01-02T19:29:33Z",
+   "image": "img/t-mac-allister-szoboszlai.webp",
+   "focus": "62% 25%",
+   "credit": "Premier League",
+   "tags": [
+    "Alexis Mac Allister",
+    "Dominik Szoboszlai",
+    "Premier League",
+    "Football stats"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "4 of 4",
+     "label": "Mac Allister's league goals set up by Szoboszlai",
+     "note": "No other Premier League pair has combined for as many this season"
+    },
+    {
+     "kind": "text",
+     "heading": "The latest: Coventry",
+     "body": "Dominik Szoboszlai swung in a corner right at the end at Anfield. Alexis Mac Allister got up highest and headed in the winner for 2-1."
+    },
+    {
+     "kind": "grid",
+     "title": "Szoboszlai to Mac Allister",
+     "cols": [
+      {
+       "h": "Goal",
+       "s": ""
+      }
+     ],
+     "rows": [
+      {
+       "label": "Crystal Palace",
+       "v": [
+        "1st"
+       ]
+      },
+      {
+       "label": "Hull City",
+       "v": [
+        "2nd"
+       ]
+      },
+      {
+       "label": "Aston Villa",
+       "v": [
+        "3rd"
+       ]
+      },
+      {
+       "label": "Coventry City",
+       "v": [
+        "4th"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Three games running",
+     "body": "The last three of those goals came in Liverpool's last three league games: Hull on 26 December, Villa on 30 December and Coventry on 2 January."
+    }
+   ]
+  },
+  {
+   "id": "t-nyoni-mac-allister-leader",
+   "type": "news",
+   "title": "'He's such a big leader': Trey Nyoni praises Alexis Mac Allister's influence at Liverpool",
+   "link": "https://tribuna.com/en/news/2027-01-02-hes-such-a-big-leader-trey-nyoni-praises-alexis-mac-allisters-influence-at-liverpool/",
+   "published": "2027-01-02T19:09:27Z",
+   "image": "img/t-nyoni-mac-allister-leader.webp",
+   "focus": "28% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Trey Nyoni",
+    "Alexis Mac Allister",
+    "Coventry City"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The two scorers",
+     "body": "Trey Nyoni came on at half-time and equalised against Coventry City. Alexis Mac Allister then headed the late winner. Afterwards the 19-year-old spoke about what his team-mate means to him."
+    },
+    {
+     "kind": "quote",
+     "text": "People probably don't see from the outside but he's such a big leader and voice in the dressing room.",
+     "by": "Trey Nyoni"
+    },
+    {
+     "kind": "quote",
+     "text": "This is someone that has won a World Cup and Premier League, he understands what it means to win.",
+     "by": "Trey Nyoni"
+    },
+    {
+     "kind": "quote",
+     "text": "For me it helps because I've got someone like that in front of me, who's always guiding and helping me. It's a pleasure playing with him.",
+     "by": "Trey Nyoni"
+    }
+   ]
+  },
+  {
+   "id": "t-nyoni-always-ready",
+   "type": "news",
+   "title": "'You just always have to be ready': Trey Nyoni on making impact off the bench for Liverpool",
+   "link": "https://tribuna.com/en/news/2027-01-02-you-just-always-have-to-be-ready-trey-nyoni-on-making-impact-off-the-bench-for-liverpool/",
+   "published": "2027-01-02T18:50:46Z",
+   "image": "img/t-nyoni-always-ready.webp",
+   "focus": "52% 20%",
+   "credit": "Getty Images",
+   "tags": [
+    "Trey Nyoni",
+    "Andoni Iraola",
+    "Coventry City"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "23",
+     "label": "minutes from coming on to scoring",
+     "note": "On at half-time, level in the 69th minute after combining with Florian Wirtz"
+    },
+    {
+     "kind": "quote",
+     "text": "As a player you just always have to be ready. Whether it's 5 or 45 minutes and that's what I try to carry.",
+     "by": "Trey Nyoni"
+    },
+    {
+     "kind": "text",
+     "heading": "What Iraola wanted",
+     "body": "Liverpool were a goal down at the break. Nyoni's job was to raise the tempo and push the team further up the pitch."
+    },
+    {
+     "kind": "quote",
+     "text": "The manager called me on and I knew I had to speed up the game a little bit, also trying to bring the team forwards a lot more.",
+     "by": "Trey Nyoni"
+    }
+   ]
+  },
+  {
    "id": "ext-coventry-ratings",
    "type": "external",
    "title": "Nyoni and Ngumoha 9, Isak 5: player ratings from the Coventry comeback",

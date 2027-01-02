@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:34:06Z",
+ "updated": "2027-01-02T19:44:07Z",
  "source": "ESPN",
  "stories": [
   {
@@ -96,7 +96,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T18:34:06Z"
+   "published": "2027-01-02T19:44:07Z"
   },
   {
    "id": "stats-results",
@@ -218,7 +218,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T18:34:06Z"
+   "published": "2027-01-02T19:44:07Z"
   },
   {
    "id": "stats-table",
@@ -327,13 +327,13 @@
        "n": 8,
        "team": "Aston Villa",
        "v": [
-        "18",
+        "19",
         "+5",
-        "28"
+        "29"
        ],
        "hl": false,
        "z": 0,
-       "gf": "33"
+       "gf": "34"
       },
       {
        "n": 9,
@@ -349,15 +349,15 @@
       },
       {
        "n": 10,
-       "team": "Newcastle",
+       "team": "Bournemouth",
        "v": [
-        "18",
-        "+3",
-        "26"
+        "19",
+        "+1",
+        "27"
        ],
        "hl": false,
        "z": 0,
-       "gf": "28"
+       "gf": "25"
       }
      ],
      "legend": [
@@ -377,15 +377,15 @@
      "rows": [
       {
        "n": 11,
-       "team": "Bournemouth",
+       "team": "Newcastle",
        "v": [
         "18",
-        "+1",
+        "+3",
         "26"
        ],
        "hl": false,
        "z": 0,
-       "gf": "24"
+       "gf": "28"
       },
       {
        "n": 12,
@@ -651,7 +651,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T18:34:06Z"
+   "published": "2027-01-02T19:44:07Z"
   },
   {
    "id": "stats-ucl",
@@ -1285,7 +1285,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T18:34:06Z"
+   "published": "2027-01-02T19:44:07Z"
   },
   {
    "id": "stats-squad",
@@ -1581,7 +1581,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T18:34:06Z"
+   "published": "2027-01-02T19:44:07Z"
   }
  ]
 }
