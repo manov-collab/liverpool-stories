@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:02:09Z",
+ "updated": "2027-01-02T18:34:06Z",
  "source": "ESPN",
  "stories": [
   {
@@ -10,13 +10,6 @@
      "kind": "matches",
      "title": "Next matches",
      "rows": [
-      {
-       "date": "Sat 2 Jan",
-       "opp": "Coventry",
-       "ha": "H",
-       "comp": "Premier League",
-       "time": "15:00"
-      },
       {
        "date": "Tue 5 Jan",
        "opp": "Sunderland",
@@ -44,6 +37,13 @@
        "ha": "H",
        "comp": "Premier League",
        "time": "15:00"
+      },
+      {
+       "date": "Tue 19 Jan",
+       "opp": "Inter Milan",
+       "ha": "A",
+       "comp": "Champions League",
+       "time": "20:00"
       }
      ],
      "note": "Kick-off times are UK time."
@@ -52,13 +52,6 @@
      "kind": "matches",
      "title": "After that",
      "rows": [
-      {
-       "date": "Tue 19 Jan",
-       "opp": "Inter Milan",
-       "ha": "A",
-       "comp": "Champions League",
-       "time": "20:00"
-      },
       {
        "date": "Sun 24 Jan",
        "opp": "Man Utd",
@@ -86,17 +79,24 @@
        "ha": "A",
        "comp": "League Cup",
        "time": "20:00"
+      },
+      {
+       "date": "Sun 7 Feb",
+       "opp": "Arsenal",
+       "ha": "A",
+       "comp": "Premier League",
+       "time": "16:30"
       }
      ],
      "note": "Kick-off times are UK time."
     }
    ],
-   "summary": "Next: Coventry (H), Sat 2 Jan",
+   "summary": "Next: Sunderland (A), Tue 5 Jan",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T15:02:09Z"
+   "published": "2027-01-02T18:34:06Z"
   },
   {
    "id": "stats-results",
@@ -106,6 +106,14 @@
      "kind": "matches",
      "title": "Latest results",
      "rows": [
+      {
+       "date": "Sat 2 Jan",
+       "opp": "Coventry",
+       "ha": "H",
+       "comp": "Premier League",
+       "score": "2–1",
+       "res": "W"
+      },
       {
        "date": "Wed 30 Dec",
        "opp": "Aston Villa",
@@ -137,14 +145,6 @@
        "comp": "League Cup",
        "score": "4–2",
        "res": "W"
-      },
-      {
-       "date": "Sat 12 Dec",
-       "opp": "Leeds",
-       "ha": "H",
-       "comp": "Premier League",
-       "score": "0–0",
-       "res": "D"
       }
      ]
     },
@@ -152,6 +152,14 @@
      "kind": "matches",
      "title": "Before that",
      "rows": [
+      {
+       "date": "Sat 12 Dec",
+       "opp": "Leeds",
+       "ha": "H",
+       "comp": "Premier League",
+       "score": "0–0",
+       "res": "D"
+      },
       {
        "date": "Wed 9 Dec",
        "opp": "FC Porto",
@@ -183,24 +191,16 @@
        "comp": "Premier League",
        "score": "1–1",
        "res": "D"
-      },
-      {
-       "date": "Wed 25 Nov",
-       "opp": "Club Brugge",
-       "ha": "A",
-       "comp": "Champions League",
-       "score": "3–0",
-       "res": "W"
       }
      ]
     },
     {
      "kind": "bars",
-     "title": "Season so far: 27 games, all competitions",
+     "title": "Season so far: 28 games, all competitions",
      "items": [
       {
        "label": "Won",
-       "value": 16
+       "value": 17
       },
       {
        "label": "Drawn",
@@ -213,12 +213,12 @@
      ]
     }
    ],
-   "summary": "Last: W 5–2 vs Aston Villa",
+   "summary": "Last: W 2–1 vs Coventry",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T15:02:09Z"
+   "published": "2027-01-02T18:34:06Z"
   },
   {
    "id": "stats-table",
@@ -226,9 +226,9 @@
    "slides": [
     {
      "kind": "stat",
-     "value": "5",
+     "value": "3",
      "label": "Liverpool in the Premier League table",
-     "note": "33 points from 18 games, 8 behind Arsenal"
+     "note": "36 points from 19 games, 8 behind Arsenal"
     },
     {
      "kind": "standings",
@@ -243,13 +243,13 @@
        "n": 1,
        "team": "Arsenal",
        "v": [
-        "18",
-        "+15",
-        "41"
+        "19",
+        "+17",
+        "44"
        ],
        "hl": false,
        "z": 1,
-       "gf": "31"
+       "gf": "33"
       },
       {
        "n": 2,
@@ -265,6 +265,18 @@
       },
       {
        "n": 3,
+       "team": "Liverpool",
+       "v": [
+        "19",
+        "+11",
+        "36"
+       ],
+       "hl": true,
+       "z": 1,
+       "gf": "31"
+      },
+      {
+       "n": 4,
        "team": "Man City",
        "v": [
         "18",
@@ -276,7 +288,7 @@
        "gf": "34"
       },
       {
-       "n": 4,
+       "n": 5,
        "team": "Leeds",
        "v": [
         "19",
@@ -284,32 +296,20 @@
         "33"
        ],
        "hl": false,
-       "z": 1,
-       "gf": "30"
-      },
-      {
-       "n": 5,
-       "team": "Liverpool",
-       "v": [
-        "18",
-        "+10",
-        "33"
-       ],
-       "hl": true,
        "z": 2,
-       "gf": "29"
+       "gf": "30"
       },
       {
        "n": 6,
        "team": "Brentford",
        "v": [
-        "18",
+        "19",
         "+14",
-        "29"
+        "30"
        ],
        "hl": false,
        "z": 0,
-       "gf": "32"
+       "gf": "36"
       },
       {
        "n": 7,
@@ -337,6 +337,18 @@
       },
       {
        "n": 9,
+       "team": "Hull",
+       "v": [
+        "19",
+        "+2",
+        "28"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "24"
+      },
+      {
+       "n": 10,
        "team": "Newcastle",
        "v": [
         "18",
@@ -346,18 +358,6 @@
        "hl": false,
        "z": 0,
        "gf": "28"
-      },
-      {
-       "n": 10,
-       "team": "Bournemouth",
-       "v": [
-        "18",
-        "+1",
-        "26"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "24"
       }
      ],
      "legend": [
@@ -377,15 +377,15 @@
      "rows": [
       {
        "n": 11,
-       "team": "Hull",
+       "team": "Bournemouth",
        "v": [
         "18",
         "+1",
-        "25"
+        "26"
        ],
        "hl": false,
        "z": 0,
-       "gf": "23"
+       "gf": "24"
       },
       {
        "n": 12,
@@ -403,13 +403,13 @@
        "n": 13,
        "team": "Nottm Forest",
        "v": [
-        "18",
-        "-6",
-        "19"
+        "19",
+        "-5",
+        "22"
        ],
        "hl": false,
        "z": 0,
-       "gf": "19"
+       "gf": "20"
       },
       {
        "n": 14,
@@ -425,18 +425,6 @@
       },
       {
        "n": 15,
-       "team": "Sunderland",
-       "v": [
-        "18",
-        "-11",
-        "17"
-       ],
-       "hl": false,
-       "z": 0,
-       "gf": "16"
-      },
-      {
-       "n": 16,
        "team": "Man Utd",
        "v": [
         "19",
@@ -448,23 +436,47 @@
        "gf": "27"
       },
       {
+       "n": 16,
+       "team": "Sunderland",
+       "v": [
+        "19",
+        "-12",
+        "17"
+       ],
+       "hl": false,
+       "z": 0,
+       "gf": "16"
+      },
+      {
        "n": 17,
        "team": "Coventry",
        "v": [
-        "18",
-        "-21",
+        "19",
+        "-22",
         "16"
        ],
        "hl": false,
        "z": 0,
-       "gf": "19"
+       "gf": "20"
       },
       {
        "n": 18,
+       "team": "C Palace",
+       "v": [
+        "19",
+        "-18",
+        "14"
+       ],
+       "hl": false,
+       "z": 3,
+       "gf": "27"
+      },
+      {
+       "n": 19,
        "team": "Fulham",
        "v": [
-        "18",
-        "-13",
+        "19",
+        "-14",
         "13"
        ],
        "hl": false,
@@ -472,23 +484,11 @@
        "gf": "16"
       },
       {
-       "n": 19,
-       "team": "C Palace",
-       "v": [
-        "18",
-        "-18",
-        "13"
-       ],
-       "hl": false,
-       "z": 3,
-       "gf": "23"
-      },
-      {
        "n": 20,
        "team": "Ipswich",
        "v": [
-        "18",
-        "-21",
+        "19",
+        "-23",
         "13"
        ],
        "hl": false,
@@ -580,7 +580,7 @@
     },
     {
      "kind": "table",
-     "title": "Liverpool's Premier League goals: 29",
+     "title": "Liverpool's Premier League goals: 31",
      "rows": [
       {
        "n": 1,
@@ -643,15 +643,15 @@
        "value": 1
       }
      ],
-     "note": "1 goal not credited to a current squad player: an own goal or a player who has left."
+     "note": "3 goals not credited to a current squad player: an own goal or a player who has left."
     }
    ],
-   "summary": "5th, 33 pts",
+   "summary": "3rd, 36 pts",
    "type": "stats",
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T15:02:09Z"
+   "published": "2027-01-02T18:34:06Z"
   },
   {
    "id": "stats-ucl",
@@ -1285,7 +1285,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T15:02:09Z"
+   "published": "2027-01-02T18:34:06Z"
   },
   {
    "id": "stats-squad",
@@ -1581,7 +1581,7 @@
    "tags": [
     "Stats"
    ],
-   "published": "2027-01-02T15:02:09Z"
+   "published": "2027-01-02T18:34:06Z"
   }
  ]
 }

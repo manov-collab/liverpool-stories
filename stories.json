@@ -4,6 +4,293 @@
  },
  "stories": [
   {
+   "id": "ext-coventry-ratings",
+   "type": "external",
+   "title": "Nyoni and Ngumoha 9, Isak 5: player ratings from the Coventry comeback",
+   "published": "2027-01-02T18:36:00Z",
+   "via": "Anfield Index",
+   "author": "Steven Smith",
+   "image": "img/ext-coventry-ratings.webp",
+   "focus": "54% 20%",
+   "credit": "IMAGO",
+   "tags": [
+    "Trey Nyoni",
+    "Rio Ngumoha",
+    "Player ratings",
+    "Coventry City"
+   ],
+   "slides": [
+    {
+     "kind": "bars",
+     "title": "Best marks out of 10",
+     "items": [
+      {
+       "label": "Trey Nyoni",
+       "value": 9
+      },
+      {
+       "label": "Rio Ngumoha",
+       "value": 9
+      },
+      {
+       "label": "Ronald Araujo",
+       "value": 8
+      },
+      {
+       "label": "Alexis Mac Allister",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Nyoni: 9, man of the match",
+     "body": "He played only the second half and still changed the game. He steadied a midfield that had been losing control on the break, then scored the equaliser."
+    },
+    {
+     "kind": "stat",
+     "value": "4",
+     "label": "tackles won by Nyoni in 45 minutes",
+     "note": "More than anyone else on the pitch, plus 10 passes into the final third"
+    },
+    {
+     "kind": "text",
+     "heading": "Ngumoha: 9",
+     "body": "The one bright spot of a poor first half. He kept running at defenders when more senior players had run out of ideas, and did the same after the break."
+    },
+    {
+     "kind": "bars",
+     "title": "Lowest marks",
+     "items": [
+      {
+       "label": "Alexander Isak",
+       "value": 5
+      },
+      {
+       "label": "Bradley Barcola",
+       "value": 5
+      },
+      {
+       "label": "Jeremie Frimpong",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "The Szoboszlai question",
+     "body": "Dominik Szoboszlai got 6. The author is worried by his use in central midfield and thinks he was far better once he moved to right-back. His corner led to the winner."
+    }
+   ]
+  },
+  {
+   "id": "ext-nyoni-isak-herbert",
+   "type": "external",
+   "title": "Opinion: Nyoni, 19, showed Isak what Liverpool are missing",
+   "published": "2027-01-02T18:36:00Z",
+   "via": "Daily Mail",
+   "author": "Ian Herbert",
+   "image": "img/ext-nyoni-isak-herbert.webp",
+   "focus": "58% 20%",
+   "credit": "EPA",
+   "tags": [
+    "Alexander Isak",
+    "Trey Nyoni",
+    "Coventry City",
+    "Opinion"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "First one out",
+     "body": "Before the second half, Trey Nyoni walked out alone to kick a few balls and get a feel for the pitch. Ian Herbert saw it as the moment the rest of the team began to follow him."
+    },
+    {
+     "kind": "text",
+     "heading": "From behind again",
+     "body": "Victor Torp had put Coventry ahead when his shot slipped through Alisson at the near post. Nyoni levelled after a one-two with Florian Wirtz, and Alexis Mac Allister headed in Dominik Szoboszlai's corner at the death."
+    },
+    {
+     "kind": "quote",
+     "text": "He is a gift from the Gods for Liverpool.",
+     "by": "Ian Herbert on Nyoni"
+    },
+    {
+     "kind": "versus",
+     "title": "Daily Mail marks",
+     "left": "Nyoni",
+     "right": "Isak",
+     "rows": [
+      {
+       "label": "Rating out of 10",
+       "l": 8,
+       "r": 4,
+       "win": "l"
+      },
+      {
+       "label": "Goals",
+       "l": 1,
+       "r": 0,
+       "win": "l"
+      }
+     ],
+     "note": "Nyoni came on at half-time. Isak went off in the 67th minute."
+    },
+    {
+     "kind": "stat",
+     "value": "9",
+     "label": "games in a row without a goal for Isak",
+     "note": "Carl Rushworth kept out his best chance, a first-half header, with one hand"
+    },
+    {
+     "kind": "text",
+     "heading": "The case against Isak",
+     "body": "Herbert points to an attack just before the hour, when the striker jogged well behind his team-mates. He doubts that the £125m signing has a future at Anfield."
+    }
+   ]
+  },
+  {
+   "id": "t-mac-allister-consistency",
+   "type": "news",
+   "title": "'We know that we were not consistent enough to be at the top': Alexis Mac Allister",
+   "link": "https://tribuna.com/en/news/2027-01-02-we-know-that-we-were-not-consistent-enough-to-be-at-the-top-alexis-mac-allister/",
+   "published": "2027-01-02T18:19:18Z",
+   "image": "img/t-mac-allister-consistency.webp",
+   "focus": "48% 20%",
+   "credit": "Reuters",
+   "tags": [
+    "Alexis Mac Allister",
+    "Coventry City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A winner in stoppage time",
+     "body": "Liverpool were behind at half-time against Coventry City and won 2-1. Trey Nyoni equalised in the second half, and Alexis Mac Allister headed in the winner in added time."
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "comeback wins in a row",
+     "note": "Aston Villa 5-2 on Wednesday, Coventry 2-1 on Saturday"
+    },
+    {
+     "kind": "quote",
+     "text": "Hopefully this gives us a lot of confidence to play the games that we have ahead.",
+     "by": "Alexis Mac Allister"
+    },
+    {
+     "kind": "quote",
+     "text": "We know that we were not consistent enough to be at the top, and that's something that we need to improve.",
+     "by": "Alexis Mac Allister"
+    },
+    {
+     "kind": "stat",
+     "value": "3rd",
+     "label": "Liverpool in the league after the win",
+     "note": "36 points from 19 games, eight behind leaders Arsenal"
+    },
+    {
+     "kind": "quote",
+     "text": "We want to fight for every trophy, so hopefully from now on we can have that consistency and fight for the trophy.",
+     "by": "Alexis Mac Allister"
+    }
+   ]
+  },
+  {
+   "id": "t-jacquet-hamstring",
+   "type": "news",
+   "title": "Andoni Iraola provides worrying Jeremy Jacquet injury update after Liverpool win over Coventry",
+   "link": "https://tribuna.com/en/news/2027-01-02-andoni-iraola-provides-worrying-jeremy-jacquet-injury-update-after-liverpool-win-over-cov/",
+   "published": "2027-01-02T18:19:18Z",
+   "image": "img/t-jacquet-hamstring.webp",
+   "focus": "45% 35%",
+   "credit": "AFP via Getty Images",
+   "tags": [
+    "Jeremy Jacquet",
+    "Injuries",
+    "Andoni Iraola",
+    "Joe Gomez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Helped off at Anfield",
+     "body": "Jeremy Jacquet had to leave the pitch late in the 2-1 win over Coventry City. It looked like a hamstring problem, and Joe Gomez replaced him in the 84th minute."
+    },
+    {
+     "kind": "quote",
+     "text": "We are going to lose Jeremy Jacquet.",
+     "by": "Andoni Iraola, to Sky Sports"
+    },
+    {
+     "kind": "text",
+     "heading": "Two centre-backs down",
+     "body": "Virgil van Dijk has been out with a knee problem since early December. Ronald Araujo started next to Jacquet against Coventry, with Gomez and Giovanni Leoni on the bench."
+    },
+    {
+     "kind": "quote",
+     "text": "Unfortunately, it's a moment where every part of the squad has to be ready.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Little time to recover",
+     "body": "Liverpool go to Sunderland on Tuesday 5 January, then to Nottingham Forest in the FA Cup four days later. Iraola gave no return date for Jacquet."
+    }
+   ]
+  },
+  {
+   "id": "t-iraola-nyoni-evolving",
+   "type": "news",
+   "title": "'He's evolving': Andoni Iraola on Trey Nyoni's growing importance at Liverpool",
+   "link": "https://tribuna.com/en/news/2027-01-02-hes-evolving-andoni-iraola-on-trey-nyonis-growing-importance-at-liverpool/",
+   "published": "2027-01-02T18:19:18Z",
+   "image": "img/t-iraola-nyoni-evolving.webp",
+   "focus": "48% 20%",
+   "credit": "Reuters",
+   "tags": [
+    "Trey Nyoni",
+    "Andoni Iraola",
+    "Coventry City",
+    "Florian Wirtz"
+   ],
+   "slides": [
+    {
+     "kind": "stat",
+     "value": "69'",
+     "label": "Trey Nyoni, 1-1",
+     "note": "He came on at half-time and scored after a quick exchange with Florian Wirtz"
+    },
+    {
+     "kind": "quote",
+     "text": "I think without the ball he gives us a lot of balance. The work without the ball was much better in the second half.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Stronger than in August",
+     "body": "Iraola says the midfielder is growing physically. Early in the season Nyoni could not last a full game. Now he plays 90 minutes, and does it every three days."
+    },
+    {
+     "kind": "quote",
+     "text": "I'm happy for him because he's someone that is growing, he's developing still and he's helped me massively.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "Hard to leave out",
+     "body": "Nyoni began this one on the bench after starting most of the recent games. Iraola knows he needs breaks."
+    },
+    {
+     "kind": "quote",
+     "text": "Sometimes you have to be aware and you have to give him the breaks. But it's difficult because he's doing very well.",
+     "by": "Andoni Iraola"
+    }
+   ]
+  },
+  {
    "id": "t-vvd-bench-coventry",
    "type": "news",
    "title": "Caught on camera: Virgil van Dijk joins Liverpool's substitutes to watch Coventry clash",
