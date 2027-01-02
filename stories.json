@@ -4,6 +4,173 @@
  },
  "stories": [
   {
+   "id": "ext-iraola-january-stronger",
+   "type": "external",
+   "title": "'I expect some movement': Iraola on what January could bring",
+   "published": "2027-01-02T14:03:00Z",
+   "via": "Anfield Index",
+   "image": "img/t-iraola-hull-warning.webp",
+   "focus": "46% 25%",
+   "credit": "Liverpool FC",
+   "tags": [
+    "Andoni Iraola",
+    "Transfers",
+    "Lamine Camara",
+    "Federico Chiesa"
+   ],
+   "slides": [
+    {
+     "kind": "quote",
+     "text": "Like every manager, I want to finish the January market stronger than we started.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "No big promises",
+     "body": "The window is open until 1 February. Iraola calls January a difficult market and says nobody can know how it will turn out."
+    },
+    {
+     "kind": "quote",
+     "text": "It’s not like in the summer, but normally there is always some movement, and I expect some movement.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "9",
+     "label": "games for Liverpool in January",
+     "note": "Spread over four competitions, starting with Coventry"
+    },
+    {
+     "kind": "text",
+     "heading": "Who could come",
+     "body": "Lamine Camara is the name mentioned most. Monaco reportedly value the midfielder at about €70m, and his contract runs until 2029."
+    },
+    {
+     "kind": "text",
+     "heading": "Who could go",
+     "body": "Federico Chiesa is still expected to leave, despite his goal at Villa Park, and Kostas Tsimikas may follow. Giovanni Leoni is reportedly staying."
+    }
+   ]
+  },
+  {
+   "id": "t-coventry-xi",
+   "type": "news",
+   "title": "Liverpool XI vs Coventry revealed",
+   "link": "https://tribuna.com/en/news/2027-01-02-liverpool-xi-vs-coventry-revealed/",
+   "published": "2027-01-02T14:00:40Z",
+   "image": "https://pictures.tribuna.com/image/e6fa7d2f-bb55-4ba0-a124-10579ed53e88?width=1080&quality=70",
+   "focus": "71% 25%",
+   "credit": "Reuters",
+   "tags": [
+    "Coventry City",
+    "Andoni Iraola",
+    "Rio Ngumoha",
+    "Milos Kerkez"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "The XI at Anfield",
+     "body": "Alisson; Frimpong, Araujo, Jacquet, Kerkez; Mac Allister, Szoboszlai, Wirtz; Ngumoha, Barcola, Isak."
+    },
+    {
+     "kind": "stat",
+     "value": "2",
+     "label": "changes from the 5-2 win at Aston Villa",
+     "note": "Kerkez and Ngumoha come in for Tsimikas and Nyoni"
+    },
+    {
+     "kind": "text",
+     "heading": "Barcola is fine to start",
+     "body": "Bradley Barcola came off at Villa Park on Wednesday with what was put down to cramp. Three days later he is in the side again."
+    },
+    {
+     "kind": "text",
+     "heading": "On the bench",
+     "body": "Mamardashvili, Gomez, Chiesa, Leoni, Tsimikas, Munoz, Nyoni, McConnell, Koumas. Virgil van Dijk and Cody Gakpo are not in the squad."
+    },
+    {
+     "kind": "versus",
+     "title": "Before kick-off",
+     "left": "Liverpool",
+     "right": "Coventry",
+     "rows": [
+      {
+       "label": "Position",
+       "l": "5th",
+       "r": "17th",
+       "win": "l"
+      },
+      {
+       "label": "Points",
+       "l": 33,
+       "r": 16,
+       "win": "l"
+      },
+      {
+       "label": "Goal difference",
+       "l": "+10",
+       "r": "-21",
+       "win": "l"
+      }
+     ],
+     "note": "Both have played 18. Coventry have lost four of their last five. Kick-off is at 3pm UK time."
+    }
+   ]
+  },
+  {
+   "id": "t-mamardashvili-forest",
+   "type": "news",
+   "title": "Liverpool have no desire to sell Giorgi Mamardashvili in January amid Nottingham Forest interest — reports",
+   "link": "https://tribuna.com/en/news/2027-01-02-liverpool-have-no-desire-to-sell-giorgi-mamardashvili-in-january-amid-nottingham-forest-i/",
+   "published": "2027-01-02T13:01:00Z",
+   "image": "https://pictures.tribuna.com/image/277c8440-753a-437c-b02b-26349085c22c?width=1080&quality=70",
+   "focus": "50% 25%",
+   "credit": "Getty Images",
+   "tags": [
+    "Giorgi Mamardashvili",
+    "Transfers",
+    "Nottingham Forest",
+    "Alisson Becker"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Forest are watching",
+     "body": "Nottingham Forest are interested in Giorgi Mamardashvili. They think the goalkeeper may be unsettled at Anfield, where he has no clear route to becoming No.1."
+    },
+    {
+     "kind": "bars",
+     "title": "Premier League games this season",
+     "items": [
+      {
+       "label": "Alisson",
+       "value": 18
+      },
+      {
+       "label": "Mamardashvili",
+       "value": 0
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Liverpool's answer: not now",
+     "body": "The club do not plan to change anything in goal this month, or at least not before Alisson's future is settled. Talks over his new contract are said to be going well."
+    },
+    {
+     "kind": "text",
+     "heading": "Another keeper is coming",
+     "body": "Lucca Brughmans looks set to finish the season at Genk. The young Belgian is due at Anfield in the summer."
+    },
+    {
+     "kind": "text",
+     "heading": "A summer decision",
+     "body": "Once Brughmans arrives, Liverpool will have to decide what to do with Mamardashvili."
+    }
+   ]
+  },
+  {
    "id": "ext-morrison-hospital",
    "type": "external",
    "title": "Kieran Morrison out of hospital after heart palpitations on loan",
