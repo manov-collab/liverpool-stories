@@ -4,6 +4,168 @@
  },
  "stories": [
   {
+   "id": "t-iraola-programme-dominance",
+   "type": "news",
+   "title": "'We have the quality to make more of our dominance': Iraola's message before Coventry",
+   "link": "https://tribuna.com/en/news/2027-01-02-we-have-made-good-progress-since-the-summer-but-also-that-there-are-some-steps-that-we-ar/",
+   "published": "2027-01-02T14:58:56Z",
+   "image": "img/t-iraola-halfway.webp",
+   "focus": "50% 40%",
+   "credit": "Getty Images",
+   "tags": [
+    "Andoni Iraola",
+    "Coventry City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Progress, with a but",
+     "body": "In his programme notes for Coventry City's visit, Andoni Iraola says Liverpool have come a long way since the summer. He also wants more from the spells when his team are on top."
+    },
+    {
+     "kind": "quote",
+     "text": "We have the quality to make more of our dominance so there is no reason why we should not make more use of it.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "stat",
+     "value": "3",
+     "label": "cup competitions Liverpool are still in",
+     "note": "The Champions League, the FA Cup and the League Cup"
+    },
+    {
+     "kind": "text",
+     "heading": "Everyone's job",
+     "body": "Iraola calls it a collective responsibility. Small margins, he says, can change single results and Liverpool's place in the table."
+    },
+    {
+     "kind": "quote",
+     "text": "Illnesses, injuries and suspensions have reduced our numbers but not the commitment of those available to train and play every single minute.",
+     "by": "Andoni Iraola"
+    },
+    {
+     "kind": "text",
+     "heading": "A warning about Coventry",
+     "body": "Results have not always gone the visitors' way, but Iraola says they have shown often enough what they can do. He expects his players to be aware of it."
+    }
+   ]
+  },
+  {
+   "id": "t-coventry-xi-fans",
+   "type": "blog",
+   "title": "'Bewildering decision': Liverpool fans question Andoni Iraola's selection for Coventry clash",
+   "link": "https://tribuna.com/en/blogs/bewildering-decision-liverpool-fans-question-andoni-iraolas/",
+   "published": "2027-01-02T14:48:38Z",
+   "image": "img/ext-aldridge-nyoni.webp",
+   "focus": "36% 15%",
+   "tags": [
+    "Trey Nyoni",
+    "Fan reactions",
+    "Andoni Iraola",
+    "Dominik Szoboszlai"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Nyoni on the bench",
+     "body": "Trey Nyoni scored his first Premier League goal in the 5-2 win at Aston Villa. Three days later he is a substitute against Coventry, and many fans on X do not see why."
+    },
+    {
+     "kind": "quote",
+     "text": "why Nyoni your best midfielder is on the bench is bewildering.",
+     "by": "Tlong06, on X"
+    },
+    {
+     "kind": "text",
+     "heading": "The midfield instead",
+     "body": "Alexis Mac Allister, Dominik Szoboszlai and Florian Wirtz start. Szoboszlai's return to midfield is what worries supporters most."
+    },
+    {
+     "kind": "quote",
+     "text": "What's the logic here with Szobo back in midfield?",
+     "by": "MaghdieM, on X"
+    },
+    {
+     "kind": "quote",
+     "text": "That midfield 3 has never worked biggest problem last season and this season",
+     "by": "preston_pa16252, on X"
+    },
+    {
+     "kind": "quote",
+     "text": "Those midfield pairs won't work. it leaves to much spaces but i hope they prove me wrong",
+     "by": "fazsdkn, on X"
+    }
+   ]
+  },
+  {
+   "id": "t-szoboszlai-another-push",
+   "type": "news",
+   "title": "Szoboszlai highlights importance of Coventry clash: 'A win is going to give us another push'",
+   "link": "https://tribuna.com/en/news/2027-01-02-szoboszlai-highlights-importance-of-coventry-clash-a-win-is-going-to-give-us-another-push/",
+   "published": "2027-01-02T14:19:35Z",
+   "image": "img/ext-szoboszlai-guardian.webp",
+   "focus": "48% 30%",
+   "credit": "Dan Istitene/Getty Images",
+   "tags": [
+    "Dominik Szoboszlai",
+    "Coventry City",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "Confidence is not enough",
+     "body": "Dominik Szoboszlai says the mood at Liverpool is very good before Coventry City's visit, but it has to show on the pitch."
+    },
+    {
+     "kind": "quote",
+     "text": "It’s a tough period but not only for us, for everyone.",
+     "by": "Dominik Szoboszlai"
+    },
+    {
+     "kind": "text",
+     "heading": "One of those games",
+     "body": "Every match matters, he says, but some wins lift a team more than others. He puts this one in that group."
+    },
+    {
+     "kind": "table",
+     "title": "What comes next",
+     "rows": [
+      {
+       "n": "5 Jan",
+       "name": "Sunderland",
+       "club": "Premier League",
+       "value": "Away"
+      },
+      {
+       "n": "9 Jan",
+       "name": "Nottm Forest",
+       "club": "FA Cup",
+       "value": "Away"
+      },
+      {
+       "n": "13 Jan",
+       "name": "C Palace",
+       "club": "League Cup",
+       "value": "Home"
+      },
+      {
+       "n": "16 Jan",
+       "name": "C Palace",
+       "club": "Premier League",
+       "value": "Home"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "heading": "Ready to show up",
+     "body": "Szoboszlai believes everybody in the dressing room is ready. He starts in midfield at Anfield."
+    }
+   ]
+  },
+  {
    "id": "ext-benitez-ipswich",
    "type": "external",
    "title": "Rafa Benitez is back in the Premier League, with bottom club Ipswich",
