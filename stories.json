@@ -4,6 +4,60 @@
  },
  "stories": [
   {
+   "id": "ext-benitez-ipswich",
+   "type": "external",
+   "title": "Rafa Benitez is back in the Premier League, with bottom club Ipswich",
+   "published": "2027-01-02T14:06:00Z",
+   "via": "Sky Sports, The 42",
+   "image": "img/ext-benitez-ipswich.webp",
+   "focus": "50% 20%",
+   "tags": [
+    "Rafa Benitez",
+    "Ipswich Town",
+    "Premier League"
+   ],
+   "slides": [
+    {
+     "kind": "text",
+     "heading": "A surprise return",
+     "body": "The manager who won the Champions League with Liverpool in 2005 has taken over at Ipswich Town. Rafa Benitez has signed until the summer of 2029."
+    },
+    {
+     "kind": "quote",
+     "text": "It is an honour to be named manager of a club with such a proud history in the game.",
+     "by": "Rafa Benitez"
+    },
+    {
+     "kind": "embed",
+     "heading": "The announcement",
+     "body": "Posted by Ipswich Town on X.",
+     "url": "https://x.com/IpswichTown/status/2139317378441703846",
+     "label": "Open on X"
+    },
+    {
+     "kind": "stat",
+     "value": "12",
+     "label": "league games without a win for Ipswich",
+     "note": "They were bottom on 13 points, three from safety, before the 2 January games"
+    },
+    {
+     "kind": "text",
+     "heading": "Who he replaces",
+     "body": "Gary O'Neil was sacked in December after a 4-0 defeat at Brighton. Ipswich also held talks with Anthony Barry, Thomas Tuchel's England assistant, but he did not want to leave his job."
+    },
+    {
+     "kind": "text",
+     "heading": "A familiar number two",
+     "body": "Pako Ayestaran will assist Benitez again. Their first match is at home to Coventry City, on Wednesday 6 January, four days after Coventry visit Anfield."
+    },
+    {
+     "kind": "text",
+     "heading": "Since Anfield",
+     "body": "Benitez managed Liverpool from 2004 to 2010. His last Premier League job was at Everton, who dismissed him in January 2022, and Panathinaikos let him go in May 2026."
+    }
+   ]
+  },
+  {
    "id": "ext-iraola-january-stronger",
    "type": "external",
    "title": "'I expect some movement': Iraola on what January could bring",
